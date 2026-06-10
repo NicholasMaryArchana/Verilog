@@ -1,0 +1,96 @@
+irun(64): 15.20-s086: (c) Copyright 1995-2020 Cadence Design Systems, Inc.
+TOOL:	irun(64)	15.20-s086: Started on Jun 06, 2026 at 14:02:50 IST
+irun
+	8b_counter.v
+	8b_counter_tb.v
+	-access +rwc
+	-gui
+	-coverage all
+Recompiling... reason: file './8b_counter_tb.v' is newer than expected.
+	expected: Sat Jun  6 14:00:53 2026
+	actual:   Sat Jun  6 14:02:36 2026
+file: 8b_counter_tb.v
+	module worklib.up_down_counter_tb:v
+		errors: 0, warnings: 0
+		Caching library 'worklib' ....... Done
+	Elaborating the design hierarchy:
+	Top level design units:
+		up_down_counter_tb
+
+	Extracting FSMs for coverage:
+		worklib.up_down_counter
+		worklib.up_down_counter_tb
+	Total FSMs extracted = 0
+	Building instance overlay tables: .................... Done
+	Enabling instrumentation for coverage types: block expression FSM toggle functional
+ncelab: *W,COVDCL: By default expression coverage is scored only for Verilog logical operators (|| and &&) and VHDL logical operators (OR, AND, NOR, and NAND), and is scored only in condition expressions. To score coverage for other operators and for expressions in other statements, use the "set_expr_coverable_operators" and "set_expr_coverable_statements" coverage configuration file commands with suitable options at elaboration.
+	Generating native compiled code:
+		worklib.up_down_counter_tb:v <0x4d41e1db>
+			streams:   5, words:  6035
+	Building instance specific data structures.
+	Loading native compiled code:     .................... Done
+	Design hierarchy summary:
+		             Instances  Unique
+		Modules:             2       2
+		Registers:           4       4
+		Scalar wires:        3       -
+		Vectored wires:      1       -
+		Always blocks:       2       2
+		Initial blocks:      1       1
+		Cont. assignments:   0       1
+		Pseudo assignments:  3       3
+	Writing initial simulation snapshot: worklib.up_down_counter_tb:v
+
+-------------------------------------
+Relinquished control to SimVision...
+ncsim> 
+ncsim> source /home/install/INCISIVE152/tools/inca/files/ncsimrc
+ncsim> database -open waves -into waves.shm -default
+Created default SHM database waves
+ncsim> probe -create -shm up_down_counter_tb.clk up_down_counter_tb.counter up_down_counter_tb.rst up_down_counter_tb.up_down
+Created probe 1
+ncsim> run
+ncsim: *E,C58EXE: Coverage database file already exists in the test output directory './cov_work/scope/test', and will not be overwritten. Specify a different name for the test output directory or use the '-covoverwrite' option to overwrite the existing test output directory, and rerun the simulation.
+Simulation complete via $finish(1) at time 460 NS + 0
+./8b_counter_tb.v:53     $finish;
+ncsim> coverage -analyze
+
+coverage setup:
+  workdir  :  ./cov_work
+  dutinst  :  up_down_counter_tb(up_down_counter_tb)
+  scope    :  scope
+  testname :  test
+
+coverage files:
+  model(design data) :  ./cov_work/scope/icc_2147f5db_00000000.ucm
+  data               :  ./cov_work/scope/test/icc_2147f5db_00000000.ucd
+
+Launching IMC...
+
+ncsim> coverage -analyze
+
+coverage setup:
+  workdir  :  ./cov_work
+  dutinst  :  up_down_counter_tb(up_down_counter_tb)
+  scope    :  scope
+  testname :  test
+
+coverage files:
+  model(design data) :  ./cov_work/scope/icc_2147f5db_00000000.ucm (reused)
+  data               :  ./cov_work/scope/test/icc_2147f5db_00000000.ucd
+
+Launching IMC...
+
+ncsim> ^C
+ncsim> exit
+
+coverage setup:
+  workdir  :  ./cov_work
+  dutinst  :  up_down_counter_tb(up_down_counter_tb)
+  scope    :  scope
+  testname :  test
+
+coverage files:
+  model(design data) :  ./cov_work/scope/icc_2147f5db_00000000.ucm (reused)
+  data               :  ./cov_work/scope/test/icc_2147f5db_00000000.ucd
+TOOL:	irun(64)	15.20-s086: Exiting on Jun 06, 2026 at 14:07:26 IST  (total: 00:04:36)

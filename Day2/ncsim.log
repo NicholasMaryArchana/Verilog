@@ -1,0 +1,5 @@
+ncsim(64): 15.20-s086: (c) Copyright 1995-2020 Cadence Design Systems, Inc.
+ncsim: *E,DLCSMD: Dependent checksum module worklib.fa_test:v (VST) doesn't match with the checksum that's in the header of: snapshot worklib.fa_test:v (SSS).
+ncsim: *F,NOSIMU: Errors initializing simulation 'worklib.fa_test:v'.
+ncsim: Memory Usage - 38.6M program + 243.2M data = 281.9M total (283.9M Peak)
+ncsim: CPU Usage - 0.0s system + 0.0s user = 0.0s total (4.9s, 0.4% cpu)

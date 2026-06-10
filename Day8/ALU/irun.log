@@ -1,0 +1,1385 @@
+irun(64): 15.20-s086: (c) Copyright 1995-2020 Cadence Design Systems, Inc.
+TOOL:	irun(64)	15.20-s086: Started on Jun 09, 2026 at 11:18:56 IST
+irun
+	alu_netlist.v
+	alu_tb.v
+	/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v
+	-access +rwc
+	-gui
+Recompiling... reason: file './alu_netlist.v' is newer than expected.
+	expected: Mon Jun  8 15:25:49 2026
+	actual:   Tue Jun  9 11:18:49 2026
+file: alu_netlist.v
+	module worklib.bit_alu:v
+		errors: 0, warnings: 0
+file: alu_tb.v
+	module worklib.bit_alu_tb:v
+		errors: 0, warnings: 0
+		Caching library 'worklib' ....... Done
+	Elaborating the design hierarchy:
+	Top level design units:
+		bit_alu_tb
+		ANTENNA
+		ACHCONX2
+		ADDFHX1
+		ADDFHX2
+		ADDFHX4
+		ADDFHXL
+		ADDFX2
+		ADDFX4
+		ADDFXL
+		ADDHX1
+		ADDHX2
+		ADDHX4
+		ADDHXL
+		AND2X1
+		AND2X2
+		AND2X4
+		AND2X6
+		AND2X8
+		AND2XL
+		AND3X1
+		AND3X2
+		AND3X4
+		AND3X6
+		AND3X8
+		AND3XL
+		AND4X1
+		AND4X2
+		AND4X4
+		AND4X6
+		AND4X8
+		AND4XL
+		AO21X1
+		AO21X2
+		AO21X4
+		AO21XL
+		AO22X1
+		AO22X2
+		AO22X4
+		AO22XL
+		AOI211X1
+		AOI211X2
+		AOI211X4
+		AOI21X1
+		AOI21X2
+		AOI21X4
+		AOI221X1
+		AOI221X2
+		AOI221X4
+		AOI222X1
+		AOI222X2
+		AOI222X4
+		AOI22X1
+		AOI22X2
+		AOI22X4
+		AOI2BB1X1
+		AOI2BB1X2
+		AOI2BB1X4
+		AOI2BB2X1
+		AOI2BB2X2
+		AOI2BB2X4
+		AOI2BB2XL
+		AOI31X1
+		AOI31X2
+		AOI31X4
+		AOI31XL
+		AOI32X1
+		AOI32X2
+		AOI32X4
+		AOI33X1
+		AOI33X2
+		AOI33X4
+		AOI33XL
+		BMXIX2
+		BMXIX4
+		BUFX12
+		BUFX16
+		BUFX2
+		BUFX20
+		BUFX3
+		BUFX4
+		BUFX6
+		BUFX8
+		CLKAND2X12
+		CLKAND2X2
+		CLKAND2X3
+		CLKAND2X4
+		CLKAND2X6
+		CLKAND2X8
+		CLKBUFX12
+		CLKBUFX16
+		CLKBUFX2
+		CLKBUFX20
+		CLKBUFX3
+		CLKBUFX4
+		CLKBUFX6
+		CLKBUFX8
+		CLKINVX1
+		CLKINVX12
+		CLKINVX16
+		CLKINVX2
+		CLKINVX20
+		CLKINVX3
+		CLKINVX4
+		CLKINVX6
+		CLKINVX8
+		CLKMX2X12
+		CLKMX2X2
+		CLKMX2X3
+		CLKMX2X4
+		CLKMX2X6
+		CLKMX2X8
+		CLKXOR2X1
+		CLKXOR2X2
+		CLKXOR2X4
+		CLKXOR2X8
+		DFFHQX1
+		DFFHQX2
+		DFFHQX4
+		DFFHQX8
+		DFFNSRX1
+		DFFNSRX2
+		DFFNSRX4
+		DFFNSRXL
+		DFFQX1
+		DFFQX2
+		DFFQX4
+		DFFQXL
+		DFFRHQX1
+		DFFRHQX2
+		DFFRHQX4
+		DFFRHQX8
+		DFFRX1
+		DFFRX2
+		DFFRX4
+		DFFRXL
+		DFFSHQX1
+		DFFSHQX2
+		DFFSHQX4
+		DFFSHQX8
+		DFFSRHQX1
+		DFFSRHQX2
+		DFFSRHQX4
+		DFFSRHQX8
+		DFFSRX1
+		DFFSRX2
+		DFFSRX4
+		DFFSRXL
+		DFFSX1
+		DFFSX2
+		DFFSX4
+		DFFSXL
+		DFFTRX1
+		DFFTRX2
+		DFFTRX4
+		DFFTRXL
+		DFFX1
+		DFFX2
+		DFFX4
+		DFFXL
+		DLY1X1
+		DLY1X4
+		DLY2X1
+		DLY2X4
+		DLY3X1
+		DLY3X4
+		DLY4X1
+		DLY4X4
+		EDFFHQX1
+		EDFFHQX2
+		EDFFHQX4
+		EDFFHQX8
+		EDFFTRX1
+		EDFFTRX2
+		EDFFTRX4
+		EDFFTRXL
+		EDFFX1
+		EDFFX2
+		EDFFX4
+		EDFFXL
+		HOLDX1
+		INVX1
+		INVX12
+		INVX16
+		INVX2
+		INVX20
+		INVX3
+		INVX4
+		INVX6
+		INVX8
+		MDFFHQX1
+		MDFFHQX2
+		MDFFHQX4
+		MDFFHQX8
+		MX2X1
+		MX2X2
+		MX2X4
+		MX2X6
+		MX2X8
+		MX2XL
+		MX3X1
+		MX3X2
+		MX3X4
+		MX3XL
+		MX4X1
+		MX4X2
+		MX4X4
+		MX4XL
+		MXI2X1
+		MXI2X2
+		MXI2X4
+		MXI2X6
+		MXI2X8
+		MXI3X1
+		MXI3X2
+		MXI3X4
+		MXI3XL
+		MXI4X1
+		MXI4X2
+		MXI4X4
+		MXI4XL
+		NAND2BX1
+		NAND2BX2
+		NAND2BX4
+		NAND2X1
+		NAND2X2
+		NAND2X4
+		NAND2X6
+		NAND2X8
+		NAND3BX1
+		NAND3BX2
+		NAND3BX4
+		NAND3BXL
+		NAND3X1
+		NAND3X2
+		NAND3X4
+		NAND3X6
+		NAND3X8
+		NAND3XL
+		NAND4BBX1
+		NAND4BBX2
+		NAND4BBX4
+		NAND4BBXL
+		NAND4BX1
+		NAND4BX2
+		NAND4BX4
+		NAND4X1
+		NAND4X2
+		NAND4X4
+		NAND4X6
+		NAND4X8
+		NAND4XL
+		NOR2BX2
+		NOR2BX4
+		NOR2X1
+		NOR2X2
+		NOR2X4
+		NOR2X6
+		NOR2X8
+		NOR3BX1
+		NOR3BX2
+		NOR3BX4
+		NOR3X1
+		NOR3X2
+		NOR3X4
+		NOR3X6
+		NOR3X8
+		NOR4BBX1
+		NOR4BBX2
+		NOR4BBX4
+		NOR4BBXL
+		NOR4BX1
+		NOR4BX2
+		NOR4BX4
+		NOR4BXL
+		NOR4X1
+		NOR4X2
+		NOR4X4
+		NOR4X6
+		NOR4X8
+		NOR4XL
+		OA21X2
+		OA21X4
+		OA21XL
+		OA22X1
+		OA22X2
+		OA22X4
+		OA22XL
+		OAI211X1
+		OAI211X2
+		OAI211X4
+		OAI21X1
+		OAI21X2
+		OAI21X4
+		OAI221X1
+		OAI221X2
+		OAI221X4
+		OAI222X1
+		OAI222X2
+		OAI222X4
+		OAI222XL
+		OAI22X1
+		OAI22X2
+		OAI22X4
+		OAI2BB1X1
+		OAI2BB1X2
+		OAI2BB1X4
+		OAI2BB2X1
+		OAI2BB2X2
+		OAI2BB2X4
+		OAI2BB2XL
+		OAI31X1
+		OAI31X2
+		OAI31X4
+		OAI32X1
+		OAI32X2
+		OAI32X4
+		OAI32XL
+		OAI33X1
+		OAI33X2
+		OAI33X4
+		OAI33XL
+		OR2X2
+		OR2X4
+		OR2X6
+		OR2X8
+		OR2XL
+		OR3X1
+		OR3X2
+		OR3X4
+		OR3X6
+		OR3X8
+		OR3XL
+		OR4X1
+		OR4X2
+		OR4X4
+		OR4X6
+		OR4X8
+		SDFFHQX1
+		SDFFHQX2
+		SDFFHQX4
+		SDFFHQX8
+		SDFFNSRX1
+		SDFFNSRX2
+		SDFFNSRX4
+		SDFFNSRXL
+		SDFFQX1
+		SDFFQX2
+		SDFFQX4
+		SDFFQXL
+		SDFFRHQX1
+		SDFFRHQX2
+		SDFFRHQX4
+		SDFFRHQX8
+		SDFFRX1
+		SDFFRX2
+		SDFFRX4
+		SDFFRXL
+		SDFFSHQX1
+		SDFFSHQX2
+		SDFFSHQX4
+		SDFFSHQX8
+		SDFFSRHQX1
+		SDFFSRHQX2
+		SDFFSRHQX4
+		SDFFSRHQX8
+		SDFFSRX1
+		SDFFSRX2
+		SDFFSRX4
+		SDFFSRXL
+		SDFFSX1
+		SDFFSX2
+		SDFFSX4
+		SDFFSXL
+		SDFFTRX1
+		SDFFTRX2
+		SDFFTRX4
+		SDFFTRXL
+		SDFFX1
+		SDFFX2
+		SDFFX4
+		SDFFXL
+		SEDFFHQX1
+		SEDFFHQX2
+		SEDFFHQX4
+		SEDFFHQX8
+		SEDFFTRX1
+		SEDFFTRX2
+		SEDFFTRX4
+		SEDFFTRXL
+		SEDFFX1
+		SEDFFX2
+		SEDFFX4
+		SEDFFXL
+		SMDFFHQX1
+		SMDFFHQX2
+		SMDFFHQX4
+		SMDFFHQX8
+		TBUFX1
+		TBUFX12
+		TBUFX16
+		TBUFX2
+		TBUFX20
+		TBUFX3
+		TBUFX4
+		TBUFX6
+		TBUFX8
+		TBUFXL
+		TIEHI
+		TIELO
+		TLATNCAX12
+		TLATNCAX16
+		TLATNCAX2
+		TLATNCAX20
+		TLATNCAX3
+		TLATNCAX4
+		TLATNCAX6
+		TLATNCAX8
+		TLATNSRX1
+		TLATNSRX2
+		TLATNSRX4
+		TLATNSRXL
+		TLATNTSCAX12
+		TLATNTSCAX16
+		TLATNTSCAX2
+		TLATNTSCAX20
+		TLATNTSCAX3
+		TLATNTSCAX4
+		TLATNTSCAX6
+		TLATNTSCAX8
+		TLATNX1
+		TLATNX2
+		TLATNX4
+		TLATNXL
+		TLATSRX1
+		TLATSRX2
+		TLATSRX4
+		TLATSRXL
+		TLATX1
+		TLATX2
+		TLATX4
+		TLATXL
+		XNOR2X2
+		XNOR2X4
+		XNOR2XL
+		XNOR3X1
+		XNOR3XL
+		XOR2X1
+		XOR2X2
+		XOR2X4
+		XOR2XL
+		XOR3X1
+		XOR3XL
+     $recovery(posedge RN, posedge CK &&& D == 1'b1, trec$RN$CK, NOTIFIER);
+                                                              |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,4758|62): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (DFFRHQX1).
+     $recovery(posedge RN, posedge CK &&& D == 1'b1, trec$RN$CK, NOTIFIER);
+                                                              |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,4806|62): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (DFFRHQX2).
+     $recovery(posedge RN, posedge CK &&& D == 1'b1, trec$RN$CK, NOTIFIER);
+                                                              |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,4854|62): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (DFFRHQX4).
+     $recovery(posedge RN, posedge CK &&& D == 1'b1, trec$RN$CK, NOTIFIER);
+                                                              |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,4902|62): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (DFFRHQX8).
+     $recovery(posedge RN, posedge CK &&& D == 1'b1, trec$RN$CK, NOTIFIER);
+                                                              |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,4957|62): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (DFFRX1).
+     $recovery(posedge RN, posedge CK &&& D == 1'b1, trec$RN$CK, NOTIFIER);
+                                                              |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,5122|62): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (DFFRXL).
+     $hold (posedge CK, posedge E, thold_posedge$E$CK,  NOTIFIER);
+                                                    |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,6705|52): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (EDFFHQX1).
+     $hold (posedge CK, posedge E, thold_posedge$E$CK,  NOTIFIER);
+                                                    |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,6754|52): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (EDFFHQX2).
+     $hold (posedge CK, posedge E, thold_posedge$E$CK,  NOTIFIER);
+                                                    |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,6803|52): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (EDFFHQX4).
+     $hold (posedge CK, posedge E, thold_posedge$E$CK,  NOTIFIER);
+                                                    |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,6852|52): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (EDFFHQX8).
+     $hold (posedge CK &&& E_EQ_1_AN_RN_EQ_1 == 1'b1, negedge D, thold_negedge$D$CK,  NOTIFIER);
+                                                                                  |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,6911|82): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (EDFFTRX1).
+     $hold (posedge CK &&& RN == 1'b1, negedge E, thold_negedge$E$CK,  NOTIFIER);
+                                                                   |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,6913|67): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (EDFFTRX1).
+     $hold (posedge CK &&& E_EQ_1_AN_RN_EQ_1 == 1'b1, posedge D, thold_posedge$D$CK,  NOTIFIER);
+                                                                                  |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,6917|82): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (EDFFTRX1).
+     $hold (posedge CK &&& RN == 1'b1, posedge E, thold_posedge$E$CK,  NOTIFIER);
+                                                                   |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,6919|67): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (EDFFTRX1).
+     $hold (posedge CK, posedge RN, thold_posedge$RN$CK,  NOTIFIER);
+                                                      |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,6921|54): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (EDFFTRX1).
+     $hold (posedge CK &&& E_EQ_1_AN_RN_EQ_1 == 1'b1, negedge D, thold_negedge$D$CK,  NOTIFIER);
+                                                                                  |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,6980|82): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (EDFFTRX2).
+     $hold (posedge CK &&& RN == 1'b1, negedge E, thold_negedge$E$CK,  NOTIFIER);
+                                                                   |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,6982|67): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (EDFFTRX2).
+     $hold (posedge CK &&& E_EQ_1_AN_RN_EQ_1 == 1'b1, posedge D, thold_posedge$D$CK,  NOTIFIER);
+                                                                                  |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,6986|82): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (EDFFTRX2).
+     $hold (posedge CK &&& RN == 1'b1, posedge E, thold_posedge$E$CK,  NOTIFIER);
+                                                                   |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,6988|67): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (EDFFTRX2).
+     $hold (posedge CK, posedge RN, thold_posedge$RN$CK,  NOTIFIER);
+                                                      |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,6990|54): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (EDFFTRX2).
+     $hold (posedge CK &&& E_EQ_1_AN_RN_EQ_1 == 1'b1, negedge D, thold_negedge$D$CK,  NOTIFIER);
+                                                                                  |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,7049|82): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (EDFFTRX4).
+     $hold (posedge CK &&& RN == 1'b1, negedge E, thold_negedge$E$CK,  NOTIFIER);
+                                                                   |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,7051|67): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (EDFFTRX4).
+     $hold (posedge CK &&& E_EQ_1_AN_RN_EQ_1 == 1'b1, posedge D, thold_posedge$D$CK,  NOTIFIER);
+                                                                                  |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,7055|82): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (EDFFTRX4).
+     $hold (posedge CK &&& RN == 1'b1, posedge E, thold_posedge$E$CK,  NOTIFIER);
+                                                                   |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,7057|67): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (EDFFTRX4).
+     $hold (posedge CK, posedge RN, thold_posedge$RN$CK,  NOTIFIER);
+                                                      |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,7059|54): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (EDFFTRX4).
+     $hold (posedge CK &&& E_EQ_1_AN_RN_EQ_1 == 1'b1, negedge D, thold_negedge$D$CK,  NOTIFIER);
+                                                                                  |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,7118|82): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (EDFFTRXL).
+     $hold (posedge CK &&& RN == 1'b1, negedge E, thold_negedge$E$CK,  NOTIFIER);
+                                                                   |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,7120|67): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (EDFFTRXL).
+     $hold (posedge CK &&& E_EQ_1_AN_RN_EQ_1 == 1'b1, posedge D, thold_posedge$D$CK,  NOTIFIER);
+                                                                                  |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,7124|82): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (EDFFTRXL).
+     $hold (posedge CK &&& RN == 1'b1, posedge E, thold_posedge$E$CK,  NOTIFIER);
+                                                                   |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,7126|67): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (EDFFTRXL).
+     $hold (posedge CK, posedge RN, thold_posedge$RN$CK,  NOTIFIER);
+                                                      |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,7128|54): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (EDFFTRXL).
+     $hold (posedge CK &&& E == 1'b1, posedge D, thold_posedge$D$CK,  NOTIFIER);
+                                                                  |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,7180|66): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (EDFFX1).
+     $hold (posedge CK, posedge E, thold_posedge$E$CK,  NOTIFIER);
+                                                    |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,7182|52): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (EDFFX1).
+     $hold (posedge CK &&& E == 1'b1, posedge D, thold_posedge$D$CK,  NOTIFIER);
+                                                                  |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,7234|66): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (EDFFX2).
+     $hold (posedge CK, posedge E, thold_posedge$E$CK,  NOTIFIER);
+                                                    |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,7236|52): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (EDFFX2).
+     $hold (posedge CK &&& E == 1'b1, posedge D, thold_posedge$D$CK,  NOTIFIER);
+                                                                  |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,7288|66): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (EDFFX4).
+     $hold (posedge CK, posedge E, thold_posedge$E$CK,  NOTIFIER);
+                                                    |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,7290|52): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (EDFFX4).
+     $hold (posedge CK &&& E == 1'b1, posedge D, thold_posedge$D$CK,  NOTIFIER);
+                                                                  |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,7342|66): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (EDFFXL).
+     $hold (posedge CK, posedge E, thold_posedge$E$CK,  NOTIFIER);
+                                                    |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,7344|52): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (EDFFXL).
+     $hold (posedge CK &&& SE == 1'b0, posedge D, thold_posedge$D$CK,  NOTIFIER);
+                                                                   |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,14162|67): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (SDFFQX1).
+     $hold (posedge CK &&& SE == 1'b1, posedge SI, thold_posedge$SI$CK,  NOTIFIER);
+                                                                     |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,14166|69): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (SDFFQX1).
+     $hold (posedge CK &&& SE == 1'b0, posedge D, thold_posedge$D$CK,  NOTIFIER);
+                                                                   |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,14219|67): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (SDFFQX2).
+     $hold (posedge CK &&& SE == 1'b1, posedge SI, thold_posedge$SI$CK,  NOTIFIER);
+                                                                     |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,14223|69): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (SDFFQX2).
+     $hold (posedge CK &&& SE == 1'b0, posedge D, thold_posedge$D$CK,  NOTIFIER);
+                                                                   |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,14333|67): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (SDFFQXL).
+     $recovery(posedge RN, posedge CK, trec$RN$CK, NOTIFIER);
+                                                |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,14545|48): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (SDFFRHQX4).
+     $recovery(posedge RN, posedge CK, trec$RN$CK, NOTIFIER);
+                                                |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,14615|48): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (SDFFRHQX8).
+     $hold (posedge CK &&& RN_EQ_1_AN_SE_EQ_0 == 1'b1, posedge D, thold_posedge$D$CK,  NOTIFIER);
+                                                                                   |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,14687|83): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (SDFFRX1).
+     $hold (posedge CK &&& RN_EQ_1_AN_SE_EQ_1 == 1'b1, posedge SI, thold_posedge$SI$CK,  NOTIFIER);
+                                                                                     |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,14691|85): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (SDFFRX1).
+     $hold (posedge CK &&& RN_EQ_1_AN_SE_EQ_0 == 1'b1, posedge D, thold_posedge$D$CK,  NOTIFIER);
+                                                                                   |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,14764|83): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (SDFFRX2).
+     $recovery(posedge RN, posedge CK, trec$RN$CK, NOTIFIER);
+                                                |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,14769|48): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (SDFFRX2).
+     $hold (posedge CK &&& RN_EQ_1_AN_SE_EQ_0 == 1'b1, posedge D, thold_posedge$D$CK,  NOTIFIER);
+                                                                                   |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,14841|83): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (SDFFRX4).
+     $hold (posedge CK &&& RN_EQ_1_AN_SE_EQ_1 == 1'b1, posedge SI, thold_posedge$SI$CK,  NOTIFIER);
+                                                                                     |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,14845|85): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (SDFFRX4).
+     $recovery(posedge RN, posedge CK, trec$RN$CK, NOTIFIER);
+                                                |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,14846|48): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (SDFFRX4).
+     $hold (posedge CK &&& RN_EQ_1_AN_SE_EQ_0 == 1'b1, posedge D, thold_posedge$D$CK,  NOTIFIER);
+                                                                                   |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,14918|83): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (SDFFRXL).
+     $hold (posedge CK &&& RN_EQ_1_AN_SE_EQ_1 == 1'b1, posedge SI, thold_posedge$SI$CK,  NOTIFIER);
+                                                                                     |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,14922|85): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (SDFFRXL).
+     $hold (posedge CK &&& RN_EQ_1_AN_SE_EQ_0_AN_SN_EQ_1 == 1'b1, posedge D, thold_posedge$D$CK,  NOTIFIER);
+                                                                                              |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,15624|94): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (SDFFSRX1).
+     $hold (posedge CK &&& RN_EQ_1_AN_SE_EQ_1_AN_SN_EQ_1 == 1'b1, posedge SI, thold_posedge$SI$CK,  NOTIFIER);
+                                                                                                |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,15628|96): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (SDFFSRX1).
+     $hold (posedge CK &&& RN_EQ_1_AN_SE_EQ_0_AN_SN_EQ_1 == 1'b1, posedge D, thold_posedge$D$CK,  NOTIFIER);
+                                                                                              |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,15718|94): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (SDFFSRX2).
+     $hold (posedge CK &&& RN_EQ_1_AN_SE_EQ_1_AN_SN_EQ_1 == 1'b1, posedge SI, thold_posedge$SI$CK,  NOTIFIER);
+                                                                                                |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,15722|96): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (SDFFSRX2).
+     $hold (posedge CK &&& RN_EQ_1_AN_SE_EQ_0_AN_SN_EQ_1 == 1'b1, posedge D, thold_posedge$D$CK,  NOTIFIER);
+                                                                                              |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,15906|94): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (SDFFSRXL).
+     $hold (posedge CK &&& RN_EQ_1_AN_SE_EQ_1_AN_SN_EQ_1 == 1'b1, posedge SI, thold_posedge$SI$CK,  NOTIFIER);
+                                                                                                |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,15910|96): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (SDFFSRXL).
+     $hold (posedge CK &&& RN_EQ_1_AN_SE_EQ_0 == 1'b1, posedge D, thold_posedge$D$CK,  NOTIFIER);
+                                                                                   |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,16295|83): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (SDFFTRX1).
+     $hold (posedge CK &&& D_EQ_1_AN_SE_EQ_0 == 1'b1, posedge RN, thold_posedge$RN$CK,  NOTIFIER);
+                                                                                    |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,16297|84): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (SDFFTRX1).
+     $hold (posedge CK &&& SE == 1'b1, posedge SI, thold_posedge$SI$CK,  NOTIFIER);
+                                                                     |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,16301|69): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (SDFFTRX1).
+     $hold (posedge CK &&& RN_EQ_1_AN_SE_EQ_0 == 1'b1, posedge D, thold_posedge$D$CK,  NOTIFIER);
+                                                                                   |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,16371|83): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (SDFFTRX2).
+     $hold (posedge CK &&& D_EQ_1_AN_SE_EQ_0 == 1'b1, posedge RN, thold_posedge$RN$CK,  NOTIFIER);
+                                                                                    |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,16373|84): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (SDFFTRX2).
+     $hold (posedge CK &&& SE == 1'b1, posedge SI, thold_posedge$SI$CK,  NOTIFIER);
+                                                                     |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,16377|69): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (SDFFTRX2).
+     $hold (posedge CK &&& RN_EQ_1_AN_SE_EQ_0 == 1'b1, posedge D, thold_posedge$D$CK,  NOTIFIER);
+                                                                                   |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,16447|83): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (SDFFTRX4).
+     $hold (posedge CK &&& D_EQ_1_AN_SE_EQ_0 == 1'b1, posedge RN, thold_posedge$RN$CK,  NOTIFIER);
+                                                                                    |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,16449|84): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (SDFFTRX4).
+     $hold (posedge CK &&& SE == 1'b1, posedge SI, thold_posedge$SI$CK,  NOTIFIER);
+                                                                     |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,16453|69): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (SDFFTRX4).
+     $hold (posedge CK &&& RN_EQ_1_AN_SE_EQ_0 == 1'b1, posedge D, thold_posedge$D$CK,  NOTIFIER);
+                                                                                   |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,16523|83): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (SDFFTRXL).
+     $hold (posedge CK &&& D_EQ_1_AN_SE_EQ_0 == 1'b1, posedge RN, thold_posedge$RN$CK,  NOTIFIER);
+                                                                                    |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,16525|84): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (SDFFTRXL).
+     $hold (posedge CK &&& SE == 1'b1, posedge SI, thold_posedge$SI$CK,  NOTIFIER);
+                                                                     |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,16529|69): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (SDFFTRXL).
+     $hold (posedge CK &&& SE == 1'b0, posedge D, thold_posedge$D$CK,  NOTIFIER);
+                                                                   |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,16587|67): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (SDFFX1).
+     $hold (posedge CK &&& SE == 1'b1, posedge SI, thold_posedge$SI$CK,  NOTIFIER);
+                                                                     |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,16591|69): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (SDFFX1).
+     $hold (posedge CK &&& SE == 1'b0, posedge D, thold_posedge$D$CK,  NOTIFIER);
+                                                                   |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,16649|67): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (SDFFX2).
+     $hold (posedge CK &&& SE == 1'b1, posedge SI, thold_posedge$SI$CK,  NOTIFIER);
+                                                                     |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,16653|69): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (SDFFX2).
+     $hold (posedge CK &&& SE == 1'b0, posedge D, thold_posedge$D$CK,  NOTIFIER);
+                                                                   |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,16711|67): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (SDFFX4).
+     $hold (posedge CK &&& SE == 1'b1, posedge SI, thold_posedge$SI$CK,  NOTIFIER);
+                                                                     |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,16715|69): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (SDFFX4).
+     $hold (posedge CK &&& SE == 1'b0, posedge D, thold_posedge$D$CK,  NOTIFIER);
+                                                                   |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,16773|67): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (SDFFXL).
+     $hold (posedge CK &&& SE == 1'b1, posedge SI, thold_posedge$SI$CK,  NOTIFIER);
+                                                                     |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,16777|69): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (SDFFXL).
+     $hold (posedge CK &&& E_EQ_1_AN_SE_EQ_0 == 1'b1, posedge D, thold_posedge$D$CK,  NOTIFIER);
+                                                                                  |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,16841|82): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (SEDFFHQX1).
+     $hold (posedge CK &&& SE == 1'b0, posedge E, thold_posedge$E$CK,  NOTIFIER);
+                                                                   |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,16843|67): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (SEDFFHQX1).
+     $hold (posedge CK &&& E_EQ_1_AN_SE_EQ_0 == 1'b1, posedge D, thold_posedge$D$CK,  NOTIFIER);
+                                                                                  |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,16911|82): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (SEDFFHQX2).
+     $hold (posedge CK &&& SE == 1'b0, posedge E, thold_posedge$E$CK,  NOTIFIER);
+                                                                   |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,16913|67): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (SEDFFHQX2).
+     $hold (posedge CK &&& E_EQ_1_AN_SE_EQ_0 == 1'b1, posedge D, thold_posedge$D$CK,  NOTIFIER);
+                                                                                  |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,16981|82): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (SEDFFHQX4).
+     $hold (posedge CK &&& SE == 1'b0, posedge E, thold_posedge$E$CK,  NOTIFIER);
+                                                                   |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,16983|67): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (SEDFFHQX4).
+     $hold (posedge CK &&& E_EQ_1_AN_SE_EQ_0 == 1'b1, posedge D, thold_posedge$D$CK,  NOTIFIER);
+                                                                                  |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,17051|82): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (SEDFFHQX8).
+     $hold (posedge CK &&& SE == 1'b0, posedge E, thold_posedge$E$CK,  NOTIFIER);
+                                                                   |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,17053|67): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (SEDFFHQX8).
+     $hold (posedge CK &&& E_EQ_1_AN_RN_EQ_1_AN_SE_EQ_0 == 1'b1, negedge D, thold_negedge$D$CK,  NOTIFIER);
+                                                                                             |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,17130|93): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (SEDFFTRX1).
+     $hold (posedge CK &&& RN_EQ_1_AN_SE_EQ_0 == 1'b1, negedge E, thold_negedge$E$CK,  NOTIFIER);
+                                                                                   |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,17132|83): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (SEDFFTRX1).
+     $hold (posedge CK &&& SE == 1'b0, negedge RN, thold_negedge$RN$CK,  NOTIFIER);
+                                                                     |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,17134|69): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (SEDFFTRX1).
+     $hold (posedge CK &&& E_EQ_1_AN_RN_EQ_1_AN_SE_EQ_0 == 1'b1, posedge D, thold_posedge$D$CK,  NOTIFIER);
+                                                                                             |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,17140|93): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (SEDFFTRX1).
+     $hold (posedge CK &&& RN_EQ_1_AN_SE_EQ_0 == 1'b1, posedge E, thold_posedge$E$CK,  NOTIFIER);
+                                                                                   |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,17142|83): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (SEDFFTRX1).
+     $hold (posedge CK &&& SE == 1'b0, posedge RN, thold_posedge$RN$CK,  NOTIFIER);
+                                                                     |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,17144|69): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (SEDFFTRX1).
+     $hold (posedge CK &&& SE == 1'b1, posedge SI, thold_posedge$SI$CK,  NOTIFIER);
+                                                                     |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,17148|69): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (SEDFFTRX1).
+     $hold (posedge CK &&& E_EQ_1_AN_RN_EQ_1_AN_SE_EQ_0 == 1'b1, negedge D, thold_negedge$D$CK,  NOTIFIER);
+                                                                                             |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,17221|93): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (SEDFFTRX2).
+     $hold (posedge CK &&& RN_EQ_1_AN_SE_EQ_0 == 1'b1, negedge E, thold_negedge$E$CK,  NOTIFIER);
+                                                                                   |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,17223|83): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (SEDFFTRX2).
+     $hold (posedge CK &&& SE == 1'b0, negedge RN, thold_negedge$RN$CK,  NOTIFIER);
+                                                                     |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,17225|69): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (SEDFFTRX2).
+     $hold (posedge CK &&& E_EQ_1_AN_RN_EQ_1_AN_SE_EQ_0 == 1'b1, posedge D, thold_posedge$D$CK,  NOTIFIER);
+                                                                                             |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,17231|93): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (SEDFFTRX2).
+     $hold (posedge CK &&& RN_EQ_1_AN_SE_EQ_0 == 1'b1, posedge E, thold_posedge$E$CK,  NOTIFIER);
+                                                                                   |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,17233|83): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (SEDFFTRX2).
+     $hold (posedge CK &&& SE == 1'b0, posedge RN, thold_posedge$RN$CK,  NOTIFIER);
+                                                                     |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,17235|69): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (SEDFFTRX2).
+     $hold (posedge CK &&& SE == 1'b1, posedge SI, thold_posedge$SI$CK,  NOTIFIER);
+                                                                     |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,17239|69): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (SEDFFTRX2).
+     $hold (posedge CK &&& E_EQ_1_AN_RN_EQ_1_AN_SE_EQ_0 == 1'b1, negedge D, thold_negedge$D$CK,  NOTIFIER);
+                                                                                             |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,17312|93): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (SEDFFTRX4).
+     $hold (posedge CK &&& RN_EQ_1_AN_SE_EQ_0 == 1'b1, negedge E, thold_negedge$E$CK,  NOTIFIER);
+                                                                                   |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,17314|83): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (SEDFFTRX4).
+     $hold (posedge CK &&& SE == 1'b0, negedge RN, thold_negedge$RN$CK,  NOTIFIER);
+                                                                     |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,17316|69): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (SEDFFTRX4).
+     $hold (posedge CK &&& E_EQ_1_AN_RN_EQ_1_AN_SE_EQ_0 == 1'b1, posedge D, thold_posedge$D$CK,  NOTIFIER);
+                                                                                             |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,17322|93): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (SEDFFTRX4).
+     $hold (posedge CK &&& RN_EQ_1_AN_SE_EQ_0 == 1'b1, posedge E, thold_posedge$E$CK,  NOTIFIER);
+                                                                                   |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,17324|83): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (SEDFFTRX4).
+     $hold (posedge CK &&& SE == 1'b0, posedge RN, thold_posedge$RN$CK,  NOTIFIER);
+                                                                     |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,17326|69): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (SEDFFTRX4).
+     $hold (posedge CK &&& SE == 1'b1, posedge SI, thold_posedge$SI$CK,  NOTIFIER);
+                                                                     |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,17330|69): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (SEDFFTRX4).
+     $hold (posedge CK &&& E_EQ_1_AN_RN_EQ_1_AN_SE_EQ_0 == 1'b1, negedge D, thold_negedge$D$CK,  NOTIFIER);
+                                                                                             |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,17403|93): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (SEDFFTRXL).
+     $hold (posedge CK &&& RN_EQ_1_AN_SE_EQ_0 == 1'b1, negedge E, thold_negedge$E$CK,  NOTIFIER);
+                                                                                   |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,17405|83): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (SEDFFTRXL).
+     $hold (posedge CK &&& SE == 1'b0, negedge RN, thold_negedge$RN$CK,  NOTIFIER);
+                                                                     |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,17407|69): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (SEDFFTRXL).
+     $hold (posedge CK &&& E_EQ_1_AN_RN_EQ_1_AN_SE_EQ_0 == 1'b1, posedge D, thold_posedge$D$CK,  NOTIFIER);
+                                                                                             |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,17413|93): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (SEDFFTRXL).
+     $hold (posedge CK &&& RN_EQ_1_AN_SE_EQ_0 == 1'b1, posedge E, thold_posedge$E$CK,  NOTIFIER);
+                                                                                   |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,17415|83): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (SEDFFTRXL).
+     $hold (posedge CK &&& SE == 1'b0, posedge RN, thold_posedge$RN$CK,  NOTIFIER);
+                                                                     |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,17417|69): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (SEDFFTRXL).
+     $hold (posedge CK &&& SE == 1'b1, posedge SI, thold_posedge$SI$CK,  NOTIFIER);
+                                                                     |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,17421|69): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (SEDFFTRXL).
+     $hold (posedge CK &&& E_EQ_1_AN_SE_EQ_0 == 1'b1, negedge D, thold_negedge$D$CK,  NOTIFIER);
+                                                                                  |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,17482|82): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (SEDFFX1).
+     $hold (posedge CK &&& E_EQ_1_AN_SE_EQ_0 == 1'b1, posedge D, thold_posedge$D$CK,  NOTIFIER);
+                                                                                  |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,17490|82): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (SEDFFX1).
+     $hold (posedge CK &&& SE == 1'b0, posedge E, thold_posedge$E$CK,  NOTIFIER);
+                                                                   |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,17492|67): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (SEDFFX1).
+     $hold (posedge CK &&& SE == 1'b1, posedge SI, thold_posedge$SI$CK,  NOTIFIER);
+                                                                     |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,17496|69): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (SEDFFX1).
+     $hold (posedge CK &&& E_EQ_1_AN_SE_EQ_0 == 1'b1, posedge D, thold_posedge$D$CK,  NOTIFIER);
+                                                                                  |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,17565|82): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (SEDFFX2).
+     $hold (posedge CK &&& SE == 1'b0, posedge E, thold_posedge$E$CK,  NOTIFIER);
+                                                                   |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,17567|67): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (SEDFFX2).
+     $hold (posedge CK &&& SE == 1'b1, posedge SI, thold_posedge$SI$CK,  NOTIFIER);
+                                                                     |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,17571|69): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (SEDFFX2).
+     $hold (posedge CK &&& E_EQ_1_AN_SE_EQ_0 == 1'b1, posedge D, thold_posedge$D$CK,  NOTIFIER);
+                                                                                  |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,17640|82): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (SEDFFX4).
+     $hold (posedge CK &&& SE == 1'b0, posedge E, thold_posedge$E$CK,  NOTIFIER);
+                                                                   |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,17642|67): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (SEDFFX4).
+     $hold (posedge CK &&& SE == 1'b1, posedge SI, thold_posedge$SI$CK,  NOTIFIER);
+                                                                     |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,17646|69): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (SEDFFX4).
+     $hold (posedge CK &&& E_EQ_1_AN_SE_EQ_0 == 1'b1, negedge D, thold_negedge$D$CK,  NOTIFIER);
+                                                                                  |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,17707|82): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (SEDFFXL).
+     $hold (posedge CK &&& E_EQ_1_AN_SE_EQ_0 == 1'b1, posedge D, thold_posedge$D$CK,  NOTIFIER);
+                                                                                  |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,17715|82): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (SEDFFXL).
+     $hold (posedge CK &&& SE == 1'b0, posedge E, thold_posedge$E$CK,  NOTIFIER);
+                                                                   |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,17717|67): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (SEDFFXL).
+     $hold (posedge CK &&& SE == 1'b1, posedge SI, thold_posedge$SI$CK,  NOTIFIER);
+                                                                     |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,17721|69): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (SEDFFXL).
+     $hold (posedge CK &&& S0_EQ_0_AN_SE_EQ_0 == 1'b1, posedge D0, thold_posedge$D0$CK,  NOTIFIER);
+                                                                                     |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,17794|85): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (SMDFFHQX1).
+     $hold (posedge CK &&& S0_EQ_1_AN_SE_EQ_0 == 1'b1, posedge D1, thold_posedge$D1$CK,  NOTIFIER);
+                                                                                     |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,17796|85): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (SMDFFHQX1).
+     $hold (posedge CK &&& S0_EQ_0_AN_SE_EQ_0 == 1'b1, posedge D0, thold_posedge$D0$CK,  NOTIFIER);
+                                                                                     |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,17875|85): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (SMDFFHQX2).
+     $hold (posedge CK &&& S0_EQ_1_AN_SE_EQ_0 == 1'b1, posedge D1, thold_posedge$D1$CK,  NOTIFIER);
+                                                                                     |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,17877|85): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (SMDFFHQX2).
+     $hold (posedge CK &&& S0_EQ_0_AN_SE_EQ_0 == 1'b1, posedge D0, thold_posedge$D0$CK,  NOTIFIER);
+                                                                                     |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,17956|85): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (SMDFFHQX4).
+     $hold (posedge CK &&& S0_EQ_1_AN_SE_EQ_0 == 1'b1, posedge D1, thold_posedge$D1$CK,  NOTIFIER);
+                                                                                     |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,17958|85): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (SMDFFHQX4).
+     $hold (posedge CK &&& S0_EQ_0_AN_SE_EQ_0 == 1'b1, posedge D0, thold_posedge$D0$CK,  NOTIFIER);
+                                                                                     |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,18037|85): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (SMDFFHQX8).
+     $hold (posedge CK &&& S0_EQ_1_AN_SE_EQ_0 == 1'b1, posedge D1, thold_posedge$D1$CK,  NOTIFIER);
+                                                                                     |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,18039|85): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (SMDFFHQX8).
+     $hold (posedge CK, posedge E, thold_posedge$E$CK,  NOTIFIER);
+                                                    |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,18386|52): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (TLATNCAX12).
+     $hold (posedge CK, posedge E, thold_posedge$E$CK,  NOTIFIER);
+                                                    |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,18424|52): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (TLATNCAX16).
+     $hold (posedge CK, posedge E, thold_posedge$E$CK,  NOTIFIER);
+                                                    |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,18500|52): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (TLATNCAX20).
+     $hold (posedge CK, posedge E, thold_posedge$E$CK,  NOTIFIER);
+                                                    |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,18614|52): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (TLATNCAX6).
+     $hold (posedge CK, posedge E, thold_posedge$E$CK,  NOTIFIER);
+                                                    |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,18652|52): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (TLATNCAX8).
+     $hold (posedge GN &&& RN_EQ_1_AN_SN_EQ_1 == 1'b1, negedge D, thold_negedge$D$GN,  NOTIFIER);
+                                                                                   |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,18728|83): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (TLATNSRX1).
+     $hold (posedge GN &&& D_EQ_1_AN_SN_EQ_1 == 1'b1, posedge RN, thold_posedge$RN$GN,  NOTIFIER);
+                                                                                    |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,18732|84): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (TLATNSRX1).
+     $hold (posedge GN &&& RN_EQ_1_AN_SN_EQ_1 == 1'b1, negedge D, thold_negedge$D$GN,  NOTIFIER);
+                                                                                   |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,18814|83): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (TLATNSRX2).
+     $hold (posedge GN &&& D_EQ_1_AN_SN_EQ_1 == 1'b1, posedge RN, thold_posedge$RN$GN,  NOTIFIER);
+                                                                                    |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,18818|84): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (TLATNSRX2).
+     $hold (posedge GN &&& RN_EQ_1_AN_SN_EQ_1 == 1'b1, negedge D, thold_negedge$D$GN,  NOTIFIER);
+                                                                                   |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,18900|83): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (TLATNSRX4).
+     $hold (posedge GN &&& D_EQ_1_AN_SN_EQ_1 == 1'b1, posedge RN, thold_posedge$RN$GN,  NOTIFIER);
+                                                                                    |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,18904|84): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (TLATNSRX4).
+     $hold (posedge GN &&& D_EQ_1_AN_SN_EQ_1 == 1'b1, posedge RN, thold_posedge$RN$GN,  NOTIFIER);
+                                                                                    |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,18990|84): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (TLATNSRXL).
+     $hold (posedge CK &&& SE == 1'b0, negedge E, thold_negedge$E$CK,  NOTIFIER);
+                                                                   |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,19038|67): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (TLATNTSCAX12).
+     $hold (posedge CK &&& E == 1'b0, negedge SE, thold_negedge$SE$CK,  NOTIFIER);
+                                                                    |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,19040|68): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (TLATNTSCAX12).
+     $hold (posedge CK &&& SE == 1'b0, posedge E, thold_posedge$E$CK,  NOTIFIER);
+                                                                   |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,19042|67): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (TLATNTSCAX12).
+     $hold (posedge CK &&& E == 1'b0, posedge SE, thold_posedge$SE$CK,  NOTIFIER);
+                                                                    |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,19044|68): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (TLATNTSCAX12).
+     $hold (posedge CK &&& SE == 1'b0, negedge E, thold_negedge$E$CK,  NOTIFIER);
+                                                                   |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,19086|67): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (TLATNTSCAX16).
+     $hold (posedge CK &&& E == 1'b0, negedge SE, thold_negedge$SE$CK,  NOTIFIER);
+                                                                    |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,19088|68): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (TLATNTSCAX16).
+     $hold (posedge CK &&& SE == 1'b0, posedge E, thold_posedge$E$CK,  NOTIFIER);
+                                                                   |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,19090|67): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (TLATNTSCAX16).
+     $hold (posedge CK &&& E == 1'b0, posedge SE, thold_posedge$SE$CK,  NOTIFIER);
+                                                                    |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,19092|68): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (TLATNTSCAX16).
+     $hold (posedge CK &&& SE == 1'b0, negedge E, thold_negedge$E$CK,  NOTIFIER);
+                                                                   |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,19134|67): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (TLATNTSCAX2).
+     $hold (posedge CK &&& E == 1'b0, negedge SE, thold_negedge$SE$CK,  NOTIFIER);
+                                                                    |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,19136|68): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (TLATNTSCAX2).
+     $hold (posedge CK &&& E == 1'b0, negedge SE, thold_negedge$SE$CK,  NOTIFIER);
+                                                                    |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,19184|68): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (TLATNTSCAX20).
+     $hold (posedge CK &&& SE == 1'b0, posedge E, thold_posedge$E$CK,  NOTIFIER);
+                                                                   |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,19186|67): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (TLATNTSCAX20).
+     $hold (posedge CK &&& E == 1'b0, posedge SE, thold_posedge$SE$CK,  NOTIFIER);
+                                                                    |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,19188|68): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (TLATNTSCAX20).
+     $hold (posedge CK &&& SE == 1'b0, negedge E, thold_negedge$E$CK,  NOTIFIER);
+                                                                   |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,19230|67): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (TLATNTSCAX3).
+     $hold (posedge CK &&& E == 1'b0, negedge SE, thold_negedge$SE$CK,  NOTIFIER);
+                                                                    |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,19232|68): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (TLATNTSCAX3).
+     $hold (posedge CK &&& SE == 1'b0, negedge E, thold_negedge$E$CK,  NOTIFIER);
+                                                                   |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,19278|67): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (TLATNTSCAX4).
+     $hold (posedge CK &&& E == 1'b0, negedge SE, thold_negedge$SE$CK,  NOTIFIER);
+                                                                    |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,19280|68): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (TLATNTSCAX4).
+     $hold (posedge CK &&& E == 1'b0, posedge SE, thold_posedge$SE$CK,  NOTIFIER);
+                                                                    |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,19284|68): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (TLATNTSCAX4).
+     $hold (posedge CK &&& SE == 1'b0, negedge E, thold_negedge$E$CK,  NOTIFIER);
+                                                                   |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,19326|67): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (TLATNTSCAX6).
+     $hold (posedge CK &&& E == 1'b0, negedge SE, thold_negedge$SE$CK,  NOTIFIER);
+                                                                    |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,19328|68): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (TLATNTSCAX6).
+     $hold (posedge CK &&& SE == 1'b0, posedge E, thold_posedge$E$CK,  NOTIFIER);
+                                                                   |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,19330|67): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (TLATNTSCAX6).
+     $hold (posedge CK &&& E == 1'b0, posedge SE, thold_posedge$SE$CK,  NOTIFIER);
+                                                                    |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,19332|68): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (TLATNTSCAX6).
+     $hold (posedge CK &&& SE == 1'b0, negedge E, thold_negedge$E$CK,  NOTIFIER);
+                                                                   |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,19374|67): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (TLATNTSCAX8).
+     $hold (posedge CK &&& E == 1'b0, negedge SE, thold_negedge$SE$CK,  NOTIFIER);
+                                                                    |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,19376|68): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (TLATNTSCAX8).
+     $hold (posedge CK &&& SE == 1'b0, posedge E, thold_posedge$E$CK,  NOTIFIER);
+                                                                   |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,19378|67): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (TLATNTSCAX8).
+     $hold (posedge CK &&& E == 1'b0, posedge SE, thold_posedge$SE$CK,  NOTIFIER);
+                                                                    |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,19380|68): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (TLATNTSCAX8).
+     $hold (posedge GN, posedge D, thold_posedge$D$GN,  NOTIFIER);
+                                                    |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,19428|52): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (TLATNX1).
+     $hold (posedge GN, posedge D, thold_posedge$D$GN,  NOTIFIER);
+                                                    |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,19476|52): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (TLATNX2).
+     $hold (posedge GN, negedge D, thold_negedge$D$GN,  NOTIFIER);
+                                                    |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,19522|52): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (TLATNX4).
+     $hold (posedge GN, posedge D, thold_posedge$D$GN,  NOTIFIER);
+                                                    |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,19524|52): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (TLATNX4).
+     $hold (negedge G &&& RN_EQ_1_AN_SN_EQ_1 == 1'b1, negedge D, thold_negedge$D$G,  NOTIFIER);
+                                                                                 |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,19647|81): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (TLATSRX1).
+     $hold (negedge G &&& D_EQ_1_AN_SN_EQ_1 == 1'b1, posedge RN, thold_posedge$RN$G,  NOTIFIER);
+                                                                                  |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,19651|82): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (TLATSRX1).
+     $hold (negedge G &&& RN_EQ_1_AN_SN_EQ_1 == 1'b1, negedge D, thold_negedge$D$G,  NOTIFIER);
+                                                                                 |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,19732|81): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (TLATSRX2).
+     $hold (negedge G &&& D_EQ_1_AN_SN_EQ_1 == 1'b1, posedge RN, thold_posedge$RN$G,  NOTIFIER);
+                                                                                  |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,19736|82): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (TLATSRX2).
+     $hold (negedge G &&& RN_EQ_1_AN_SN_EQ_1 == 1'b1, negedge D, thold_negedge$D$G,  NOTIFIER);
+                                                                                 |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,19817|81): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (TLATSRX4).
+     $hold (negedge G &&& D_EQ_1_AN_SN_EQ_1 == 1'b1, posedge RN, thold_posedge$RN$G,  NOTIFIER);
+                                                                                  |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,19821|82): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (TLATSRX4).
+     $hold (negedge G &&& RN_EQ_1_AN_SN_EQ_1 == 1'b1, negedge D, thold_negedge$D$G,  NOTIFIER);
+                                                                                 |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,19902|81): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (TLATSRXL).
+     $hold (negedge G &&& D_EQ_1_AN_SN_EQ_1 == 1'b1, posedge RN, thold_posedge$RN$G,  NOTIFIER);
+                                                                                  |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,19906|82): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (TLATSRXL).
+     $hold (negedge G, negedge D, thold_negedge$D$G,  NOTIFIER);
+                                                  |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,19957|50): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (TLATX1).
+     $hold (negedge G, negedge D, thold_negedge$D$G,  NOTIFIER);
+                                                  |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,20004|50): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (TLATX2).
+     $hold (negedge G, negedge D, thold_negedge$D$G,  NOTIFIER);
+                                                  |
+ncelab: *W,CUNGL1 (/home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v,20051|50): Negative timing check limit not allowed in a 1 limit timing check, setting to 0 in instance (TLATX4).
+	Building instance overlay tables: .................... Done
+	Generating native compiled code:
+		worklib.DFFHQX1:v <0x178fff5d>
+			streams:   0, words:     0
+		worklib.DFFHQX2:v <0x1790b78d>
+			streams:   0, words:     0
+		worklib.DFFHQX4:v <0x74634709>
+			streams:   0, words:     0
+		worklib.DFFHQX8:v <0x02621693>
+			streams:   0, words:     0
+		worklib.DFFNSRX1:v <0x1ff65fde>
+			streams:   0, words:     0
+		worklib.DFFNSRX2:v <0x72c72702>
+			streams:   0, words:     0
+		worklib.DFFNSRX4:v <0x19436628>
+			streams:   0, words:     0
+		worklib.DFFNSRXL:v <0x0d6f8940>
+			streams:   0, words:     0
+		worklib.DFFQX1:v <0x2134a18e>
+			streams:   0, words:     0
+		worklib.DFFQX2:v <0x212be95e>
+			streams:   0, words:     0
+		worklib.DFFQX4:v <0x42d819da>
+			streams:   0, words:     0
+		worklib.DFFQXL:v <0x1fecca8e>
+			streams:   0, words:     0
+		worklib.DFFRHQX1:v <0x7784cc77>
+			streams:   0, words:     0
+		worklib.DFFRHQX2:v <0x67f6ae91>
+			streams:   0, words:     0
+		worklib.DFFRHQX4:v <0x47126b5d>
+			streams:   0, words:     0
+		worklib.DFFRHQX8:v <0x373d5057>
+			streams:   0, words:     0
+		worklib.DFFRX1:v <0x485a5704>
+			streams:   0, words:     0
+		worklib.DFFRX2:v <0x3325070d>
+			streams:   0, words:     0
+		worklib.DFFRX4:v <0x57346fc1>
+			streams:   0, words:     0
+		worklib.DFFRXL:v <0x02eaea6c>
+			streams:   0, words:     0
+		worklib.DFFSHQX1:v <0x27b703de>
+			streams:   0, words:     0
+		worklib.DFFSHQX2:v <0x1c769b26>
+			streams:   0, words:     0
+		worklib.DFFSHQX4:v <0x3084ac97>
+			streams:   0, words:     0
+		worklib.DFFSHQX8:v <0x03f77526>
+			streams:   0, words:     0
+		worklib.DFFSRHQX1:v <0x0cf4c4ea>
+			streams:   0, words:     0
+		worklib.DFFSRHQX2:v <0x09a13b7b>
+			streams:   0, words:     0
+		worklib.DFFSRHQX4:v <0x587bc218>
+			streams:   0, words:     0
+		worklib.DFFSRHQX8:v <0x1159860d>
+			streams:   0, words:     0
+		worklib.DFFSRX1:v <0x7cfbe0ed>
+			streams:   0, words:     0
+		worklib.DFFSRX2:v <0x6af77868>
+			streams:   0, words:     0
+		worklib.DFFSRX4:v <0x7708f9f0>
+			streams:   0, words:     0
+		worklib.DFFSRXL:v <0x6b6c27bb>
+			streams:   0, words:     0
+		worklib.DFFSX1:v <0x7788cdcc>
+			streams:   0, words:     0
+		worklib.DFFSX2:v <0x5d7321e3>
+			streams:   0, words:     0
+		worklib.DFFSX4:v <0x3962492f>
+			streams:   0, words:     0
+		worklib.DFFSXL:v <0x6ae6b831>
+			streams:   0, words:     0
+		worklib.DFFTRX1:v <0x08c3f06d>
+			streams:   0, words:     0
+		worklib.DFFTRX2:v <0x6b50dcba>
+			streams:   0, words:     0
+		worklib.DFFTRX4:v <0x1d903586>
+			streams:   0, words:     0
+		worklib.DFFTRXL:v <0x42734d05>
+			streams:   0, words:     0
+		worklib.DFFX1:v <0x6a369b97>
+			streams:   0, words:     0
+		worklib.DFFX2:v <0x68f98941>
+			streams:   0, words:     0
+		worklib.DFFX4:v <0x3f4c7d5b>
+			streams:   0, words:     0
+		worklib.DFFXL:v <0x1f178e6d>
+			streams:   0, words:     0
+		worklib.EDFFHQX1:v <0x547bbdba>
+			streams:   0, words:     0
+		worklib.EDFFHQX2:v <0x27aacc66>
+			streams:   0, words:     0
+		worklib.EDFFHQX4:v <0x1223fe68>
+			streams:   0, words:     0
+		worklib.EDFFHQX8:v <0x706b4d83>
+			streams:   0, words:     0
+		worklib.EDFFTRX1:v <0x17d4ad5a>
+			streams:   0, words:     0
+		worklib.EDFFTRX2:v <0x6bdb1016>
+			streams:   0, words:     0
+		worklib.EDFFTRX4:v <0x2eb05299>
+			streams:   0, words:     0
+		worklib.EDFFTRXL:v <0x48594fc7>
+			streams:   0, words:     0
+		worklib.EDFFX1:v <0x66200412>
+			streams:   0, words:     0
+		worklib.EDFFX2:v <0x46919ef9>
+			streams:   0, words:     0
+		worklib.EDFFX4:v <0x36141bbd>
+			streams:   0, words:     0
+		worklib.EDFFXL:v <0x25fc8242>
+			streams:   0, words:     0
+		worklib.MDFFHQX1:v <0x55ac427b>
+			streams:   0, words:     0
+		worklib.MDFFHQX2:v <0x43a0dafe>
+			streams:   0, words:     0
+		worklib.MDFFHQX4:v <0x5e5f5b66>
+			streams:   0, words:     0
+		worklib.MDFFHQX8:v <0x378b89e0>
+			streams:   0, words:     0
+		worklib.SDFFHQX1:v <0x6b7ba4a7>
+			streams:   0, words:     0
+		worklib.SDFFHQX2:v <0x7d773c22>
+			streams:   0, words:     0
+		worklib.SDFFHQX4:v <0x6088bdba>
+			streams:   0, words:     0
+		worklib.SDFFHQX8:v <0x095c6f3c>
+			streams:   0, words:     0
+		worklib.SDFFNSRX1:v <0x1deefd22>
+			streams:   0, words:     0
+		worklib.SDFFNSRX2:v <0x5b8d11df>
+			streams:   0, words:     0
+		worklib.SDFFNSRX4:v <0x6f7ba6a7>
+			streams:   0, words:     0
+		worklib.SDFFNSRXL:v <0x4e85e2c7>
+			streams:   0, words:     0
+		worklib.SDFFQX1:v <0x20898798>
+			streams:   0, words:     0
+		worklib.SDFFQX2:v <0x36851f1d>
+			streams:   0, words:     0
+		worklib.SDFFQX4:v <0x7588bc0f>
+			streams:   0, words:     0
+		worklib.SDFFQXL:v <0x339c82cc>
+			streams:   0, words:     0
+		worklib.SDFFRHQX1:v <0x561bc597>
+			streams:   0, words:     0
+		worklib.SDFFRHQX2:v <0x1ecf4e09>
+			streams:   0, words:     0
+		worklib.SDFFRHQX4:v <0x3ed0b42f>
+			streams:   0, words:     0
+		worklib.SDFFRHQX8:v <0x242c1a71>
+			streams:   0, words:     0
+		worklib.SDFFRX1:v <0x14f97b8a>
+			streams:   0, words:     0
+		worklib.SDFFRX2:v <0x0ce0bfb0>
+			streams:   0, words:     0
+		worklib.SDFFRX4:v <0x038088b8>
+			streams:   0, words:     0
+		worklib.SDFFRXL:v <0x01de6234>
+			streams:   0, words:     0
+		worklib.SDFFSHQX1:v <0x27f16d20>
+			streams:   0, words:     0
+		worklib.SDFFSHQX2:v <0x6f25e6be>
+			streams:   0, words:     0
+		worklib.SDFFSHQX4:v <0x25fdf7c3>
+			streams:   0, words:     0
+		worklib.SDFFSHQX8:v <0x01ab65ab>
+			streams:   0, words:     0
+		worklib.SDFFSRHQX1:v <0x7c1814f5>
+			streams:   0, words:     0
+		worklib.SDFFSRHQX2:v <0x1f70c7a9>
+			streams:   0, words:     0
+		worklib.SDFFSRHQX4:v <0x3336d7c2>
+			streams:   0, words:     0
+		worklib.SDFFSRHQX8:v <0x399126a2>
+			streams:   0, words:     0
+		worklib.SDFFSRX1:v <0x495382f8>
+			streams:   0, words:     0
+		worklib.SDFFSRX2:v <0x5b9ce53c>
+			streams:   0, words:     0
+		worklib.SDFFSRX4:v <0x031c4d1a>
+			streams:   0, words:     0
+		worklib.SDFFSRXL:v <0x6de05645>
+			streams:   0, words:     0
+		worklib.SDFFSX1:v <0x3e8a6e6c>
+			streams:   0, words:     0
+		worklib.SDFFSX2:v <0x7f7761cf>
+			streams:   0, words:     0
+		worklib.SDFFSX4:v <0x443119ec>
+			streams:   0, words:     0
+		worklib.SDFFSXL:v <0x2bad77d2>
+			streams:   0, words:     0
+		worklib.SDFFTRX1:v <0x614a6e12>
+			streams:   0, words:     0
+		worklib.SDFFTRX2:v <0x738509d6>
+			streams:   0, words:     0
+		worklib.SDFFTRX4:v <0x561bc65e>
+			streams:   0, words:     0
+		worklib.SDFFTRXL:v <0x45f9baaf>
+			streams:   0, words:     0
+		worklib.SDFFX1:v <0x7c4eb57a>
+			streams:   0, words:     0
+		worklib.SDFFX2:v <0x2191cec1>
+			streams:   0, words:     0
+		worklib.SDFFX4:v <0x70b88f64>
+			streams:   0, words:     0
+		worklib.SDFFXL:v <0x235af15e>
+			streams:   0, words:     0
+		worklib.SEDFFHQX1:v <0x7deef336>
+			streams:   0, words:     0
+		worklib.SEDFFHQX2:v <0x4455acc1>
+			streams:   0, words:     0
+		worklib.SEDFFHQX4:v <0x7ff0e7ad>
+			streams:   0, words:     0
+		worklib.SEDFFHQX8:v <0x45682220>
+			streams:   0, words:     0
+		worklib.SEDFFTRX1:v <0x4d8d7be7>
+			streams:   0, words:     0
+		worklib.SEDFFTRX2:v <0x610e4ccb>
+			streams:   0, words:     0
+		worklib.SEDFFTRX4:v <0x0bf62365>
+			streams:   0, words:     0
+		worklib.SEDFFTRXL:v <0x16f46081>
+			streams:   0, words:     0
+		worklib.SEDFFX1:v <0x439cb7ae>
+			streams:   0, words:     0
+		worklib.SEDFFX2:v <0x2ec415c1>
+			streams:   0, words:     0
+		worklib.SEDFFX4:v <0x028205aa>
+			streams:   0, words:     0
+		worklib.SEDFFXL:v <0x7b4bfeac>
+			streams:   0, words:     0
+		worklib.SMDFFHQX1:v <0x78e01a1f>
+			streams:   0, words:     0
+		worklib.SMDFFHQX2:v <0x40ab3d10>
+			streams:   0, words:     0
+		worklib.SMDFFHQX4:v <0x01dbc39c>
+			streams:   0, words:     0
+		worklib.SMDFFHQX8:v <0x60f75fa0>
+			streams:   0, words:     0
+		worklib.TLATNCAX12:v <0x4d6847e9>
+			streams:   0, words:     0
+		worklib.TLATNCAX16:v <0x6a62cd4a>
+			streams:   0, words:     0
+		worklib.TLATNCAX20:v <0x55c13696>
+			streams:   0, words:     0
+		worklib.TLATNCAX2:v <0x65d753d3>
+			streams:   0, words:     0
+		worklib.TLATNCAX3:v <0x4d98b8a4>
+			streams:   0, words:     0
+		worklib.TLATNCAX4:v <0x01c63b1f>
+			streams:   0, words:     0
+		worklib.TLATNCAX6:v <0x07f0fe45>
+			streams:   0, words:     0
+		worklib.TLATNCAX8:v <0x1f4df933>
+			streams:   0, words:     0
+		worklib.TLATNSRX1:v <0x31d9bc1d>
+			streams:   0, words:     0
+		worklib.TLATNSRX2:v <0x1017ef74>
+			streams:   0, words:     0
+		worklib.TLATNSRX4:v <0x231b498b>
+			streams:   0, words:     0
+		worklib.TLATNSRXL:v <0x1fc20222>
+			streams:   0, words:     0
+		worklib.TLATNTSCAX12:v <0x555feff2>
+			streams:   0, words:     0
+		worklib.TLATNTSCAX16:v <0x52a459b5>
+			streams:   0, words:     0
+		worklib.TLATNTSCAX20:v <0x799d7f7d>
+			streams:   0, words:     0
+		worklib.TLATNTSCAX2:v <0x6051f3b0>
+			streams:   0, words:     0
+		worklib.TLATNTSCAX3:v <0x6fa5fc18>
+			streams:   0, words:     0
+		worklib.TLATNTSCAX4:v <0x515a03bc>
+			streams:   0, words:     0
+		worklib.TLATNTSCAX6:v <0x09aab824>
+			streams:   0, words:     0
+		worklib.TLATNTSCAX8:v <0x17c775bb>
+			streams:   0, words:     0
+		worklib.TLATNX1:v <0x4242b3f1>
+			streams:   0, words:     0
+		worklib.TLATNX2:v <0x3ddef993>
+			streams:   0, words:     0
+		worklib.TLATNX4:v <0x51cc7016>
+			streams:   0, words:     0
+		worklib.TLATNXL:v <0x0681ef0f>
+			streams:   0, words:     0
+		worklib.TLATSRX1:v <0x6767b9e1>
+			streams:   0, words:     0
+		worklib.TLATSRX2:v <0x716b2164>
+			streams:   0, words:     0
+		worklib.TLATSRX4:v <0x6c94a0fc>
+			streams:   0, words:     0
+		worklib.TLATSRXL:v <0x70f07eb7>
+			streams:   0, words:     0
+		worklib.TLATX1:v <0x74d1f018>
+			streams:   0, words:     0
+		worklib.TLATX2:v <0x761ee2ce>
+			streams:   0, words:     0
+		worklib.TLATX4:v <0x21ab16d4>
+			streams:   0, words:     0
+		worklib.TLATXL:v <0x69fe5752>
+			streams:   0, words:     0
+		worklib.bit_alu_tb:v <0x34782a70>
+			streams:   4, words:  4422
+	Building instance specific data structures.
+	Loading native compiled code:     .................... Done
+	Design hierarchy summary:
+		                  Instances  Unique
+		Modules:                637     482
+		UDPs:                   306       3
+		Primitives:            1942       6
+		Timing outputs:         728      86
+		Registers:              155     157
+		Scalar wires:          2402       -
+		Expanded wires:          12       3
+		Initial blocks:           1       1
+		Pseudo assignments:       3       3
+		Timing checks:         1944     748
+		Simulation timescale:  10ps
+	Writing initial simulation snapshot: worklib.bit_alu_tb:v
+
+-------------------------------------
+Relinquished control to SimVision...
+ncsim> 
+ncsim> source /home/install/INCISIVE152/tools/inca/files/ncsimrc
+ncsim> database -open waves -into waves.shm -default
+Created default SHM database waves
+ncsim> probe -create -shm bit_alu_tb.a bit_alu_tb.b bit_alu_tb.c bit_alu_tb.cout
+Created probe 1
+ncsim> run
+Simulation complete via $finish(1) at time 120 NS + 0
+./alu_tb.v:32     #10 $finish;
+ncsim> ^C
+ncsim> exit
+TOOL:	irun(64)	15.20-s086: Exiting on Jun 09, 2026 at 11:23:29 IST  (total: 00:04:33)

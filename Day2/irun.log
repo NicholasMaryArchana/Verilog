@@ -1,0 +1,137 @@
+irun(64): 15.20-s086: (c) Copyright 1995-2020 Cadence Design Systems, Inc.
+TOOL:	irun(64)	15.20-s086: Started on Jun 06, 2026 at 11:43:55 IST
+irun
+	fa.v
+	fa_tb.v
+	-access +rwc
+	-gui
+	-coverage all
+define worklib "/home/vlsi20/Day 2/INCA_libs/worklib"
+|
+irun: *W,DLCPTH (./cds.lib,1): cds.lib Invalid path '/home/vlsi20/Day 2/INCA_libs/worklib' (cds.lib command ignored).
+define worklib "/home/vlsi20/Day 2/INCA_libs/worklib"
+|
+irun: *W,DLCPTH (./cds.lib,1): cds.lib Invalid path '/home/vlsi20/Day 2/INCA_libs/worklib' (cds.lib command ignored).
+define worklib "/home/vlsi20/Day 2/INCA_libs/worklib"
+|
+irun: *W,DLCPTH (./cds.lib,1): cds.lib Invalid path '/home/vlsi20/Day 2/INCA_libs/worklib' (cds.lib command ignored).
+define worklib "/home/vlsi20/Day 2/INCA_libs/worklib"
+|
+irun: *W,DLCPTH (./cds.lib,1): cds.lib Invalid path '/home/vlsi20/Day 2/INCA_libs/worklib' (cds.lib command ignored).
+Recompiling... reason: file './fa_tb.v' is newer than expected.
+	expected: Tue Jun  2 13:56:17 2026
+	actual:   Sat Jun  6 11:43:22 2026
+define worklib "/home/vlsi20/Day 2/INCA_libs/worklib"
+|
+irun: *W,DLCPTH (./cds.lib,1): cds.lib Invalid path '/home/vlsi20/Day 2/INCA_libs/worklib' (cds.lib command ignored).
+define worklib "/home/vlsi20/Day 2/INCA_libs/worklib"
+|
+ncvlog: *W,DLCPTH (./cds.lib,1): cds.lib Invalid path '/home/vlsi20/Day 2/INCA_libs/worklib' (cds.lib command ignored).
+file: fa_tb.v
+	module worklib.fa_test:v
+		errors: 0, warnings: 0
+	Total errors/warnings found outside modules and primitives:
+		errors: 0, warnings: 1
+define worklib "/home/vlsi20/Day 2/INCA_libs/worklib"
+|
+irun: *W,DLCPTH (./cds.lib,1): cds.lib Invalid path '/home/vlsi20/Day 2/INCA_libs/worklib' (cds.lib command ignored).
+define worklib "/home/vlsi20/Day 2/INCA_libs/worklib"
+|
+irun: *W,DLCPTH (./cds.lib,1): cds.lib Invalid path '/home/vlsi20/Day 2/INCA_libs/worklib' (cds.lib command ignored).
+define worklib "/home/vlsi20/Day 2/INCA_libs/worklib"
+|
+ncelab: *W,DLCPTH (./cds.lib,1): cds.lib Invalid path '/home/vlsi20/Day 2/INCA_libs/worklib' (cds.lib command ignored).
+		Caching library 'worklib' ....... Done
+	Elaborating the design hierarchy:
+	Top level design units:
+		fa_test
+
+	Extracting FSMs for coverage:
+		worklib.fa_case
+		worklib.fa_test
+	Total FSMs extracted = 0
+	Building instance overlay tables: .................... Done
+	Enabling instrumentation for coverage types: block expression FSM toggle functional
+	Generating native compiled code:
+define worklib "/home/vlsi20/Day 2/INCA_libs/worklib"
+|
+ncvlog_cg: *W,DLCPTH (./cds.lib,1): cds.lib Invalid path '/home/vlsi20/Day 2/INCA_libs/worklib' (cds.lib command ignored).
+		worklib.fa_test:v <0x52e95f38>
+			streams:   6, words: 14496
+	Building instance specific data structures.
+	Loading native compiled code:     .................... Done
+	Design hierarchy summary:
+		             Instances  Unique
+		Modules:             2       2
+		Registers:           5       5
+		Scalar wires:        5       -
+		Always blocks:       1       1
+		Initial blocks:      2       2
+		Pseudo assignments:  3       3
+	Writing initial simulation snapshot: worklib.fa_test:v
+define worklib "/home/vlsi20/Day 2/INCA_libs/worklib"
+|
+ncsim: *W,DLCPTH (./cds.lib,1): cds.lib Invalid path '/home/vlsi20/Day 2/INCA_libs/worklib' (cds.lib command ignored).
+
+-------------------------------------
+Relinquished control to SimVision...
+ncsim> 
+ncsim> source /home/install/INCISIVE152/tools/inca/files/ncsimrc
+ncsim> database -open waves -into waves.shm -default
+Created default SHM database waves
+ncsim> probe -create -shm fa_test.a fa_test.b fa_test.c fa_test.carry fa_test.sum
+Created probe 1
+ncsim> run
+ncsim: *E,C58EXE: Coverage database file already exists in the test output directory './cov_work/scope/test', and will not be overwritten. Specify a different name for the test output directory or use the '-covoverwrite' option to overwrite the existing test output directory, and rerun the simulation.
+Time=0 a=0 b=0 c=0 sum=0 carry=0
+Time=10 a=0 b=0 c=1 sum=1 carry=0
+Time=20 a=0 b=1 c=0 sum=1 carry=0
+Time=30 a=0 b=1 c=1 sum=0 carry=1
+Time=40 a=1 b=0 c=0 sum=1 carry=0
+Time=50 a=1 b=0 c=1 sum=0 carry=1
+Time=60 a=1 b=1 c=0 sum=1 carry=1
+Time=70 a=1 b=1 c=1 sum=1 carry=1
+Time=80 a=0 b=1 c=1 sum=0 carry=1
+Simulation complete via $finish(1) at time 90 NS + 0
+./fa_tb.v:19     #10 $finish;
+ncsim> coverage -analyze
+
+coverage setup:
+  workdir  :  ./cov_work
+  dutinst  :  fa_test(fa_test)
+  scope    :  scope
+  testname :  test
+
+coverage files:
+  model(design data) :  ./cov_work/scope/icc_5a788b8b_00000000.ucm
+  data               :  ./cov_work/scope/test/icc_5a788b8b_00000000.ucd
+
+Launching IMC...
+
+ncsim> coverage -analyze
+
+coverage setup:
+  workdir  :  ./cov_work
+  dutinst  :  fa_test(fa_test)
+  scope    :  scope
+  testname :  test
+
+coverage files:
+  model(design data) :  ./cov_work/scope/icc_5a788b8b_00000000.ucm (reused)
+  data               :  ./cov_work/scope/test/icc_5a788b8b_00000000.ucd
+
+Launching IMC...
+
+ncsim> ^C
+ncsim> exit
+
+coverage setup:
+  workdir  :  ./cov_work
+  dutinst  :  fa_test(fa_test)
+  scope    :  scope
+  testname :  test
+
+coverage files:
+  model(design data) :  ./cov_work/scope/icc_5a788b8b_00000000.ucm (reused)
+  data               :  ./cov_work/scope/test/icc_5a788b8b_00000000.ucd
+TOOL:	irun(64)	15.20-s086: Exiting on Jun 06, 2026 at 11:49:00 IST  (total: 00:05:05)

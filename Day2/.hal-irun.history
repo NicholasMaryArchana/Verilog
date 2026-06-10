@@ -1,0 +1,31 @@
+s1(02Jun2026:13:42:00):  irun fa.v -access trwc -gui 
+s2(02Jun2026:13:43:53):  irun fa.v -access trwc -gui 
+s3(02Jun2026:13:48:00):  irun fa.v -access trwc -gui 
+s4(02Jun2026:13:52:37):  irun fa_tb.v -access trwc -gui 
+s5(02Jun2026:13:57:06):  irun fa_tb.v -access trwc -gui 
+s6(02Jun2026:14:00:26):  irun fa_tb.v -access +rwc -gui 
+s7(02Jun2026:14:07:43):  irun fa.v fa_tb.v -access trwc -gui 
+s8(02Jun2026:14:08:07):  irun fa.v fa_tb.v -access +rwc -gui 
+s9(02Jun2026:14:20:27):  irun -c -q -nostdout -access +rwc -ncelabargs -partialdesign -log ./.hal-irun.log /home/vlsi20/Day 2/fa.v 
+s10(02Jun2026:14:20:31):  irun -c -q -nostdout -access +rwc -ncelabargs -partialdesign -log ./.hal-irun.log /home/vlsi20/Day 2/fa_tb.v 
+s11(02Jun2026:14:21:01):  irun -c -q -nostdout -access +rwc -ncelabargs -partialdesign -log ./.hal-irun.log /home/vlsi20/Day 2/fa_tb.v 
+s12(02Jun2026:14:21:58):  irun -c -q -nostdout -access +rwc -ncelabargs -partialdesign -log ./.hal-irun.log /home/vlsi20/Day 2/fa_tb.v 
+s13(02Jun2026:14:22:05):  irun -c -q -nostdout -access +rwc -ncelabargs -partialdesign -log ./.hal-irun.log /home/vlsi20/Day 2/fa.v 
+s14(02Jun2026:14:28:39):  irun -c -q -nostdout -access +rwc -ncelabargs -partialdesign -log ./.hal-irun.log /home/vlsi20/Day 2/fa.v 
+s15(02Jun2026:14:28:42):  irun -c -q -nostdout -access +rwc -ncelabargs -partialdesign -log ./.hal-irun.log /home/vlsi20/Day 2/fa_tb.v 
+s16(02Jun2026:14:29:02):  irun -c -q -nostdout -access +rwc -ncelabargs -partialdesign -log ./.hal-irun.log /home/vlsi20/Day 2/fa.v 
+s17(02Jun2026:14:29:21):  irun -c -q -nostdout -access +rwc -ncelabargs -partialdesign -log ./.hal-irun.log /home/vlsi20/Day 2/fa.v 
+s18(02Jun2026:14:30:29):  irun -c -q -nostdout -access +rwc -ncelabargs -partialdesign -log ./.hal-irun.log /home/vlsi20/Day 2/fa.v 
+s19(02Jun2026:14:30:33):  irun -c -q -nostdout -access +rwc -ncelabargs -partialdesign -log ./.hal-irun.log /home/vlsi20/Day 2/fa_tb.v 
+s20(02Jun2026:14:30:34):  irun -c -q -nostdout -access +rwc -ncelabargs -partialdesign -log ./.hal-irun.log /home/vlsi20/Day 2/fa_tb.v 
+s21(02Jun2026:14:30:35):  irun -c -q -nostdout -access +rwc -ncelabargs -partialdesign -log ./.hal-irun.log /home/vlsi20/Day 2/fa_tb.v 
+s22(02Jun2026:15:09:10):  irun 4fa.v 4fa_tb.v -access +rwc -gui 
+s23(02Jun2026:15:10:20):  irun 4fa.v 4fa_tb.v -access +rwc -gui 
+s24(02Jun2026:15:10:31):  irun 4fa.v 4fa_tb.v -access +rwc -gui 
+s25(02Jun2026:15:11:50):  irun 4fa.v 4fa_tb.v -access +rwc -gui 
+s26(02Jun2026:15:13:20):  irun 4fa.v 4fa_tb.v -access +rwc -gui 
+s27(02Jun2026:15:15:24):  irun 4fa.v 4fa_tb.v -access +rwc -gui 
+s28(02Jun2026:15:17:23):  irun 4fa.v 4fa_tb.v -access +rwc -gui 
+s29(02Jun2026:15:18:31):  irun 4fa.v 4fa_tb.v -access +rwc -gui 
+s30(02Jun2026:15:25:33):  irun -c -q -nostdout -access +rwc -ncelabargs -partialdesign -log ./.hal-irun.log /home/vlsi20/Day 2/4fa_tb.v 
+s31(02Jun2026:15:25:37):  irun -c -q -nostdout -access +rwc -ncelabargs -partialdesign -log ./.hal-irun.log /home/vlsi20/Day 2/4fa.v 

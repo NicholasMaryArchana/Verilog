@@ -1,0 +1,16 @@
+s1(04Jun2026:09:49:30):  irun lfsr.v lfsr_tb.v -access +rwc -gui 
+s2(04Jun2026:09:52:14):  irun lfsr.v lfsr_tb.v -access +rwc -gui 
+s3(04Jun2026:14:45:13):  irun moore.v -access +rwc -gui 
+s4(04Jun2026:14:51:56):  irun moore.v -access +rwc -gui 
+s5(04Jun2026:14:52:53):  irun moore.v -access +rwc -gui 
+s6(04Jun2026:14:55:21):  irun moore.v moore_tb.v -access +rwc -gui 
+s7(04Jun2026:15:05:38):  irun moore.v moore_tb.v -access +rwc -gui 
+s8(04Jun2026:15:07:24):  irun moore.v moore_tb.v -access +rwc -gui 
+s9(04Jun2026:15:10:27):  irun moore.v moore_tb.v -access +rwc -gui 
+s10(04Jun2026:15:47:00):  irun mealy.v mealy_tb.v -access +rwc -gui 
+s11(04Jun2026:15:47:50):  irun mealy.v mealy_tb.v -access +rwc -gui 
+s12(06Jun2026:13:33:04):  irun lfsr.v lfsr_tb.v -access +rwc -gui -coverage all 
+s13(06Jun2026:13:36:06):  irun lfsr.v lfsr_tb.v -access +rwc -gui -coverage all 
+s14(06Jun2026:13:43:43):  irun lfsr.v lfsr_tb.v -access +rwc -gui -coverage all 
+s15(06Jun2026:13:51:42):  irun lfsr.v lfsr_tb.v -access +rwc -gui -coverage all 
+s16(06Jun2026:14:08:40):  irun lfsr.v lfsr_tb.v -access +rwc -gui -coverage all 

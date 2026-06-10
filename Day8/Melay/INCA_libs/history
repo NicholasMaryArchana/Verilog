@@ -1,0 +1,6 @@
+//
+// File created by:  irun
+// Do not modify this file
+
+s1::(09Jun2026:13:36:33):( irun melay_netlist.v melay_tb.v /home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v -access +rwc -gui )
+s2::(09Jun2026:13:38:41):( irun melay_netlist.v melay_tb.v /home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v -access +rwc -gui )

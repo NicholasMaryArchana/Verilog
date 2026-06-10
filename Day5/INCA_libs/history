@@ -1,0 +1,9 @@
+//
+// File created by:  irun
+// Do not modify this file
+
+s1::(05Jun2026:10:17:14):( irun mealy.v mealy_tb.v -access +rwc -gui )
+s2::(05Jun2026:10:18:08):( irun mealy.v mealy_tb.v -access +rwc -gui )
+s3::(05Jun2026:10:18:41):( irun mealy.v mealy_tb.v -access +rwc -gui )
+s4::(05Jun2026:10:20:35):( irun mealy.v mealy_tb.v -access +rwc -gui )
+s5::(05Jun2026:10:21:39):( irun mealy.v mealy_tb.v -access +rwc -gui )

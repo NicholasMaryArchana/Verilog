@@ -1,0 +1,4 @@
+ncvlog(64): 15.20-s086: (c) Copyright 1995-2020 Cadence Design Systems, Inc.
+ncvlog: *F,MOUNIT: more than one unit matches worklib.adder_4bit_tb - worklib.adder_4bit_tb:v & worklib.adder_4bit_tb:module.
+ncvlog: Memory Usage - 21.4M program + 22.3M data = 43.7M total
+ncvlog: CPU Usage - 0.0s system + 0.0s user = 0.0s total (0.0s, 100.0% cpu)

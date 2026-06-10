@@ -1,0 +1,9 @@
+//
+// File created by:  irun
+// Do not modify this file
+//
+jk_flipflop.v
+jk_flipflop_tb.v
+-access
++rwc
+-gui

@@ -1,0 +1,26 @@
+hal(64): 15.20-s086: (c) Copyright 1995-2020 Cadence Design Systems, Inc.
+hal: Options:   -cdslib /home/vlsi20/Day 2/cds.lib -logfile hal.log /home/vlsi20/Day 2/4fa.v.
+hal: Workspace: /home/vlsi20/Day 2.
+hal: Date: Tue Jun 02 15:25:37 IST 2026.
+
+hal: Running on design source files.....
+
+  ==========================================================================
+Compiling design 
+
+
+irun: *E,FMUK: The type of the file (/home/vlsi20/Day) could not be determined.
+irun: *E,FILEMIS: Cannot find the provided file 2/4fa.v.
+
+Analysis summary :
+
+ Errors   : (2)
+  FILEMIS (1)      FMUK (1)     
+
+Analysis failed.
+
+ ==========================================================================
+
+To analyze results, run following command :
+    ncbrowse -64bit -cdslib /home/vlsi20/Day 2/cds.lib -sortby severity -sortby category -sortby tag hal.log
+

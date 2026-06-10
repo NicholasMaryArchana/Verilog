@@ -1,0 +1,51 @@
+irun(64): 15.20-s086: (c) Copyright 1995-2020 Cadence Design Systems, Inc.
+TOOL:	irun(64)	15.20-s086: Started on Jun 05, 2026 at 10:21:39 IST
+irun
+	mealy.v
+	mealy_tb.v
+	-access +rwc
+	-gui
+Recompiling... reason: file './mealy_tb.v' is newer than expected.
+	expected: Fri Jun  5 10:16:06 2026
+	actual:   Fri Jun  5 10:21:31 2026
+file: mealy_tb.v
+	module worklib.mealy_tb:v
+		errors: 0, warnings: 0
+		Caching library 'worklib' ....... Done
+	Elaborating the design hierarchy:
+	Top level design units:
+		mealy_tb
+	Building instance overlay tables: .................... Done
+	Generating native compiled code:
+		worklib.mealy:v <0x2cbd6268>
+			streams:   3, words:  2127
+		worklib.mealy_tb:v <0x7bf8f492>
+			streams:   5, words:  2763
+	Building instance specific data structures.
+	Loading native compiled code:     .................... Done
+	Design hierarchy summary:
+		             Instances  Unique
+		Modules:             2       2
+		Registers:           6       6
+		Scalar wires:        4       -
+		Always blocks:       1       1
+		Initial blocks:      2       2
+		Pseudo assignments:  3       3
+	Writing initial simulation snapshot: worklib.mealy_tb:v
+
+-------------------------------------
+Relinquished control to SimVision...
+ncsim> 
+ncsim> source /home/install/INCISIVE152/tools/inca/files/ncsimrc
+ncsim> database -open waves -into waves.shm -default
+Created default SHM database waves
+ncsim> probe -create -shm mealy_tb.clk mealy_tb.din mealy_tb.dout mealy_tb.i mealy_tb.rst
+Created probe 1
+ncsim> run
+Simulation complete via $finish(1) at time 1055 NS + 0
+./mealy_tb.v:16     #50; $finish;
+ncsim> scope -set mealy_tb.uut
+ncsim> scope -set mealy_tb
+ncsim> ^C
+ncsim> exit
+TOOL:	irun(64)	15.20-s086: Exiting on Jun 05, 2026 at 13:43:14 IST  (total: 03:21:35)

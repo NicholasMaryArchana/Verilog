@@ -1,0 +1,1787 @@
+Cadence Genus(TM) Synthesis Solution.
+Copyright 2024 Cadence Design Systems, Inc. All rights reserved worldwide.
+Cadence and the Cadence logo are registered trademarks and Genus is a trademark
+of Cadence Design Systems, Inc. in the United States and other countries.
+
+[10:01:30.043305] Configured Lic search path (23.02-s003): 5280@cadence
+
+Version: 23.11-s100_1, built Sun Apr 21 22:58:10 PDT 2024
+Options: -files run_alu.tcl 
+Date:    Tue Jun 09 10:01:30 2026
+Host:    cadence (x86_64 w/Linux 4.18.0-425.3.1.el8.x86_64) (8cores*16cpus*1physical cpu*Intel(R) Core(TM) i7-10875H CPU @ 2.30GHz 16384KB) (32312612KB)
+PID:     503632
+OS:      Red Hat Enterprise Linux release 8.7 (Ootpa)
+
+Checking out license: Genus_Synthesis
+[10:01:31.003906] Periodic Lic check successful
+[10:01:31.003931] Feature usage summary:
+[10:01:31.003936] Genus_Synthesis
+
+
+
+***********************************************************************************************************
+***********************************************************************************************************
+
+
+
+Finished executable startup (1 second elapsed).
+
+Loading tool scripts...
+Finished loading tool scripts (14 seconds elapsed).
+
+#@ Processing -files option
+@genus:root: 1> source run_alu.tcl
+#@ Begin verbose source ./run_alu.tcl
+@file(run_alu.tcl) 1: read_libs /home/install/FOUNDRY/digital/90nm/dig/lib/slow.lib
+
+  Message Summary for Library slow.lib:
+  *************************************
+  Missing a function attribute in the output pin definition. [LBR-518]: 1
+  Missing library level attribute. [LBR-516]: 1
+  *************************************
+ 
+Info    : Created nominal operating condition. [LBR-412]
+        : Operating condition '_nominal_' was created for the PVT values (1.000000, 0.900000, 125.000000) in library 'slow.lib'.
+        : The nominal operating condition is represented, either by the nominal PVT values specified in the library source (via nom_process,nom_voltage and nom_temperature respectively), or by the default PVT values (1.0,1.0,1.0).
+@file(run_alu.tcl) 2: read_hdl alu.v
+@file(run_alu.tcl) 3: elaborate
+  Library has 324 usable logic and 128 usable sequential lib-cells.
+Info    : Elaborating Design. [ELAB-1]
+        : Elaborating top-level block 'bit_alu' from file 'alu.v'.
+Info    : Done Elaborating Design. [ELAB-3]
+        : Done elaborating 'bit_alu'.
+Checking for analog nets...
+Check completed for analog nets.
+Checking for source RTL...
+Check completed for source RTL.
+Running Unified Mux Engine Tricks...
+Completed Unified Mux Engine Tricks
+
+Stage: post_elab
+-------------------------------------------------------
+| Trick             | Accepts | Rejects | Runtime (s) | 
+-------------------------------------------------------
+| ume_constant_bmux |       0 |       0 |        0.00 | 
+| ume_merge         |       0 |       0 |        0.00 | 
+| ume_ssm           |       0 |       0 |        0.00 | 
+| ume_cse           |       1 |       0 |        0.00 | 
+| ume_shrink        |       0 |       0 |        0.00 | 
+| ume_sweep         |       0 |       0 |        0.00 | 
+| ume_constant_bmux |       0 |       0 |        0.00 | 
+| ume_merge         |       0 |       0 |        0.00 | 
+| ume_ssm           |       0 |       0 |        0.00 | 
+| ume_cse           |       0 |       0 |        0.00 | 
+| ume_shrink        |       0 |       0 |        0.00 | 
+| ume_sweep         |       0 |       0 |        0.00 | 
+-------------------------------------------------------
+Starting optimize datapath shifters [v1.0] (stage: post_elab, startdef: bit_alu, recur: true)
+Completed optimize datapath shifters (accepts: 0, rejects: 0, runtime: 0.001s)
+Starting clip mux common data inputs [v1.0] (stage: post_elab, startdef: bit_alu, recur: true)
+Completed clip mux common data inputs (accepts: 0, rejects: 0, runtime: 0.000s)
+Starting clip the non-user hierarchies [v2.0] (stage: post_elab, startdef: bit_alu, recur: true)
+Completed clip the non-user hierarchies (accepts: 0, rejects: 0, runtime: 0.000s)
+Starting basic netlist cleanup [v1.0] (stage: post_elab, startdef: bit_alu, recur: true)
+Completed basic netlist cleanup (accepts: 0, rejects: 0, runtime: 0.000s)
+
+Stage: post_elab
+--------------------------------------------------------------------
+| Transform                      | Accepts | Rejects | Runtime (s) | 
+--------------------------------------------------------------------
+| hlo_optimize_datapath_shifters |       0 |       0 |        0.00 | 
+| hlo_clip_mux_input             |       0 |       0 |        0.00 | 
+| hlo_clip                       |       0 |       0 |        0.00 | 
+| hlo_cleanup                    |       0 |       0 |        0.00 | 
+--------------------------------------------------------------------
+UM:   flow.cputime  flow.realtime  timing.setup.tns  timing.setup.wns  snapshot
+UM:*                                                                   elaborate
+@file(run_alu.tcl) 4: read_sdc constraints_alu.sdc
+Statistics for commands executed by read_sdc:
+ "create_clock"             - successful      1 , failed      0 (runtime  0.01)
+ "get_clocks"               - successful      7 , failed      0 (runtime  0.00)
+ "get_ports"                - successful      7 , failed      0 (runtime  0.01)
+ "set_clock_transition"     - successful      2 , failed      0 (runtime  0.00)
+ "set_clock_uncertainty"    - successful      1 , failed      0 (runtime  0.00)
+ "set_input_delay"          - successful      4 , failed      0 (runtime  0.01)
+ "set_output_delay"         - successful      1 , failed      0 (runtime  0.00)
+read_sdc completed in 00:00:00 (hh:mm:ss)
+@file(run_alu.tcl) 5: syn_generic
+stamp 'PBS_Generic-Start' being created for table 'pbs_debug'
+
+  Total Time (Wall) |  Stage Time (Wall)  |   % (Wall)   |    Date - Time     |  Memory   | Stage
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:00:16(00:00:15) |  00:00:00(00:00:00) |   0.0(  0.0) |   10:01:47 (Jun09) |  386.0 MB | PBS_Generic-Start
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+Number of threads: 8 * 1   (id: pbs_debug, time_info v1.57)
+Info: (*N*) indicates data that was populated from previously saved time_info database
+Info: CPU time includes time of parent + longest thread
+
+Stage: pre_early_cg
+-----------------------------------------------
+| Transform | Accepts | Rejects | Runtime (s) | 
+-----------------------------------------------
+-----------------------------------------------
+Mapping ChipWare ICG instances in bit_alu
+Found 0 unmapped ChipWare ICG instances
+Mapped 0 of 0 ChipWare ICG instances
+##Generic Timing Info: typical gate delay  121.3 ps   std_slew:   11.8 ps   std_load:  4.7 fF  for library domain _default_
+Starting mux data reorder optimization [v1.0] (stage: pre_to_gen_setup, startdef: bit_alu, recur: true)
+Completed mux data reorder optimization (accepts: 0, rejects: 0, runtime: 0.000s)
+
+Stage: pre_to_gen_setup
+-----------------------------------------------------
+| Transform       | Accepts | Rejects | Runtime (s) | 
+-----------------------------------------------------
+| hlo_mux_reorder |       0 |       0 |        0.00 | 
+-----------------------------------------------------
+Running DP early constant propagation (netlist bit_alu)...
+Running DP early redundancy removal
+Completed DP early redundancy removal on bit_alu (runtime = 0.0s)
+Multi-threaded constant propagation [4|0] ...
+...done running DP early constant propagation (0 seconds CPU time, netlist bit_alu).
+Info    : Synthesizing. [SYNTH-1]
+        : Synthesizing 'bit_alu' to generic gates using 'medium' effort.
+Running Synthesis Turbo Flow Version 3.
+Info    : Partition Based Synthesis execution skipped. [PHYS-752]
+        : Design size is less than the partition size '100000' for distributed generic optimization to kick in.
+Starting mux data reorder optimization [v1.0] (stage: pre_to_gen_setup, startdef: bit_alu, recur: true)
+Completed mux data reorder optimization (accepts: 0, rejects: 0, runtime: 0.001s)
+
+Stage: pre_to_gen_setup
+-----------------------------------------------------
+| Transform       | Accepts | Rejects | Runtime (s) | 
+-----------------------------------------------------
+| hlo_mux_reorder |       0 |       0 |        0.00 | 
+-----------------------------------------------------
+Starting mux data reorder optimization [v1.0] (stage: post_to_gen_setup, startdef: bit_alu, recur: true)
+Completed mux data reorder optimization (accepts: 0, rejects: 0, runtime: 0.000s)
+
+Stage: post_to_gen_setup
+-----------------------------------------------------
+| Transform       | Accepts | Rejects | Runtime (s) | 
+-----------------------------------------------------
+| hlo_mux_reorder |       0 |       0 |        0.00 | 
+-----------------------------------------------------
+Running Unified Mux Engine Tricks...
+Completed Unified Mux Engine Tricks
+
+Stage: pre_hlo_rtlopt
+-----------------------------------------------
+| Trick     | Accepts | Rejects | Runtime (s) | 
+-----------------------------------------------
+| ume_ssm   |       0 |       0 |        0.00 | 
+| ume_sweep |       0 |       0 |        0.00 | 
+| ume_share |       0 |       0 |        0.00 | 
+-----------------------------------------------
+Begin SDR optimization CTX_region 
+  Setting attribute of root '/': 'hier_sandbox_support_folded' = 1
+#Special hiers formed inside bit_alu = 0
+No special hier is found 
+  Setting attribute of root '/': 'hier_sandbox_support_folded' = 0
+End SDR optimization CTX_region 
+Begin SDR optimization UME_region 
+  Setting attribute of root '/': 'hier_sandbox_support_folded' = 1
+#Special hiers formed inside bit_alu = 0
+No special hier is found 
+  Setting attribute of root '/': 'hier_sandbox_support_folded' = 0
+End SDR optimization UME_region 
+Starting timing based select reordering [v1.0] (stage: pre_rtlopt, startdef: bit_alu, recur: true)
+Completed timing based select reordering (accepts: 0, rejects: 0, runtime: 0.009s)
+Starting recase case-box optimization [v1.0] (stage: pre_rtlopt, startdef: bit_alu, recur: true)
+Completed recase case-box optimization (accepts: 0, rejects: 0, runtime: 0.002s)
+Starting infer macro optimization [v1.0] (stage: pre_rtlopt, startdef: bit_alu, recur: true)
+Completed infer macro optimization (accepts: 0, rejects: 0, runtime: 0.000s)
+Starting decode mux sandwich optimization [v2.0] (stage: pre_rtlopt, startdef: bit_alu, recur: true)
+Completed decode mux sandwich optimization (accepts: 0, rejects: 0, runtime: 0.000s)
+Starting decode mux optimization [v1.0] (stage: pre_rtlopt, startdef: bit_alu, recur: true)
+Completed decode mux optimization (accepts: 0, rejects: 0, runtime: 0.000s)
+Starting chop wide muxes [v1.0] (stage: pre_rtlopt, startdef: bit_alu, recur: true)
+Completed chop wide muxes (accepts: 0, rejects: 0, runtime: 0.000s)
+Starting common data mux cascade opt [v1.0] (stage: pre_rtlopt, startdef: bit_alu, recur: true)
+Completed common data mux cascade opt (accepts: 0, rejects: 0, runtime: 0.000s)
+Starting mux input consolidation [v1.0] (stage: pre_rtlopt, startdef: bit_alu, recur: true)
+Completed mux input consolidation (accepts: 0, rejects: 0, runtime: 0.000s)
+Starting constant-data mux optimization [v1.0] (stage: pre_rtlopt, startdef: bit_alu, recur: true)
+Completed constant-data mux optimization (accepts: 0, rejects: 0, runtime: 0.000s)
+Starting chain-to-tree inequality transform [v2.0] (stage: pre_rtlopt, startdef: bit_alu, recur: true)
+Completed chain-to-tree inequality transform (accepts: 0, rejects: 0, runtime: 0.001s)
+Starting reconvergence optimization [v1.0] (stage: pre_rtlopt, startdef: bit_alu, recur: true)
+Completed reconvergence optimization (accepts: 0, rejects: 0, runtime: 0.000s)
+Starting logic restructure optimization [v1.0] (stage: pre_rtlopt, startdef: bit_alu, recur: true)
+Completed logic restructure optimization (accepts: 0, rejects: 0, runtime: 0.000s)
+Starting identity transform [v3.0] (stage: pre_rtlopt, startdef: bit_alu, recur: true)
+Completed identity transform (accepts: 0, rejects: 0, runtime: 0.000s)
+Starting reduce operator chain [v1.0] (stage: pre_rtlopt, startdef: bit_alu, recur: true)
+Completed reduce operator chain (accepts: 0, rejects: 0, runtime: 0.000s)
+Starting common data mux cascade opt [v1.0] (stage: pre_rtlopt, startdef: bit_alu, recur: true)
+Completed common data mux cascade opt (accepts: 0, rejects: 0, runtime: 0.000s)
+Starting mux input consolidation [v1.0] (stage: pre_rtlopt, startdef: bit_alu, recur: true)
+Completed mux input consolidation (accepts: 0, rejects: 0, runtime: 0.000s)
+Starting optimize datapath elements [v1.0] (stage: pre_rtlopt, startdef: bit_alu, recur: true)
+Completed optimize datapath elements (accepts: 0, rejects: 0, runtime: 0.000s)
+Starting datapath recasting [v1.0] (stage: pre_rtlopt, startdef: bit_alu, recur: true)
+Info    : Deleting instances not driving any primary outputs. [GLO-34]
+        : Deleting 1 hierarchical instance.
+        : Optimizations such as constant propagation or redundancy removal could change the connections so a hierarchical instance does not drive any primary outputs anymore. To see the list of deleted hierarchical instances, set the 'information_level' attribute to 2 or above. If the message is truncated set the message attribute 'truncate' to false to see the complete list. To prevent this optimization, set the 'delete_unloaded_insts' root/subdesign attribute to 'false' or 'preserve' instance attribute to 'true'.
+Completed datapath recasting (accepts: 1, rejects: 1, runtime: 0.861s)
+Starting word-level redundancy removal [v1.0] (stage: pre_rtlopt, startdef: bit_alu, recur: true)
+Completed word-level redundancy removal (accepts: 0, rejects: 0, runtime: 0.004s)
+Starting clip mux common data inputs [v1.0] (stage: pre_rtlopt, startdef: bit_alu, recur: true)
+Completed clip mux common data inputs (accepts: 0, rejects: 0, runtime: 0.000s)
+Starting clip the non-user hierarchies [v2.0] (stage: pre_rtlopt, startdef: bit_alu, recur: true)
+Completed clip the non-user hierarchies (accepts: 0, rejects: 0, runtime: 0.000s)
+Starting basic netlist cleanup [v1.0] (stage: pre_rtlopt, startdef: bit_alu, recur: true)
+Completed basic netlist cleanup (accepts: 0, rejects: 0, runtime: 0.000s)
+
+Stage: pre_rtlopt
+-----------------------------------------------------------------
+| Transform                   | Accepts | Rejects | Runtime (s) | 
+-----------------------------------------------------------------
+| hlo_timing_reorder          |       0 |       0 |        0.01 | 
+| hlo_recase_casebox          |       0 |       0 |        0.00 | 
+| hlo_infer_macro             |       0 |       0 |        0.00 | 
+| hlo_decode_mux_sandwich     |       0 |       0 |        0.00 | 
+| hlo_mux_decode              |       0 |       0 |        0.00 | 
+| hlo_chop_mux                |       0 |       0 |        0.00 | 
+| hlo_mux_cascade_opt         |       0 |       0 |        0.00 | 
+| hlo_mux_consolidation       |       0 |       0 |        0.00 | 
+| hlo_constant_mux_opt        |       0 |       0 |        0.00 | 
+| hlo_inequality_transform    |       0 |       0 |        0.00 | 
+| hlo_reconv_opt              |       0 |       0 |        0.00 | 
+| hlo_restructure             |       0 |       0 |        0.00 | 
+| hlo_identity_transform      |       0 |       0 |        0.00 | 
+| hlo_reduce_operator_chain   |       0 |       0 |        0.00 | 
+| hlo_mux_cascade_opt         |       0 |       0 |        0.00 | 
+| hlo_mux_consolidation       |       0 |       0 |        0.00 | 
+| hlo_optimize_datapath       |       0 |       0 |        0.00 | 
+| hlo_datapath_recast         |       1 |       1 |        0.86 | 
+| hlo_redundancy_removal_word |       0 |       0 |        0.00 | 
+| hlo_clip_mux_input          |       0 |       0 |        0.00 | 
+| hlo_clip                    |       0 |       0 |        0.00 | 
+| hlo_cleanup                 |       0 |       0 |        0.00 | 
+-----------------------------------------------------------------
+Running Unified Mux Engine Tricks...
+Completed Unified Mux Engine Tricks
+
+Stage: post_hlo_rtlopt
+----------------------------------------------------------
+| Trick                | Accepts | Rejects | Runtime (s) | 
+----------------------------------------------------------
+| ume_sweep_aggressive |       0 |       0 |        0.00 | 
+| ume_runtime          |       0 |       0 |        0.00 | 
+----------------------------------------------------------
+Number of big hc bmuxes before = 0
+Number of non-ctl's : 1
+dpr_mux_div_20_31326 
+SOP DEBUG : Module= bit_alu, Cluster= g31325, ctl= 1, Non-ctl= 1
+Selected impl_type 1 (pla_form1 (optimized)) for sop cluster g31325.
+Info    : Pre-processed datapath logic. [DPOPT-6]
+        : Pre-processing optimizations applied to datapath logic in 'bit_alu':
+          sop(1) 
+Info    : Optimizing datapath logic. [DPOPT-1]
+        : Optimizing datapath logic in 'bit_alu'.
+Info    : Implementing datapath configurations. [DPOPT-3]
+        : Implementing datapath configurations for 'CDN_DP_region_0_0'
+CSAGen Prep Share:0 Re-Write:0 Speculation: 0
+Info    : Accepted resource sharing opportunity. [RTLOPT-30]
+        : Merged the following sets of instances in 'CDN_DP_region_0_0_c7 in bit_alu':
+	  (SUB_TC_OP, ADD_TC_OP)
+
+Info    : Accepted resource sharing opportunity. [RTLOPT-30]
+        : Merged the following sets of instances in 'CDN_DP_region_0_0_c2 in bit_alu':
+	  (sub_18_33, add_17_33)
+
+Info    : Accepted resource sharing opportunity. [RTLOPT-30]
+        : Merged the following sets of instances in 'CDN_DP_region_0_0_c6 in bit_alu':
+	  (sub_18_33, add_17_33)
+
+CDN_DP_region_0_0 level = 0 loads = 0 drivers = 0
+CDN_DP_region_0_0_c0 in bit_alu: area: 2452784585 ,dp = 9 mux = 1  ctl_case = 0  decode = 1  sg = slow         worst_clk_period: -1.0000 
+    wns: 10764  norm_wns:  -1.0000 
+    fail_endp: -1 
+    tns:  128727  tns_per_endp:  -1.0000   norm_tns_per_endp:  -1.0000 
+    tns_sense_max:  -1.0000  tns_sense_avg:  -1.0000   tns_sense_num: -1
+ skipped
+CDN_DP_region_0_0_c1 in bit_alu: area: 2407009445 ,dp = 3 mux = 1  ctl_case = 0  decode = 1  other = 24  sg = fast         worst_clk_period: -1.0000 
+    wns: 10764  norm_wns:  -1.0000 
+    fail_endp: -1 
+    tns:  128727  tns_per_endp:  -1.0000   norm_tns_per_endp:  -1.0000 
+    tns_sense_max:  -1.0000  tns_sense_avg:  -1.0000   tns_sense_num: -1
+ is current best
+CDN_DP_region_0_0_c2 in bit_alu: area: 2109471035 ,dp = 2 mux = 2  ctl_case = 0  decode = 1  other = 26  sg = very_slow    worst_clk_period: -1.0000 
+    wns: 12569  norm_wns:  -1.0000 
+    fail_endp: -1 
+    tns:  149584  tns_per_endp:  -1.0000   norm_tns_per_endp:  -1.0000 
+    tns_sense_max:  -1.0000  tns_sense_avg:  -1.0000   tns_sense_num: -1
+
+CDN_DP_region_0_0_c3 in bit_alu: area: 2407009445 ,dp = 3 mux = 1  ctl_case = 0  decode = 1  other = 24  sg = very_fast    worst_clk_period: -1.0000 
+    wns: 10764  norm_wns:  -1.0000 
+    fail_endp: -1 
+    tns:  128727  tns_per_endp:  -1.0000   norm_tns_per_endp:  -1.0000 
+    tns_sense_max:  -1.0000  tns_sense_avg:  -1.0000   tns_sense_num: -1
+ is current best
+CDN_DP_region_0_0_c4 in bit_alu: area: 2407009445 ,dp = 3 mux = 1  ctl_case = 0  decode = 1  other = 24  sg = very_fast    worst_clk_period: -1.0000 
+    wns: 10764  norm_wns:  -1.0000 
+    fail_endp: -1 
+    tns:  128727  tns_per_endp:  -1.0000   norm_tns_per_endp:  -1.0000 
+    tns_sense_max:  -1.0000  tns_sense_avg:  -1.0000   tns_sense_num: -1
+ is current best
+CDN_DP_region_0_0_c5 in bit_alu: area: 2407009445 ,dp = 3 mux = 1  ctl_case = 0  decode = 1  other = 24  sg = very_fast    worst_clk_period: -1.0000 
+    wns: 10764  norm_wns:  -1.0000 
+    fail_endp: -1 
+    tns:  128727  tns_per_endp:  -1.0000   norm_tns_per_endp:  -1.0000 
+    tns_sense_max:  -1.0000  tns_sense_avg:  -1.0000   tns_sense_num: -1
+ is current best
+CDN_DP_region_0_0_c6 in bit_alu: area: 2109471035 ,dp = 2 mux = 2  ctl_case = 0  decode = 1  other = 26  sg = very_fast    worst_clk_period: -1.0000 
+    wns: 12569  norm_wns:  -1.0000 
+    fail_endp: -1 
+    tns:  149584  tns_per_endp:  -1.0000   norm_tns_per_endp:  -1.0000 
+    tns_sense_max:  -1.0000  tns_sense_avg:  -1.0000   tns_sense_num: -1
+
+CDN_DP_region_0_0_c7 in bit_alu: area: 2658772715 ,dp = 3 mux = 2  ctl_case = 0  decode = 1  other = 26  sg = very_fast    worst_clk_period: -1.0000 
+    wns: 10286  norm_wns:  -1.0000 
+    fail_endp: -1 
+    tns:  131317  tns_per_endp:  -1.0000   norm_tns_per_endp:  -1.0000 
+    tns_sense_max:  -1.0000  tns_sense_avg:  -1.0000   tns_sense_num: -1
+ is current best
+Best config: CDN_DP_region_0_0_c7 in bit_alu: area: 2658772715 ,dp = 3 mux = 2  ctl_case = 0  decode = 1  other = 26  sg = very_fast    worst_clk_period: -1.0000 
+    wns: 10286  norm_wns:  -1.0000 
+    fail_endp: -1 
+    tns:  131317  tns_per_endp:  -1.0000   norm_tns_per_endp:  -1.0000 
+    tns_sense_max:  -1.0000  tns_sense_avg:  -1.0000   tns_sense_num: -1
+  Smallest config area : 2109471035.  Fastest config wns;  10286
+##>+----------------------------------------------------------------------------------------------------------------------------------------------------------------+
+##>Summary table of configs (Best config is CDN_DP_region_0_0_c7)
+##>+----------------------------------------------------------------------------------------------------------------------------------------------------------------+
+##>                     0                  1                  2                  3                  4                  5                  6                  7            
+##>+----------------------------------------------------------------------------------------------------------------------------------------------------------------+
+##>           Area       2452784585         2407009445         2109471035         2407009445         2407009445         2407009445         2109471035         2658772715  
+##>            WNS         -1076.40           -1076.40           -1256.90           -1076.40           -1076.40           -1076.40           -1256.90           -1028.60  
+##>            TNS           128727             128727             149584             128727             128727             128727             149584             131317  
+##>    Num Rewrite                0                  0                  0                  0                  0                  0                  0                  0  
+##>     Num Factor                0                  0                  0                  0                  0                  0                  0                  0  
+##>      Num Share                0                  0                  1                  0                  0                  0                  1                  1  
+##>   Num CmultCse                0                  0                  0                  0                  0                  0                  0                  0  
+##>   Num Downsize                0                  0                  0                  0                  0                  0                  0                  0  
+##>  Num Speculate                0                  0                  0                  0                  0                  0                  0                  1  
+##>     Runtime(s)                0                  0                  0                  0                  0                  0                  0                  0  
++----------------------------------------------------------------------------------------------------------------------------------------------------------------+
+##>
+##>
+##>+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+##>Optimization Step DEBUG Table for config CDN_DP_region_0_0_c7
+##>
+##>                          Step                        Area   (  % Chg)         WNS (Change)          TNS (Change)                Power   (  % Chg)        Runtime (s)        Comment                   
+##>+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+##>EquationExtraction              START             2452784585 (       )    -1076.40 (        )     128727 (        )                    0 (       )              
+##> rewrite                        START             3826038785 ( +55.99)    -1233.10 ( -156.70)     129619 (     892)                    0 (  +0.00)              (a,ar) Expr0_from --> Expr0_to
+##>                                  END             4497407505 ( +17.55)    -1297.60 (  -64.50)     131483 (    1864)                    0 (  +0.00)           0  
+##>                                  END             3402618740 ( +38.72)    -1332.20 ( -255.80)     133369 (    4642)                    0 (  +0.00)           0  
+##>createMaxCarrySave              START             2899092200 ( -14.80)    -1253.30 (  +78.90)     131108 (   -2261)                    0 (  +0.00)              
+##> datapath_rewrite_one_def       START             2899092200 (  +0.00)    -1253.30 (   +0.00)     131108 (       0)                    0 (  +0.00)              
+##>                                  END             2899092200 (  +0.00)    -1253.30 (   +0.00)     131108 (       0)                    0 (  +0.00)           0  
+##> csa_opto                       START             2899092200 (  +0.00)    -1253.30 (   +0.00)     131108 (       0)                    0 (  +0.00)              
+##>                                  END             2899092200 (  +0.00)    -1253.30 (   +0.00)     131108 (       0)                    0 (  +0.00)           0  
+##>                                  END             2899092200 (  +0.00)    -1253.30 (   +0.00)     131108 (       0)                    0 (  +0.00)           0  
+##>canonicalize_by_names           START             2899092200 (  +0.00)    -1253.30 (   +0.00)     131108 (       0)                    0 (  +0.00)              
+##>                                  END             2899092200 (  +0.00)    -1253.30 (   +0.00)     131108 (       0)                    0 (  +0.00)           0  
+##>datapath_rewrite_post_csa_one_  START             2899092200 (  +0.00)    -1253.30 (   +0.00)     131108 (       0)                    0 (  +0.00)              
+##>                                  END             2899092200 (  +0.00)    -1253.30 (   +0.00)     131108 (       0)                    0 (  +0.00)           0  
+##>datapath_csa_factoring_one_gde  START             2899092200 (  +0.00)    -1253.30 (   +0.00)     131108 (       0)                    0 (  +0.00)              
+##>                                  END             2899092200 (  +0.00)    -1253.30 (   +0.00)     131108 (       0)                    0 (  +0.00)           0  
+##>dpopt_share_one_def             START             2899092200 (  +0.00)    -1253.30 (   +0.00)     131108 (       0)                    0 (  +0.00)              
+##>                                  END             2551964055 ( -11.97)    -1230.80 (  +22.50)     148827 (   17719)                    0 (  +0.00)           0  
+##>datapath_rewrite_post_share     START             2551964055 (  +0.00)    -1230.80 (   +0.00)     148827 (       0)                    0 (  +0.00)              
+##>                                  END             2551964055 (  +0.00)    -1230.80 (   +0.00)     148827 (       0)                    0 (  +0.00)           0  
+##>dp_combine_const_mult_with_com  START             2551964055 (  +0.00)    -1230.80 (   +0.00)     148827 (       0)                    0 (  +0.00)              
+##>                                  END             2551964055 (  +0.00)    -1230.80 (   +0.00)     148827 (       0)                    0 (  +0.00)           0  
+##>speculate_in_gdef               START             2551964055 (  +0.00)    -1230.80 (   +0.00)     148827 (       0)                    0 (  +0.00)              
+##> pre_speculate_mux_merge        START             2551964055 (  +0.00)    -1230.80 (   +0.00)     148827 (       0)                    0 (  +0.00)              
+##>                                  END             2551964055 (  +0.00)    -1230.80 (   +0.00)     148827 (       0)                    0 (  +0.00)           0  
+##>                                  END             3051676000 ( +19.58)    -1205.50 (  +25.30)     133615 (  -15212)                    0 (  +0.00)           0  
+##>dp_operator_level_decompositio  START             3051676000 (  +0.00)    -1205.50 (   +0.00)     133615 (       0)                    0 (  +0.00)              
+##>                                  END             3051676000 (  +0.00)    -1205.50 (   +0.00)     133615 (       0)                    0 (  +0.00)           0  
+##>selective_flatten_dp_config     START             3051676000 (  +0.00)    -1205.50 (   +0.00)     133615 (       0)                    0 (  +0.00)              
+##>                                  END             3009715455 (  -1.38)    -1205.50 (   +0.00)     133615 (       0)                    0 (  +0.00)           0  
+##>createMaxCarrySave              START             3009715455 (  +0.00)    -1205.50 (   +0.00)     133615 (       0)                    0 (  +0.00)              
+##> datapath_rewrite_one_def       START             3009715455 (  +0.00)    -1205.50 (   +0.00)     133615 (       0)                    0 (  +0.00)              
+##>  fast_cse_elim                 START             3009715455 (  +0.00)    -1205.50 (   +0.00)     133615 (       0)                    0 (  +0.00)              
+##>                                  END             3009715455 (  +0.00)    -1205.50 (   +0.00)     133615 (       0)                    0 (  +0.00)           0  
+##>  fast_cse_elim                 START             3009715455 (  +0.00)    -1205.50 (   +0.00)     133615 (       0)                    0 (  +0.00)              
+##>                                  END             3009715455 (  +0.00)    -1205.50 (   +0.00)     133615 (       0)                    0 (  +0.00)           0  
+##>                                  END             3009715455 (  +0.00)    -1205.50 (   +0.00)     133615 (       0)                    0 (  +0.00)           0  
+##> csa_opto                       START             3009715455 (  +0.00)    -1205.50 (   +0.00)     133615 (       0)                    0 (  +0.00)              
+##>                                  END             3009715455 (  +0.00)    -1205.50 (   +0.00)     133615 (       0)                    0 (  +0.00)           0  
+##>                                  END             3009715455 (  +0.00)    -1205.50 (   +0.00)     133615 (       0)                    0 (  +0.00)           0  
+##>datapath_rewrite_post_csa_one_  START             3009715455 (  +0.00)    -1205.50 (   +0.00)     133615 (       0)                    0 (  +0.00)              
+##>                                  END             3009715455 (  +0.00)    -1205.50 (   +0.00)     133615 (       0)                    0 (  +0.00)           0  
+##>datapath_csa_factoring_one_gde  START             3009715455 (  +0.00)    -1205.50 (   +0.00)     133615 (       0)                    0 (  +0.00)              
+##>                                  END             3009715455 (  +0.00)    -1205.50 (   +0.00)     133615 (       0)                    0 (  +0.00)           0  
+##>dpopt_share_one_def             START             3009715455 (  +0.00)    -1205.50 (   +0.00)     133615 (       0)                    0 (  +0.00)              
+##>                                  END             3009715455 (  +0.00)    -1205.50 (   +0.00)     133615 (       0)                    0 (  +0.00)           0  
+##>datapath_rewrite_post_share     START             3009715455 (  +0.00)    -1205.50 (   +0.00)     133615 (       0)                    0 (  +0.00)              
+##>                                  END             3009715455 (  +0.00)    -1205.50 (   +0.00)     133615 (       0)                    0 (  +0.00)           0  
+##>dp_combine_const_mult_with_com  START             3009715455 (  +0.00)    -1205.50 (   +0.00)     133615 (       0)                    0 (  +0.00)              
+##>                                  END             3009715455 (  +0.00)    -1205.50 (   +0.00)     133615 (       0)                    0 (  +0.00)           0  
+##>dp_operator_level_decompositio  START             3009715455 (  +0.00)    -1205.50 (   +0.00)     133615 (       0)                    0 (  +0.00)              
+##>                                  END             3009715455 (  +0.00)    -1205.50 (   +0.00)     133615 (       0)                    0 (  +0.00)           0  
+##>selective_flatten_dp_config     START             3009715455 (  +0.00)    -1205.50 (   +0.00)     133615 (       0)                    0 (  +0.00)              
+##>                                  END             3009715455 (  +0.00)    -1205.50 (   +0.00)     133615 (       0)                    0 (  +0.00)           0  
+##>createMaxCarrySave              START             3009715455 (  +0.00)    -1205.50 (   +0.00)     133615 (       0)                    0 (  +0.00)              
+##> datapath_rewrite_one_def       START             3009715455 (  +0.00)    -1205.50 (   +0.00)     133615 (       0)                    0 (  +0.00)              
+##>  fast_cse_elim                 START             3009715455 (  +0.00)    -1205.50 (   +0.00)     133615 (       0)                    0 (  +0.00)              
+##>                                  END             3009715455 (  +0.00)    -1205.50 (   +0.00)     133615 (       0)                    0 (  +0.00)           0  
+##>  fast_cse_elim                 START             3009715455 (  +0.00)    -1205.50 (   +0.00)     133615 (       0)                    0 (  +0.00)              
+##>                                  END             3009715455 (  +0.00)    -1205.50 (   +0.00)     133615 (       0)                    0 (  +0.00)           0  
+##>                                  END             3009715455 (  +0.00)    -1205.50 (   +0.00)     133615 (       0)                    0 (  +0.00)           0  
+##> csa_opto                       START             3009715455 (  +0.00)    -1205.50 (   +0.00)     133615 (       0)                    0 (  +0.00)              
+##>                                  END             3009715455 (  +0.00)    -1205.50 (   +0.00)     133615 (       0)                    0 (  +0.00)           0  
+##>                                  END             3009715455 (  +0.00)    -1205.50 (   +0.00)     133615 (       0)                    0 (  +0.00)           0  
+##>context_based_simplify          START             2658772715 ( -11.66)    -1028.60 ( +176.90)     131317 (   -2298)                    0 (  +0.00)              
+##>                                  END             2658772715 (  +0.00)    -1028.60 (   +0.00)     131317 (       0)                    0 (  +0.00)           0  
+##>group_csa_final_adder_dp        START             2658772715 (  +0.00)    -1028.60 (   +0.00)     131317 (       0)                    0 (  +0.00)              
+##>                                  END             2658772715 (  +0.00)    -1028.60 (   +0.00)     131317 (       0)                    0 (  +0.00)           0  
+##>dpopt_flatten_critical_muxes_i  START             2658772715 (  +0.00)    -1028.60 (   +0.00)     131317 (       0)                    0 (  +0.00)              
+##>                                  END             2658772715 (  +0.00)    -1028.60 (   +0.00)     131317 (       0)                    0 (  +0.00)           0  
+##>create_score                    START             2658772715 (  +0.00)    -1028.60 (   +0.00)     131317 (       0)                    0 (  +0.00)              
+##>                                  END             2658772715 (  +0.00)    -1028.60 (   +0.00)     131317 (       0)                    0 (  +0.00)           0  
+##>+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+Committed config: CDN_DP_region_0_0_c7
+Info    : Done implementing datapath configurations. [DPOPT-4]
+        : Selected 'very_fast' configuration 7 for module 'CDN_DP_region_0_0_c7'.
+          Optimizations applied to 'very_fast' configuration:
+            rewriting(0), factoring(0), sharing(1), cmultcse(0), downsizing(0), speculation(1)
+Info:  Ungrouped 0 dp-cluster instances.  0 cluster instances were left intact, to aid verification.
+Info    : Done optimizing datapath logic. [DPOPT-2]
+        : Done optimizing datapath logic in 'bit_alu'.
+Number of big hc bmuxes after = 0
+Starting bit-level redundancy removal [v1.0] (stage: post_rtlopt, startdef: bit_alu, recur: true)
+Completed bit-level redundancy removal (accepts: 0, rejects: 0, runtime: 0.002s)
+Starting logic reduction [v1.0] (stage: post_rtlopt, startdef: bit_alu, recur: true)
+Completed logic reduction (accepts: 0, rejects: 0, runtime: 0.000s)
+Starting mux data reorder optimization [v1.0] (stage: post_rtlopt, startdef: bit_alu, recur: true)
+Completed mux data reorder optimization (accepts: 0, rejects: 0, runtime: 0.000s)
+Starting timing based select reordering [v1.0] (stage: post_rtlopt, startdef: bit_alu, recur: true)
+Completed timing based select reordering (accepts: 0, rejects: 0, runtime: 0.009s)
+
+Stage: post_rtlopt
+----------------------------------------------------------------
+| Transform                  | Accepts | Rejects | Runtime (s) | 
+----------------------------------------------------------------
+| hlo_redundancy_removal_bit |       0 |       0 |        0.00 | 
+| hlo_logic_reduction        |       0 |       0 |        0.00 | 
+| hlo_mux_reorder            |       0 |       0 |        0.00 | 
+| hlo_timing_reorder         |       0 |       0 |        0.01 | 
+----------------------------------------------------------------
+Running post blast mux optimization. Please follow up with Cadence support if runtime issues are seen with this optimization.
+Starting mux speculation [v1.0] (stage: post_muxopt, startdef: bit_alu, recur: true)
+Starting speculation optimization
+Completed speculation optimization (accepts:0)
+Completed mux speculation (accepts: 0, rejects: 0, runtime: 0.008s)
+Starting timing based select reordering [v1.0] (stage: post_muxopt, startdef: bit_alu, recur: true)
+Completed timing based select reordering (accepts: 0, rejects: 0, runtime: 0.009s)
+
+Stage: post_muxopt
+--------------------------------------------------------
+| Transform          | Accepts | Rejects | Runtime (s) | 
+--------------------------------------------------------
+| hlo_speculation    |       0 |       0 |        0.01 | 
+| hlo_timing_reorder |       0 |       0 |        0.01 | 
+--------------------------------------------------------
+==================================
+Stage : to_generic 
+==================================
+  =================
+   Message Summary
+  =================
+---------------------------------------------------------------------------
+|   Id    |Sev |Count|                    Message Text                    |
+---------------------------------------------------------------------------
+|CDFG-372 |Info|   11|Bitwidth mismatch in assignment.                    |
+|         |    |     |Review and make sure the mismatch is intentional.   |
+|         |    |     | Genus can possibly issue bitwidth mismatch warning |
+|         |    |     | for explicit assignments present in RTL as-well-as |
+|         |    |     | for implicit assignments inferred by the tool. For |
+|         |    |     | example, in case of enum declaration without value,|
+|         |    |     | the tool will implicitly assign value to the enum  |
+|         |    |     | variables. It also issues the warning for any      |
+|         |    |     | bitwidth mismatch that appears in this implicit    |
+|         |    |     | assignment.                                        |
+|CWD-19   |Info|   20|An implementation was inferred.                     |
+|DPOPT-1  |Info|    1|Optimizing datapath logic.                          |
+|DPOPT-2  |Info|    1|Done optimizing datapath logic.                     |
+|DPOPT-3  |Info|    1|Implementing datapath configurations.               |
+|DPOPT-4  |Info|    1|Done implementing datapath configurations.          |
+|DPOPT-6  |Info|    1|Pre-processed datapath logic.                       |
+|ELAB-1   |Info|    1|Elaborating Design.                                 |
+|ELAB-3   |Info|    1|Done Elaborating Design.                            |
+|GB-6     |Info|   13|A datapath component has been ungrouped.            |
+|GLO-34   |Info|    1|Deleting instances not driving any primary outputs. |
+|         |    |     |Optimizations such as constant propagation or       |
+|         |    |     | redundancy removal could change the connections so |
+|         |    |     | a hierarchical instance does not drive any primary |
+|         |    |     | outputs anymore. To see the list of deleted        |
+|         |    |     | hierarchical instances, set the 'information_level'|
+|         |    |     | attribute to 2 or above. If the message is         |
+|         |    |     | truncated set the message attribute 'truncate' to  |
+|         |    |     | false to see the complete list. To prevent this    |
+|         |    |     | optimization, set the 'delete_unloaded_insts'      |
+|         |    |     | root/subdesign attribute to 'false' or 'preserve'  |
+|         |    |     | instance attribute to 'true'.                      |
+|GLO-46   |Info|    1|Combinational hierarchical instances are merged.    |
+|LBR-41   |Info|    1|An output library pin lacks a function attribute.   |
+|         |    |     |If the remainder of this library cell's semantic    |
+|         |    |     | checks are successful, it will be considered as a  |
+|         |    |     | timing-model                                       |
+|         |    |     | (because one of its outputs does not have a valid f|
+|         |    |     | unction.                                           |
+|LBR-155  |Info|  372|Mismatch in unateness between 'timing_sense'        |
+|         |    |     | attribute and the function.                        |
+|         |    |     |The 'timing_sense' attribute will be respected.     |
+|LBR-161  |Info|    1|Setting the maximum print count of this message to  |
+|         |    |     | 10 if information_level is less than 9.            |
+|LBR-162  |Info|  124|Both 'pos_unate' and 'neg_unate' timing_sense arcs  |
+|         |    |     | have been processed.                               |
+|         |    |     |Setting the 'timing_sense' to non_unate.            |
+|LBR-170  |Info|   32|Ignoring specified timing sense.                    |
+|         |    |     |Timing sense should never be set with 'rising_edge' |
+|         |    |     | or 'falling_edge' timing type.                     |
+|LBR-412  |Info|    1|Created nominal operating condition.                |
+|         |    |     |The nominal operating condition is represented,     |
+|         |    |     | either by the nominal PVT values specified in the  |
+|         |    |     | library source                                     |
+|         |    |     | (via nom_process,nom_voltage and nom_temperature re|
+|         |    |     | spectively)                                        |
+|         |    |     | , or by the default PVT values (1.0,1.0,1.0).      |
+|LBR-516  |Info|    1|Missing library level attribute.                    |
+|LBR-518  |Info|    1|Missing a function attribute in the output pin      |
+|         |    |     | definition.                                        |
+|PHYS-752 |Info|    1|Partition Based Synthesis execution skipped.        |
+|RTLOPT-30|Info|    3|Accepted resource sharing opportunity.              |
+|SYNTH-1  |Info|    1|Synthesizing.                                       |
+|TIM-1000 |Info|    1|Multimode clock gating check is disabled.           |
+---------------------------------------------------------------------------
+Mapper: Libraries have:
+	domain _default_: 324 combo usable cells and 128 sequential usable cells
+Multi-threaded Virtual Mapping    (8 threads per ST process, 8 of 16 CPUs usable)
+==================================
+Stage : first_condense 
+==================================
+  =================
+   Message Summary
+  =================
+----------------------------------------------------------
+| Id |Sev |Count|              Message Text              |
+----------------------------------------------------------
+|GB-6|Info|    3|A datapath component has been ungrouped.|
+----------------------------------------------------------
+ 
+Global mapping target info
+==========================
+Cost Group 'clk' target slack:  -696 ps
+Target path end-point (Pin: cout_reg[6]/d)
+
+
+State Retention Synthesis Status
+================================
+
+Category                        Flops   Percentage
+--------------------------------------------------
+Total instances                     8        100.0
+Excluded from State Retention       8        100.0
+    - Will not convert              8        100.0
+      - Preserved                   0          0.0
+      - Power intent excluded       8        100.0
+    - Could not convert             0          0.0
+      - Scan type                   0          0.0
+      - No suitable cell            0          0.0
+State Retention instances           0          0.0
+--------------------------------------------------
+
+PBS_Generic_Opt-Post - Elapsed_Time 6, CPU_Time 5.60594
+stamp 'PBS_Generic_Opt-Post' being created for table 'pbs_debug'
+
+  Total Time (Wall) |  Stage Time (Wall)  |   % (Wall)   |    Date - Time     |  Memory   | Stage
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:00:16(00:00:15) |  00:00:00(00:00:00) |   0.0(  0.0) |   10:01:47 (Jun09) |  386.0 MB | PBS_Generic-Start
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:00:22(00:00:21) |  00:00:06(00:00:06) | 100.0(100.0) |   10:01:53 (Jun09) |  770.5 MB | PBS_Generic_Opt-Post
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+Number of threads: 8 * 1   (id: pbs_debug, time_info v1.57)
+Info: (*N*) indicates data that was populated from previously saved time_info database
+Info: CPU time includes time of parent + longest thread
+PBS_Generic-Postgen HBO Optimizations - Elapsed_Time 0, CPU_Time 0.0
+stamp 'PBS_Generic-Postgen HBO Optimizations' being created for table 'pbs_debug'
+
+  Total Time (Wall) |  Stage Time (Wall)  |   % (Wall)   |    Date - Time     |  Memory   | Stage
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:00:16(00:00:15) |  00:00:00(00:00:00) |   0.0(  0.0) |   10:01:47 (Jun09) |  386.0 MB | PBS_Generic-Start
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:00:22(00:00:21) |  00:00:06(00:00:06) | 100.0(100.0) |   10:01:53 (Jun09) |  770.5 MB | PBS_Generic_Opt-Post
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:00:22(00:00:21) |  00:00:00(00:00:00) |   0.0(  0.0) |   10:01:53 (Jun09) |  770.5 MB | PBS_Generic-Postgen HBO Optimizations
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+Number of threads: 8 * 1   (id: pbs_debug, time_info v1.57)
+Info: (*N*) indicates data that was populated from previously saved time_info database
+Info: CPU time includes time of parent + longest thread
+Starting post syn_generic ultra-effort Boolean optimization
+Redundancy removal succeeded.
+Done post syn_generic ultra-effort Boolean optimization (0.00 cpu seconds) (0.00 elapsed cpu seconds)
+Info    : Done synthesizing. [SYNTH-2]
+        : Done synthesizing 'bit_alu' to generic gates.
+##>=================== Cadence Confidential (Generic-Logical) ===================
+##>=================== Cadence Confidential (Generic-Logical) ===================
+      flow.cputime  flow.realtime  timing.setup.tns  timing.setup.wns  snapshot
+UM:*                                                                   syn_gen
+@file(run_alu.tcl) 6: gui_show
+@file(run_alu.tcl) 7: syn_map
+#------------------------------------------------------------------------------------
+# Root attributes for category: opt
+#------------------------------------------------------------------------------------
+# Feature                           | Attribute                | Value            
+#------------------------------------------------------------------------------------
+# Power optimization effort         | design_power_effort      | none (default)   
+# Do not use qbar sequential pins   | dont_use_qbar_seq_pins   | false (default)  
+#------------------------------------------------------------------------------------
+
+##Generic Timing Info: typical gate delay  121.3 ps   std_slew:   11.8 ps   std_load:  4.7 fF  for library domain _default_
+Mapping ChipWare ICG instances in bit_alu
+Found 0 unmapped ChipWare ICG instances
+Mapped 0 of 0 ChipWare ICG instances
+Info    : Mapping. [SYNTH-4]
+        : Mapping 'bit_alu' using 'high' effort.
+Mapper: Libraries have:
+	domain _default_: 324 combo usable cells and 128 sequential usable cells
+PBS_TechMap-Start - Elapsed_Time 0, CPU_Time 0.0
+stamp 'PBS_TechMap-Start' being created for table 'pbs_debug'
+
+  Total Time (Wall) |  Stage Time (Wall)  |   % (Wall)   |    Date - Time     |  Memory   | Stage
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:00:16(00:00:15) |  00:00:00(00:00:00) |   0.0(  0.0) |   10:01:47 (Jun09) |  386.0 MB | PBS_Generic-Start
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:00:22(00:00:21) |  00:00:06(00:00:06) | 100.0( 85.7) |   10:01:53 (Jun09) |  770.5 MB | PBS_Generic_Opt-Post
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:00:22(00:00:21) |  00:00:00(00:00:00) |   0.0(  0.0) |   10:01:53 (Jun09) |  770.5 MB | PBS_Generic-Postgen HBO Optimizations
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:00:22(00:00:22) |  00:00:00(00:00:01) |   0.0( 14.3) |   10:01:54 (Jun09) |  770.5 MB | PBS_TechMap-Start
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+Number of threads: 8 * 1   (id: pbs_debug, time_info v1.57)
+Info: (*N*) indicates data that was populated from previously saved time_info database
+Info: CPU time includes time of parent + longest thread
+PBS_TechMap-Premap HBO Optimizations - Elapsed_Time 0, CPU_Time 0.0
+stamp 'PBS_TechMap-Premap HBO Optimizations' being created for table 'pbs_debug'
+
+  Total Time (Wall) |  Stage Time (Wall)  |   % (Wall)   |    Date - Time     |  Memory   | Stage
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:00:16(00:00:15) |  00:00:00(00:00:00) |   0.0(  0.0) |   10:01:47 (Jun09) |  386.0 MB | PBS_Generic-Start
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:00:22(00:00:21) |  00:00:06(00:00:06) | 100.0( 85.7) |   10:01:53 (Jun09) |  770.5 MB | PBS_Generic_Opt-Post
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:00:22(00:00:21) |  00:00:00(00:00:00) |   0.0(  0.0) |   10:01:53 (Jun09) |  770.5 MB | PBS_Generic-Postgen HBO Optimizations
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:00:22(00:00:22) |  00:00:00(00:00:01) |   0.0( 14.3) |   10:01:54 (Jun09) |  770.5 MB | PBS_TechMap-Start
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:00:22(00:00:22) |  00:00:00(00:00:00) |   0.0(  0.0) |   10:01:54 (Jun09) |  770.5 MB | PBS_TechMap-Premap HBO Optimizations
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+Number of threads: 8 * 1   (id: pbs_debug, time_info v1.57)
+Info: (*N*) indicates data that was populated from previously saved time_info database
+Info: CPU time includes time of parent + longest thread
+Info    : Partition Based Synthesis execution skipped. [PHYS-752]
+        : Design size is less than the partition size '100000' for distributed mapping optimization to kick in.
+Mapper: Libraries have:
+	domain _default_: 324 combo usable cells and 128 sequential usable cells
+Multi-threaded Virtual Mapping    (8 threads per ST process, 8 of 16 CPUs usable)
+ 
+Global mapping target info
+==========================
+Cost Group 'clk' target slack:  -654 ps
+Target path end-point (Pin: cout_reg[6]/d)
+
+Multi-threaded Virtual Mapping    (8 threads per ST process, 8 of 16 CPUs usable)
+Multi-threaded Technology Mapping (8 threads per ST process, 8 of 16 CPUs usable)
+ 
+Global mapping status
+=====================
+                                   Group   
+                                  Tot Wrst 
+                           Total  Weighted 
+Operation                   Area   Slacks  
+ global_map                 1629     -739 
+            Worst cost_group: clk, WNS: -739.1
+            Path: b[0] --> cout_reg[5]/D
+
+    Cost Group            Target    Slack    Diff.  Constr.
+-----------------------------------------------------------
+           clk              -654     -739      -7%      500 
+
+ 
+Global incremental target info
+==============================
+Cost Group 'clk' target slack:  -738 ps
+Target path end-point (Pin: cout_reg[5]/D (DFFRHQX1/D))
+
+==================================
+Stage : global_incr_map 
+==================================
+  =================
+   Message Summary
+  =================
+------------------------------------------------------------------
+|   Id   |Sev |Count|                Message Text                |
+------------------------------------------------------------------
+|PHYS-752|Info|    1|Partition Based Synthesis execution skipped.|
+|SYNTH-2 |Info|    1|Done synthesizing.                          |
+|SYNTH-4 |Info|    1|Mapping.                                    |
+------------------------------------------------------------------
+ 
+Global incremental optimization status
+======================================
+                                   Group   
+                                  Tot Wrst 
+                           Total  Weighted 
+Operation                   Area   Slacks  
+ global_incr                1432     -754 
+            Worst cost_group: clk, WNS: -754.1
+            Path: b[3] --> cout_reg[5]/D
+
+    Cost Group            Target    Slack    Diff.  Constr.
+-----------------------------------------------------------
+           clk              -738     -754      -1%      500 
+
+
+State Retention Synthesis Status
+================================
+
+Category                        Flops   Percentage
+--------------------------------------------------
+Total instances                     8        100.0
+Excluded from State Retention       8        100.0
+    - Will not convert              8        100.0
+      - Preserved                   0          0.0
+      - Power intent excluded       8        100.0
+    - Could not convert             0          0.0
+      - Scan type                   0          0.0
+      - No suitable cell            0          0.0
+State Retention instances           0          0.0
+--------------------------------------------------
+
+INFO: skipping constant propagation
+PBS_Techmap-Global Mapping - Elapsed_Time 3, CPU_Time 2.753024
+stamp 'PBS_Techmap-Global Mapping' being created for table 'pbs_debug'
+
+  Total Time (Wall) |  Stage Time (Wall)  |   % (Wall)   |    Date - Time     |  Memory   | Stage
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:00:16(00:00:15) |  00:00:00(00:00:00) |   0.0(  0.0) |   10:01:47 (Jun09) |  386.0 MB | PBS_Generic-Start
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:00:22(00:00:21) |  00:00:06(00:00:06) |  70.6( 60.0) |   10:01:53 (Jun09) |  770.5 MB | PBS_Generic_Opt-Post
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:00:22(00:00:21) |  00:00:00(00:00:00) |   0.0(  0.0) |   10:01:53 (Jun09) |  770.5 MB | PBS_Generic-Postgen HBO Optimizations
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:00:22(00:00:22) |  00:00:00(00:00:01) |   0.0( 10.0) |   10:01:54 (Jun09) |  770.5 MB | PBS_TechMap-Start
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:00:22(00:00:22) |  00:00:00(00:00:00) |   0.0(  0.0) |   10:01:54 (Jun09) |  770.5 MB | PBS_TechMap-Premap HBO Optimizations
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:00:25(00:00:25) |  00:00:02(00:00:03) |  29.4( 30.0) |   10:01:57 (Jun09) |  770.5 MB | PBS_Techmap-Global Mapping
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+Number of threads: 8 * 1   (id: pbs_debug, time_info v1.57)
+Info: (*N*) indicates data that was populated from previously saved time_info database
+Info: CPU time includes time of parent + longest thread
+Info    : Wrote formal verification information. [CFM-5]
+        : Wrote 'fv/bit_alu/fv_map.fv.json' for netlist 'fv/bit_alu/fv_map.v.gz'.
+Info    : Wrote dofile. [CFM-1]
+        : Dofile is 'fv/bit_alu/rtl_to_fv_map.do'.
+        : RTL names flow is enabled.
+PBS_TechMap-Datapath Postmap Operations - Elapsed_Time 2, CPU_Time 2.0
+stamp 'PBS_TechMap-Datapath Postmap Operations' being created for table 'pbs_debug'
+
+  Total Time (Wall) |  Stage Time (Wall)  |   % (Wall)   |    Date - Time     |  Memory   | Stage
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:00:16(00:00:15) |  00:00:00(00:00:00) |   0.0(  0.0) |   10:01:47 (Jun09) |  386.0 MB | PBS_Generic-Start
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:00:22(00:00:21) |  00:00:06(00:00:06) |  58.2( 50.0) |   10:01:53 (Jun09) |  770.5 MB | PBS_Generic_Opt-Post
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:00:22(00:00:21) |  00:00:00(00:00:00) |   0.0(  0.0) |   10:01:53 (Jun09) |  770.5 MB | PBS_Generic-Postgen HBO Optimizations
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:00:22(00:00:22) |  00:00:00(00:00:01) |   0.0(  8.3) |   10:01:54 (Jun09) |  770.5 MB | PBS_TechMap-Start
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:00:22(00:00:22) |  00:00:00(00:00:00) |   0.0(  0.0) |   10:01:54 (Jun09) |  770.5 MB | PBS_TechMap-Premap HBO Optimizations
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:00:25(00:00:25) |  00:00:02(00:00:03) |  24.2( 25.0) |   10:01:57 (Jun09) |  770.5 MB | PBS_Techmap-Global Mapping
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:00:27(00:00:27) |  00:00:02(00:00:02) |  17.6( 16.7) |   10:01:59 (Jun09) |  779.2 MB | PBS_TechMap-Datapath Postmap Operations
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+Number of threads: 8 * 1   (id: pbs_debug, time_info v1.57)
+Info: (*N*) indicates data that was populated from previously saved time_info database
+Info: CPU time includes time of parent + longest thread
+PBS_TechMap-Postmap HBO Optimizations - Elapsed_Time 0, CPU_Time -0.0009900000000016007
+stamp 'PBS_TechMap-Postmap HBO Optimizations' being created for table 'pbs_debug'
+
+  Total Time (Wall) |  Stage Time (Wall)  |   % (Wall)   |    Date - Time     |  Memory   | Stage
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:00:16(00:00:15) |  00:00:00(00:00:00) |   0.0(  0.0) |   10:01:47 (Jun09) |  386.0 MB | PBS_Generic-Start
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:00:22(00:00:21) |  00:00:06(00:00:06) |  58.2( 50.0) |   10:01:53 (Jun09) |  770.5 MB | PBS_Generic_Opt-Post
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:00:22(00:00:21) |  00:00:00(00:00:00) |   0.0(  0.0) |   10:01:53 (Jun09) |  770.5 MB | PBS_Generic-Postgen HBO Optimizations
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:00:22(00:00:22) |  00:00:00(00:00:01) |   0.0(  8.3) |   10:01:54 (Jun09) |  770.5 MB | PBS_TechMap-Start
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:00:22(00:00:22) |  00:00:00(00:00:00) |   0.0(  0.0) |   10:01:54 (Jun09) |  770.5 MB | PBS_TechMap-Premap HBO Optimizations
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:00:25(00:00:25) |  00:00:02(00:00:03) |  24.2( 25.0) |   10:01:57 (Jun09) |  770.5 MB | PBS_Techmap-Global Mapping
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:00:27(00:00:27) |  00:00:02(00:00:02) |  17.6( 16.7) |   10:01:59 (Jun09) |  779.2 MB | PBS_TechMap-Datapath Postmap Operations
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:00:27(00:00:27) |  00:00:00(00:00:00) |  -0.0(  0.0) |   10:01:59 (Jun09) |  779.2 MB | PBS_TechMap-Postmap HBO Optimizations
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+Number of threads: 8 * 1   (id: pbs_debug, time_info v1.57)
+Info: (*N*) indicates data that was populated from previously saved time_info database
+Info: CPU time includes time of parent + longest thread
+ Doing ConstProp on design:bit_alu ... 
+
+Time taken by ConstProp Step: 00:00:00
+PBS_TechMap-Postmap Clock Gating - Elapsed_Time 0, CPU_Time 0.0
+stamp 'PBS_TechMap-Postmap Clock Gating' being created for table 'pbs_debug'
+
+  Total Time (Wall) |  Stage Time (Wall)  |   % (Wall)   |    Date - Time     |  Memory   | Stage
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:00:16(00:00:15) |  00:00:00(00:00:00) |   0.0(  0.0) |   10:01:47 (Jun09) |  386.0 MB | PBS_Generic-Start
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:00:22(00:00:21) |  00:00:06(00:00:06) |  58.2( 50.0) |   10:01:53 (Jun09) |  770.5 MB | PBS_Generic_Opt-Post
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:00:22(00:00:21) |  00:00:00(00:00:00) |   0.0(  0.0) |   10:01:53 (Jun09) |  770.5 MB | PBS_Generic-Postgen HBO Optimizations
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:00:22(00:00:22) |  00:00:00(00:00:01) |   0.0(  8.3) |   10:01:54 (Jun09) |  770.5 MB | PBS_TechMap-Start
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:00:22(00:00:22) |  00:00:00(00:00:00) |   0.0(  0.0) |   10:01:54 (Jun09) |  770.5 MB | PBS_TechMap-Premap HBO Optimizations
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:00:25(00:00:25) |  00:00:02(00:00:03) |  24.2( 25.0) |   10:01:57 (Jun09) |  770.5 MB | PBS_Techmap-Global Mapping
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:00:27(00:00:27) |  00:00:02(00:00:02) |  17.6( 16.7) |   10:01:59 (Jun09) |  779.2 MB | PBS_TechMap-Datapath Postmap Operations
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:00:27(00:00:27) |  00:00:00(00:00:00) |  -0.0(  0.0) |   10:01:59 (Jun09) |  779.2 MB | PBS_TechMap-Postmap HBO Optimizations
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:00:27(00:00:27) |  00:00:00(00:00:00) |   0.0(  0.0) |   10:01:59 (Jun09) |  779.2 MB | PBS_TechMap-Postmap Clock Gating
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+Number of threads: 8 * 1   (id: pbs_debug, time_info v1.57)
+Info: (*N*) indicates data that was populated from previously saved time_info database
+Info: CPU time includes time of parent + longest thread
+-------------------------------------------------------------------------------
+ hi_fo_buf                  1432     -754     -4897         0
+            Worst cost_group: clk, WNS: -754.1
+            Path: b[3] --> cout_reg[5]/D
+
+           Trick     Calls     Accepts   Attempts    Time(secs) 
+-----------------------------------------------------------
+       hi_fo_buf         0  (        0 /        0 )  0.00
+
+ 
+Incremental optimization status
+===============================
+                                   Group   
+                                  Tot Wrst     Total DRC Total
+                           Total  Weighted      Neg       Max 
+Operation                   Area   Slacks      Slack      Cap 
+ init_delay                 1432     -754     -4897         0
+            Worst cost_group: clk, WNS: -754.1
+            Path: b[3] --> cout_reg[5]/D
+ incr_delay                 1458     -704     -4904         0
+            Worst cost_group: clk, WNS: -704.5
+            Path: b[1] --> cout_reg[5]/D
+ incr_delay                 1516     -678     -4859         0
+            Worst cost_group: clk, WNS: -678.5
+            Path: b[0] --> cout_reg[5]/D
+ incr_delay                 1521     -678     -4859         0
+            Worst cost_group: clk, WNS: -678.3
+            Path: b[2] --> cout_reg[5]/D
+
+           Trick     Calls     Accepts   Attempts    Time(secs) 
+-----------------------------------------------------------
+       crit_upsz       111  (       27 /       27 )  0.12
+    plc_bal_star         0  (        0 /        0 )  0.00
+     drc_buftimb         0  (        0 /        0 )  0.00
+          plc_st        46  (        0 /        0 )  0.00
+    plc_st_fence        46  (        0 /        0 )  0.00
+        plc_star        46  (        0 /        0 )  0.00
+      plc_laf_st        46  (        0 /        0 )  0.00
+ plc_laf_st_fence        46  (        0 /        0 )  0.00
+     drc_buftims         0  (        0 /        0 )  0.00
+            fopt        69  (        6 /       11 )  0.07
+   plc_laf_lo_st        47  (        0 /        0 )  0.00
+       plc_lo_st        47  (        0 /        0 )  0.00
+        mb_split        47  (        0 /        0 )  0.00
+
+ 
+Local TNS optimization status
+=============================
+                                   Group   
+                                  Tot Wrst     Total DRC Total
+                           Total  Weighted      Neg       Max 
+Operation                   Area   Slacks      Slack      Cap 
+ init_tns                   1521     -678     -4859         0
+            Worst cost_group: clk, WNS: -678.3
+            Path: b[2] --> cout_reg[5]/D
+ incr_tns                   1537     -675     -4842         0
+            Worst cost_group: clk, WNS: -675.8
+            Path: b[2] --> cout_reg[5]/D
+
+           Trick     Calls     Accepts   Attempts    Time(secs) 
+-----------------------------------------------------------
+    plc_bal_star         0  (        0 /        0 )  0.00
+     drc_buftimb         0  (        0 /        0 )  0.00
+     drc_buftims         0  (        0 /        0 )  0.00
+       crit_upsz       108  (        8 /       10 )  0.12
+   plc_laf_lo_st       100  (        0 /        0 )  0.00
+       plc_lo_st       100  (        0 /        0 )  0.00
+            fopt       100  (        0 /        0 )  0.01
+       crit_dnsz       131  (       20 /       36 )  0.12
+             dup        80  (        0 /        0 )  0.01
+        setup_dn        80  (        0 /        0 )  0.02
+        mb_split        80  (        0 /        0 )  0.00
+
+PBS_TechMap-Postmap Cleanup - Elapsed_Time 0, CPU_Time -0.0020309999999987838
+stamp 'PBS_TechMap-Postmap Cleanup' being created for table 'pbs_debug'
+
+  Total Time (Wall) |  Stage Time (Wall)  |   % (Wall)   |    Date - Time     |  Memory   | Stage
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:00:16(00:00:15) |  00:00:00(00:00:00) |   0.0(  0.0) |   10:01:47 (Jun09) |  386.0 MB | PBS_Generic-Start
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:00:22(00:00:21) |  00:00:06(00:00:06) |  58.2( 50.0) |   10:01:53 (Jun09) |  770.5 MB | PBS_Generic_Opt-Post
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:00:22(00:00:21) |  00:00:00(00:00:00) |   0.0(  0.0) |   10:01:53 (Jun09) |  770.5 MB | PBS_Generic-Postgen HBO Optimizations
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:00:22(00:00:22) |  00:00:00(00:00:01) |   0.0(  8.3) |   10:01:54 (Jun09) |  770.5 MB | PBS_TechMap-Start
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:00:22(00:00:22) |  00:00:00(00:00:00) |   0.0(  0.0) |   10:01:54 (Jun09) |  770.5 MB | PBS_TechMap-Premap HBO Optimizations
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:00:25(00:00:25) |  00:00:02(00:00:03) |  24.2( 25.0) |   10:01:57 (Jun09) |  770.5 MB | PBS_Techmap-Global Mapping
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:00:27(00:00:27) |  00:00:02(00:00:02) |  17.6( 16.7) |   10:01:59 (Jun09) |  779.2 MB | PBS_TechMap-Datapath Postmap Operations
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:00:27(00:00:27) |  00:00:00(00:00:00) |  -0.0(  0.0) |   10:01:59 (Jun09) |  779.2 MB | PBS_TechMap-Postmap HBO Optimizations
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:00:27(00:00:27) |  00:00:00(00:00:00) |   0.0(  0.0) |   10:01:59 (Jun09) |  779.2 MB | PBS_TechMap-Postmap Clock Gating
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:00:27(00:00:27) |  00:00:00(00:00:00) |  -0.0(  0.0) |   10:01:59 (Jun09) |  779.2 MB | PBS_TechMap-Postmap Cleanup
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+Number of threads: 8 * 1   (id: pbs_debug, time_info v1.57)
+Info: (*N*) indicates data that was populated from previously saved time_info database
+Info: CPU time includes time of parent + longest thread
+PBS_Techmap-Post_MBCI - Elapsed_Time 0, CPU_Time 0.0
+stamp 'PBS_Techmap-Post_MBCI' being created for table 'pbs_debug'
+
+  Total Time (Wall) |  Stage Time (Wall)  |   % (Wall)   |    Date - Time     |  Memory   | Stage
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:00:16(00:00:15) |  00:00:00(00:00:00) |   0.0(  0.0) |   10:01:47 (Jun09) |  386.0 MB | PBS_Generic-Start
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:00:22(00:00:21) |  00:00:06(00:00:06) |  58.2( 50.0) |   10:01:53 (Jun09) |  770.5 MB | PBS_Generic_Opt-Post
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:00:22(00:00:21) |  00:00:00(00:00:00) |   0.0(  0.0) |   10:01:53 (Jun09) |  770.5 MB | PBS_Generic-Postgen HBO Optimizations
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:00:22(00:00:22) |  00:00:00(00:00:01) |   0.0(  8.3) |   10:01:54 (Jun09) |  770.5 MB | PBS_TechMap-Start
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:00:22(00:00:22) |  00:00:00(00:00:00) |   0.0(  0.0) |   10:01:54 (Jun09) |  770.5 MB | PBS_TechMap-Premap HBO Optimizations
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:00:25(00:00:25) |  00:00:02(00:00:03) |  24.2( 25.0) |   10:01:57 (Jun09) |  770.5 MB | PBS_Techmap-Global Mapping
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:00:27(00:00:27) |  00:00:02(00:00:02) |  17.6( 16.7) |   10:01:59 (Jun09) |  779.2 MB | PBS_TechMap-Datapath Postmap Operations
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:00:27(00:00:27) |  00:00:00(00:00:00) |  -0.0(  0.0) |   10:01:59 (Jun09) |  779.2 MB | PBS_TechMap-Postmap HBO Optimizations
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:00:27(00:00:27) |  00:00:00(00:00:00) |   0.0(  0.0) |   10:01:59 (Jun09) |  779.2 MB | PBS_TechMap-Postmap Clock Gating
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:00:27(00:00:27) |  00:00:00(00:00:00) |  -0.0(  0.0) |   10:01:59 (Jun09) |  779.2 MB | PBS_TechMap-Postmap Cleanup
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+ 00:00:27(00:00:27) |  00:00:00(00:00:00) |   0.0(  0.0) |   10:01:59 (Jun09) |  779.2 MB | PBS_Techmap-Post_MBCI
+--------------------+---------------------+--------------+--------------------+-----------+----------------------
+Number of threads: 8 * 1   (id: pbs_debug, time_info v1.57)
+Info: (*N*) indicates data that was populated from previously saved time_info database
+Info: CPU time includes time of parent + longest thread
+##>=================== Cadence Confidential (Mapping-Logical) ===================
+##>Main Thread Summary:
+##>----------------------------------------------------------------------------------------
+##>STEP                           Elapsed       WNS       TNS     Insts      Area    Memory
+##>----------------------------------------------------------------------------------------
+##>M:Initial                            0         -         -       347      2799       770
+##>M:Early Clock Gating                 0         -         -         -         -         -
+##>M:Pre Cleanup                        0         -         -       347      2799       770
+##>M:Setup                              0         -         -         -         -         -
+##>M:Launch ST                          0         -         -         -         -         -
+##>M:Design Partition                   0         -         -         -         -         -
+##>M:Create Partition Netlists          0         -         -         -         -         -
+##>M:Init Power                         0         -         -         -         -         -
+##>M:Budgeting                          0         -         -         -         -         -
+##>M:Derenv-DB                          0         -         -         -         -         -
+##>M:Debug Outputs                      0         -         -         -         -         -
+##>M:ST loading                         0         -         -         -         -         -
+##>M:Distributed                        0         -         -         -         -         -
+##>M:Timer                              0         -         -         -         -         -
+##>M:Assembly                           0         -         -         -         -         -
+##>M:DFT                                0         -         -         -         -         -
+##>M:DP Operations                      2         -         -       287      1432       779
+##>M:Const Prop                         0      -754      4897       287      1432       779
+##>M:Cleanup                            0      -675      4842       293      1536       779
+##>M:MBCI                               0         -         -       293      1536       779
+##>M:PostGen Opt                        0         -         -         -         -         -
+##>M:Const Gate Removal                 0         -         -         -         -         -
+##>M:Early Clock Gating Cleanup         0         -         -         -         -         -
+##>M:Misc                               3
+##>----------------------------------------------------------------------------------------
+##>Total Elapsed                        5
+##>========================================================================================
+Info    : Done mapping. [SYNTH-5]
+        : Done mapping 'bit_alu'.
+      flow.cputime  flow.realtime  timing.setup.tns  timing.setup.wns  snapshot
+UM:*                                                                   syn_map
+@file(run_alu.tcl) 8: syn_opt
+Warning : The selected flow setting will be removed in a future release. [SYNTH-33]
+        : The use of 'syn_opt' for logical only optimization will be obsolete in a future release.
+	Transition to 'syn_opt -logical' or 'syn_opt -spatial'.
+
+        : Contact Cadence support to understand current flows.
+Info    : Incrementally optimizing. [SYNTH-7]
+        : Incrementally optimizing 'bit_alu' using 'high' effort.
+ 
+Incremental optimization status
+===============================
+                                   Group   
+                                  Tot Wrst     Total DRC Total
+                           Total  Weighted      Neg       Max 
+Operation                   Area   Slacks      Slack      Cap 
+ init_iopt                  1537     -675     -4842         0
+            Worst cost_group: clk, WNS: -675.8
+            Path: b[2] --> cout_reg[5]/D
+-------------------------------------------------------------------------------
+ const_prop                 1537     -675     -4842         0
+            Worst cost_group: clk, WNS: -675.8
+            Path: b[2] --> cout_reg[5]/D
+ simp_cc_inputs             1535     -675     -4840         0
+            Worst cost_group: clk, WNS: -675.8
+            Path: b[2] --> cout_reg[5]/D
+-------------------------------------------------------------------------------
+ hi_fo_buf                  1535     -675     -4840         0
+            Worst cost_group: clk, WNS: -675.8
+            Path: b[2] --> cout_reg[5]/D
+
+           Trick     Calls     Accepts   Attempts    Time(secs) 
+-----------------------------------------------------------
+       hi_fo_buf         0  (        0 /        0 )  0.00
+
+ 
+Incremental optimization status
+===============================
+                                   Group   
+                                  Tot Wrst     Total DRC Total
+                           Total  Weighted      Neg       Max 
+Operation                   Area   Slacks      Slack      Cap 
+ init_delay                 1535     -675     -4840         0
+            Worst cost_group: clk, WNS: -675.8
+            Path: b[2] --> cout_reg[5]/D
+ incr_delay                 1624     -667     -4937         0
+            Worst cost_group: clk, WNS: -667.9
+            Path: b[1] --> cout_reg[4]/D
+ incr_delay                 1619     -651     -4786         0
+            Worst cost_group: clk, WNS: -651.7
+            Path: b[3] --> cout_reg[5]/D
+ incr_delay                 1700     -631     -4820         0
+            Worst cost_group: clk, WNS: -631.1
+            Path: b[2] --> cout_reg[5]/D
+ incr_delay                 1733     -626     -4792         0
+            Worst cost_group: clk, WNS: -626.4
+            Path: b[3] --> cout_reg[5]/D
+ incr_delay                 1827     -622     -4846         0
+            Worst cost_group: clk, WNS: -622.8
+            Path: b[2] --> cout_reg[5]/D
+ incr_delay                 1848     -615     -4749         0
+            Worst cost_group: clk, WNS: -615.4
+            Path: b[3] --> cout_reg[5]/D
+ incr_delay                 1845     -613     -4710         0
+            Worst cost_group: clk, WNS: -613.2
+            Path: b[2] --> cout_reg[5]/D
+
+           Trick     Calls     Accepts   Attempts    Time(secs) 
+-----------------------------------------------------------
+        crit_msz       144  (       35 /       47 )  0.36
+       crit_upsz       108  (        7 /       11 )  0.13
+       crit_slew        88  (        0 /        1 )  0.07
+        setup_dn        90  (        2 /        2 )  0.03
+    plc_bal_star         0  (        0 /        0 )  0.00
+     drc_buftimb         0  (        0 /        0 )  0.00
+          plc_st        88  (        0 /        0 )  0.00
+    plc_st_fence        88  (        0 /        0 )  0.00
+        plc_star        88  (        0 /        0 )  0.00
+      plc_laf_st        88  (        0 /        0 )  0.00
+ plc_laf_st_fence        88  (        0 /        0 )  0.00
+     drc_buftims         0  (        0 /        0 )  0.00
+   plc_laf_lo_st        88  (        0 /        0 )  0.00
+       plc_lo_st        88  (        0 /        0 )  0.00
+            fopt        88  (        0 /        0 )  0.00
+       crit_swap        95  (        2 /        2 )  0.05
+       mux2_swap        90  (        0 /        0 )  0.09
+       crit_dnsz       225  (        3 /        3 )  0.23
+       load_swap        90  (        0 /        0 )  0.05
+            fopt        90  (        1 /        8 )  0.12
+        setup_dn        89  (        0 /        2 )  0.02
+       load_isol        91  (        1 /        1 )  0.26
+       load_isol        90  (        0 /        0 )  0.00
+        move_for        90  (        0 /        0 )  0.02
+        move_for        90  (        0 /        0 )  0.00
+          rem_bi        90  (        0 /        0 )  0.00
+         offload        90  (        0 /        0 )  0.00
+          rem_bi        90  (        0 /        0 )  0.00
+         offload        90  (        0 /        0 )  0.00
+           phase        90  (        0 /        0 )  0.00
+        in_phase        90  (        0 /        0 )  0.00
+       merge_bit        91  (        0 /        0 )  0.00
+     merge_idrvr        90  (        0 /        0 )  0.00
+     merge_iload        90  (        0 /        0 )  0.00
+    merge_idload        90  (        0 /        3 )  0.02
+      merge_drvr        90  (        0 /        0 )  0.00
+      merge_load        90  (        0 /        0 )  0.00
+          decomp       109  (        3 /        3 )  0.29
+        p_decomp        94  (        0 /        0 )  0.04
+        levelize        94  (        0 /        0 )  0.00
+        mb_split        94  (        0 /        0 )  0.00
+             dup       163  (       16 /       16 )  0.17
+      mux_retime        87  (        0 /        5 )  0.02
+         buf2inv        87  (        0 /        0 )  0.00
+             exp        22  (        6 /       16 )  0.02
+       gate_deco        43  (        0 /        0 )  0.71
+       gcomp_tim       231  (        5 /        5 )  0.86
+  inv_pair_2_buf        89  (        0 /        0 )  0.00
+
+ incr_delay                 2077     -582     -4555         0
+            Worst cost_group: clk, WNS: -582.2
+            Path: b[0] --> cout_reg[4]/D
+ incr_delay                 2116     -572     -4540         0
+            Worst cost_group: clk, WNS: -572.0
+            Path: a[2] --> cout_reg[5]/D
+ incr_delay                 2162     -568     -4502         0
+            Worst cost_group: clk, WNS: -568.0
+            Path: a[0] --> cout_reg[5]/D
+ incr_delay                 2262     -546     -4372         0
+            Worst cost_group: clk, WNS: -546.6
+            Path: a[3] --> cout_reg[5]/D
+ incr_delay                 2265     -545     -4354         0
+            Worst cost_group: clk, WNS: -545.5
+            Path: a[0] --> cout_reg[5]/D
+ incr_delay                 2289     -539     -4316         0
+            Worst cost_group: clk, WNS: -539.5
+            Path: a[0] --> cout_reg[5]/D
+ incr_delay                 2334     -534     -4298         0
+            Worst cost_group: clk, WNS: -534.3
+            Path: b[1] --> cout_reg[5]/D
+ incr_delay                 2339     -533     -4296         0
+            Worst cost_group: clk, WNS: -533.2
+            Path: b[2] --> cout_reg[5]/D
+ incr_delay                 2349     -532     -4294         0
+            Worst cost_group: clk, WNS: -532.0
+            Path: b[0] --> cout_reg[5]/D
+ incr_delay                 2390     -522     -4261         0
+            Worst cost_group: clk, WNS: -522.4
+            Path: a[1] --> cout_reg[5]/D
+ incr_delay                 2390     -522     -4260         0
+            Worst cost_group: clk, WNS: -522.2
+            Path: a[1] --> cout_reg[5]/D
+ incr_delay                 2424     -516     -4220         0
+            Worst cost_group: clk, WNS: -516.9
+            Path: a[3] --> cout_reg[5]/D
+ incr_delay                 2424     -511     -4186         0
+            Worst cost_group: clk, WNS: -511.1
+            Path: b[0] --> cout_reg[5]/D
+ incr_delay                 2454     -506     -4188         0
+            Worst cost_group: clk, WNS: -506.5
+            Path: b[0] --> cout_reg[4]/D
+ incr_delay                 2472     -506     -4187         0
+            Worst cost_group: clk, WNS: -506.0
+            Path: a[1] --> cout_reg[4]/D
+ incr_delay                 2516     -500     -4083         0
+            Worst cost_group: clk, WNS: -500.6
+            Path: a[3] --> cout_reg[5]/D
+ incr_delay                 2595     -495     -4056         0
+            Worst cost_group: clk, WNS: -495.2
+            Path: a[2] --> cout_reg[5]/D
+ incr_delay                 2621     -487     -4016         0
+            Worst cost_group: clk, WNS: -487.6
+            Path: a[3] --> cout_reg[5]/D
+ incr_delay                 2620     -487     -4016         0
+            Worst cost_group: clk, WNS: -487.6
+            Path: b[0] --> cout_reg[5]/D
+ incr_delay                 2618     -487     -4012         0
+            Worst cost_group: clk, WNS: -487.0
+            Path: b[1] --> cout_reg[5]/D
+ incr_delay                 2666     -483     -3989         0
+            Worst cost_group: clk, WNS: -483.0
+            Path: a[1] --> cout_reg[5]/D
+ incr_delay                 2654     -479     -3982         0
+            Worst cost_group: clk, WNS: -479.8
+            Path: b[1] --> cout_reg[5]/D
+ incr_delay                 2670     -479     -3981         0
+            Worst cost_group: clk, WNS: -479.5
+            Path: b[1] --> cout_reg[4]/D
+ incr_delay                 2685     -479     -3979         0
+            Worst cost_group: clk, WNS: -479.4
+            Path: b[0] --> cout_reg[5]/D
+ incr_delay                 2752     -475     -3960         0
+            Worst cost_group: clk, WNS: -475.9
+            Path: b[1] --> cout_reg[5]/D
+ incr_delay                 2752     -475     -3959         0
+            Worst cost_group: clk, WNS: -475.6
+            Path: b[1] --> cout_reg[5]/D
+ incr_delay                 2782     -473     -3945         0
+            Worst cost_group: clk, WNS: -473.5
+            Path: a[0] --> cout_reg[5]/D
+ incr_delay                 2818     -469     -3911         0
+            Worst cost_group: clk, WNS: -469.5
+            Path: b[1] --> cout_reg[5]/D
+ incr_delay                 2818     -469     -3911         0
+            Worst cost_group: clk, WNS: -469.5
+            Path: b[1] --> cout_reg[5]/D
+
+           Trick     Calls     Accepts   Attempts    Time(secs) 
+-----------------------------------------------------------
+         crr_220        71  (       39 /       70 )  11.49
+        crr_glob       123  (       34 /       39 )  0.36
+         crr_200        50  (       11 /       48 )  1.58
+        crr_glob        79  (        8 /       11 )  0.09
+         crr_300        20  (        3 /       19 )  0.72
+        crr_glob        52  (        0 /        3 )  0.04
+         crr_400        47  (       20 /       44 )  1.86
+        crr_glob       112  (       18 /       20 )  0.10
+         crr_111       210  (       76 /      210 )  14.49
+        crr_glob       387  (       68 /       76 )  0.58
+         crr_210        82  (       39 /       77 )  5.49
+        crr_glob       168  (       36 /       39 )  0.23
+         crr_110        98  (       30 /       93 )  4.34
+        crr_glob       137  (       24 /       30 )  0.20
+         crr_101       130  (       45 /      130 )  4.33
+        crr_glob       197  (       37 /       45 )  0.24
+         crr_201        42  (       13 /       42 )  2.14
+        crr_glob        66  (        8 /       13 )  0.10
+         crr_211        56  (       17 /       56 )  7.09
+        crr_glob        89  (       13 /       17 )  0.21
+        crit_msz       124  (       33 /       40 )  0.34
+       crit_upsz        52  (        0 /        1 )  0.04
+       crit_slew        52  (        0 /        5 )  0.04
+        setup_dn       104  (        0 /        0 )  0.03
+    plc_bal_star         0  (        0 /        0 )  0.00
+     drc_buftimb         0  (        0 /        0 )  0.00
+          plc_st        52  (        0 /        0 )  0.00
+    plc_st_fence        52  (        0 /        0 )  0.00
+        plc_star        52  (        0 /        0 )  0.00
+      plc_laf_st        52  (        0 /        0 )  0.00
+ plc_laf_st_fence        52  (        0 /        0 )  0.00
+     drc_buftims         0  (        0 /        0 )  0.00
+       plc_lo_st        52  (        0 /        0 )  0.00
+            fopt       104  (        0 /        4 )  0.09
+       crit_swap        52  (        0 /        0 )  0.05
+       mux2_swap        52  (        0 /        0 )  0.00
+       crit_dnsz       197  (        0 /        0 )  0.18
+       load_swap        52  (        0 /        0 )  0.07
+            fopt       104  (        0 /        4 )  0.09
+        setup_dn       104  (        0 /        0 )  0.03
+       load_isol       104  (        0 /        0 )  0.14
+       load_isol       104  (        0 /        0 )  0.14
+        move_for       104  (        0 /        0 )  0.00
+        move_for       104  (        0 /        0 )  0.00
+          rem_bi       104  (        0 /        0 )  0.00
+         offload       104  (        0 /        0 )  0.00
+          rem_bi       104  (        0 /        0 )  0.00
+         offload       104  (        0 /        0 )  0.00
+       merge_bit        56  (        0 /        0 )  0.01
+     merge_idrvr        52  (        0 /        0 )  0.00
+     merge_iload        52  (        0 /        0 )  0.00
+    merge_idload        52  (        0 /        0 )  0.00
+      merge_drvr        52  (        0 /        0 )  0.00
+      merge_load        52  (        0 /        0 )  0.00
+           phase        52  (        0 /        0 )  0.00
+          decomp        52  (        0 /        0 )  0.12
+        p_decomp        52  (        0 /        0 )  0.08
+        levelize        52  (        0 /        0 )  0.00
+        mb_split        52  (        0 /        0 )  0.00
+        in_phase        52  (        0 /        0 )  0.00
+             dup        54  (        1 /        1 )  0.04
+      mux_retime        52  (        0 /        0 )  0.00
+         buf2inv        52  (        0 /        0 )  0.00
+             exp        29  (        1 /       19 )  0.04
+       gate_deco        42  (        0 /        0 )  0.60
+       gcomp_tim        86  (        0 /        0 )  0.31
+  inv_pair_2_buf        52  (        0 /        0 )  0.00
+ init_drc                   2818     -469     -3911         0
+            Worst cost_group: clk, WNS: -469.5
+            Path: b[1] --> cout_reg[5]/D
+
+           Trick     Calls     Accepts   Attempts    Time(secs) 
+-----------------------------------------------------------
+          plc_st         0  (        0 /        0 )  0.00
+        plc_star         0  (        0 /        0 )  0.00
+        drc_bufs         0  (        0 /        0 )  0.00
+        drc_fopt         0  (        0 /        0 )  0.00
+        drc_bufb         0  (        0 /        0 )  0.00
+      simple_buf         0  (        0 /        0 )  0.00
+             dup         0  (        0 /        0 )  0.00
+       crit_dnsz         0  (        0 /        0 )  0.00
+       crit_upsz         0  (        0 /        0 )  0.00
+       crit_slew         0  (        0 /        0 )  0.00
+
+
+           Trick     Calls     Accepts   Attempts    Time(secs) 
+-----------------------------------------------------------
+          plc_st         0  (        0 /        0 )  0.00
+        plc_star         0  (        0 /        0 )  0.00
+      drc_buf_sp         0  (        0 /        0 )  0.00
+        drc_bufs         0  (        0 /        0 )  0.00
+        drc_fopt         0  (        0 /        0 )  0.00
+        drc_bufb         0  (        0 /        0 )  0.00
+      simple_buf         0  (        0 /        0 )  0.00
+             dup         0  (        0 /        0 )  0.00
+       crit_dnsz         0  (        0 /        0 )  0.00
+       crit_upsz         0  (        0 /        0 )  0.00
+
+
+           Trick     Calls     Accepts   Attempts    Time(secs) 
+-----------------------------------------------------------
+          plc_st         0  (        0 /        0 )  0.00
+        plc_star         0  (        0 /        0 )  0.00
+      drc_buf_sp         0  (        0 /        0 )  0.00
+        drc_bufs         0  (        0 /        0 )  0.00
+        drc_fopt         0  (        0 /        0 )  0.00
+        drc_bufb         0  (        0 /        0 )  0.00
+             dup         0  (        0 /        0 )  0.00
+       crit_dnsz         0  (        0 /        0 )  0.00
+       crit_upsz         0  (        0 /        0 )  0.00
+
+ init_tns                   2818     -469     -3911         0
+            Worst cost_group: clk, WNS: -469.5
+            Path: b[1] --> cout_reg[5]/D
+ incr_tns                   2825     -469     -3742         0
+            Worst cost_group: clk, WNS: -469.5
+            Path: b[1] --> cout_reg[5]/D
+ incr_tns                   2825     -469     -3742         0
+            Worst cost_group: clk, WNS: -469.5
+            Path: b[1] --> cout_reg[5]/D
+
+           Trick     Calls     Accepts   Attempts    Time(secs) 
+-----------------------------------------------------------
+            fopt       109  (        0 /        0 )  0.00
+    plc_bal_star         0  (        0 /        0 )  0.00
+     drc_buftimb         0  (        0 /        0 )  0.00
+     drc_buftims         0  (        0 /        0 )  0.00
+        crit_msz       109  (       17 /       50 )  0.29
+       crit_upsz        92  (        3 /       11 )  0.11
+   plc_laf_lo_st        89  (        0 /        0 )  0.00
+       plc_lo_st        89  (        0 /        0 )  0.00
+       crit_swap        89  (        1 /       10 )  0.10
+       mux2_swap        88  (        0 /        1 )  0.01
+       crit_dnsz       103  (        4 /       11 )  0.10
+       load_swap        84  (        0 /        2 )  0.04
+            fopt        84  (        1 /        5 )  0.04
+        setup_dn        83  (        0 /        0 )  0.02
+       load_isol        83  (        0 /        1 )  0.23
+       load_isol        83  (        0 /        0 )  0.00
+        move_for        83  (        0 /        3 )  0.01
+        move_for        83  (        0 /        2 )  0.01
+          rem_bi        83  (        0 /        0 )  0.00
+         offload        83  (        0 /        0 )  0.00
+          rem_bi        83  (        0 /        0 )  0.00
+         offload        83  (        0 /        0 )  0.00
+       merge_bit        86  (        1 /        1 )  0.00
+     merge_idrvr        82  (        0 /        0 )  0.00
+     merge_iload        82  (        0 /        0 )  0.00
+    merge_idload        82  (        0 /        0 )  0.00
+      merge_drvr        82  (        0 /        0 )  0.00
+      merge_load        82  (        0 /        0 )  0.00
+           phase        82  (        0 /        0 )  0.00
+          decomp        82  (        0 /        0 )  0.21
+        p_decomp        82  (        0 /        0 )  0.12
+        levelize        82  (        0 /        0 )  0.00
+        mb_split        82  (        0 /        0 )  0.00
+             dup        82  (        0 /        0 )  0.01
+      mux_retime        82  (        0 /        1 )  0.01
+       crr_local        82  (        3 /       18 )  2.11
+         buf2inv        79  (        0 /        0 )  0.00
+
+ init_area                  2825     -469     -3742         0
+            Worst cost_group: clk, WNS: -469.5
+            Path: b[1] --> cout_reg[5]/D
+ undup                      2812     -469     -3742         0
+            Worst cost_group: clk, WNS: -469.5
+            Path: b[1] --> cout_reg[5]/D
+ rem_buf                    2806     -469     -3742         0
+            Worst cost_group: clk, WNS: -469.5
+            Path: b[1] --> cout_reg[5]/D
+ rem_inv                    2788     -469     -3741         0
+            Worst cost_group: clk, WNS: -469.5
+            Path: b[1] --> cout_reg[5]/D
+ merge_bi                   2765     -469     -3740         0
+            Worst cost_group: clk, WNS: -469.5
+            Path: b[1] --> cout_reg[5]/D
+ seq_res_area               2760     -469     -3720         0
+            Worst cost_group: clk, WNS: -469.5
+            Path: b[1] --> cout_reg[5]/D
+ io_phase                   2740     -469     -3720         0
+            Worst cost_group: clk, WNS: -469.5
+            Path: b[1] --> cout_reg[5]/D
+ gate_comp                  2680     -469     -3715         0
+            Worst cost_group: clk, WNS: -469.5
+            Path: b[1] --> cout_reg[5]/D
+ glob_area                  2670     -469     -3714         0
+            Worst cost_group: clk, WNS: -469.5
+            Path: b[1] --> cout_reg[5]/D
+ area_down                  2626     -469     -3702         0
+            Worst cost_group: clk, WNS: -469.5
+            Path: b[1] --> cout_reg[5]/D
+ rem_buf                    2624     -469     -3702         0
+            Worst cost_group: clk, WNS: -469.5
+            Path: b[1] --> cout_reg[5]/D
+
+           Trick     Calls     Accepts   Attempts    Time(secs) 
+-----------------------------------------------------------
+           undup        42  (        4 /        5 )  0.16
+         rem_buf         2  (        1 /        2 )  0.00
+         rem_inv         7  (        7 /        7 )  0.01
+        merge_bi        36  (       12 /       26 )  0.08
+      rem_inv_qb         0  (        0 /        0 )  0.00
+    seq_res_area         2  (        1 /        1 )  0.05
+        io_phase        57  (        9 /       10 )  0.11
+       gate_comp       102  (        4 /        7 )  0.29
+       gcomp_mog         0  (        0 /        0 )  0.01
+       glob_area        15  (        6 /       15 )  0.05
+       area_down        60  (       13 /       18 )  0.21
+      size_n_buf         1  (        0 /        0 )  0.00
+  gate_deco_area         0  (        0 /        0 )  0.00
+         rem_buf         1  (        1 /        1 )  0.00
+         rem_inv         0  (        0 /        0 )  0.00
+        merge_bi        18  (        0 /       12 )  0.04
+      rem_inv_qb         0  (        0 /        0 )  0.00
+
+ 
+Incremental optimization status
+===============================
+                                   Group   
+                                  Tot Wrst     Total DRC Total
+                           Total  Weighted      Neg       Max 
+Operation                   Area   Slacks      Slack      Cap 
+ init_delay                 2624     -469     -3702         0
+            Worst cost_group: clk, WNS: -469.5
+            Path: b[1] --> cout_reg[5]/D
+
+           Trick     Calls     Accepts   Attempts    Time(secs) 
+-----------------------------------------------------------
+         crr_220         6  (        0 /        5 )  1.35
+        crr_glob         9  (        0 /        0 )  0.02
+         crr_200         6  (        0 /        5 )  0.12
+        crr_glob         9  (        0 /        0 )  0.01
+         crr_300         3  (        0 /        3 )  0.10
+        crr_glob         9  (        0 /        0 )  0.00
+         crr_400         2  (        0 /        2 )  0.09
+        crr_glob         9  (        0 /        0 )  0.00
+         crr_111         8  (        0 /        8 )  0.59
+        crr_glob         9  (        0 /        0 )  0.02
+         crr_210         6  (        0 /        5 )  0.65
+        crr_glob         9  (        0 /        0 )  0.01
+         crr_110         8  (        0 /        7 )  0.36
+        crr_glob         9  (        0 /        0 )  0.01
+         crr_101         8  (        0 /        8 )  0.27
+        crr_glob         9  (        0 /        0 )  0.01
+         crr_201         6  (        0 /        6 )  0.32
+        crr_glob         9  (        0 /        0 )  0.01
+         crr_211         6  (        0 /        6 )  0.81
+        crr_glob         9  (        0 /        0 )  0.02
+        crit_msz         9  (        0 /        1 )  0.02
+       crit_upsz         9  (        0 /        0 )  0.01
+       crit_slew         9  (        0 /        1 )  0.01
+        setup_dn        18  (        0 /        0 )  0.01
+    plc_bal_star         0  (        0 /        0 )  0.00
+     drc_buftimb         0  (        0 /        0 )  0.00
+          plc_st         9  (        0 /        0 )  0.00
+    plc_st_fence         9  (        0 /        0 )  0.00
+        plc_star         9  (        0 /        0 )  0.00
+      plc_laf_st         9  (        0 /        0 )  0.00
+ plc_laf_st_fence         9  (        0 /        0 )  0.00
+     drc_buftims         0  (        0 /        0 )  0.00
+       plc_lo_st         9  (        0 /        0 )  0.00
+            fopt        18  (        0 /        1 )  0.02
+       crit_swap         9  (        0 /        0 )  0.01
+       mux2_swap         9  (        0 /        0 )  0.00
+       crit_dnsz        40  (        0 /        0 )  0.04
+       load_swap         9  (        0 /        0 )  0.02
+            fopt        18  (        0 /        1 )  0.02
+        setup_dn        18  (        0 /        0 )  0.01
+       load_isol        18  (        0 /        0 )  0.02
+       load_isol        18  (        0 /        0 )  0.02
+        move_for        18  (        0 /        0 )  0.00
+        move_for        18  (        0 /        0 )  0.00
+          rem_bi        18  (        0 /        0 )  0.00
+         offload        18  (        0 /        0 )  0.00
+          rem_bi        18  (        0 /        0 )  0.00
+         offload        18  (        0 /        0 )  0.00
+       merge_bit        10  (        0 /        0 )  0.00
+     merge_idrvr         9  (        0 /        0 )  0.00
+     merge_iload         9  (        0 /        0 )  0.00
+    merge_idload         9  (        0 /        0 )  0.00
+      merge_drvr         9  (        0 /        0 )  0.00
+      merge_load         9  (        0 /        0 )  0.00
+           phase         9  (        0 /        0 )  0.00
+          decomp         9  (        0 /        0 )  0.03
+        p_decomp         9  (        0 /        0 )  0.02
+        levelize         9  (        0 /        0 )  0.00
+        mb_split         9  (        0 /        0 )  0.00
+        in_phase         9  (        0 /        0 )  0.00
+             dup         9  (        0 /        0 )  0.01
+      mux_retime         9  (        0 /        0 )  0.00
+         buf2inv         9  (        0 /        0 )  0.00
+             exp         0  (        0 /        0 )  0.00
+       gate_deco        10  (        0 /        0 )  0.15
+       gcomp_tim         8  (        0 /        0 )  0.03
+  inv_pair_2_buf         9  (        0 /        0 )  0.00
+ init_drc                   2624     -469     -3702         0
+            Worst cost_group: clk, WNS: -469.5
+            Path: b[1] --> cout_reg[5]/D
+
+           Trick     Calls     Accepts   Attempts    Time(secs) 
+-----------------------------------------------------------
+          plc_st         0  (        0 /        0 )  0.00
+        plc_star         0  (        0 /        0 )  0.00
+        drc_bufs         0  (        0 /        0 )  0.00
+        drc_fopt         0  (        0 /        0 )  0.00
+        drc_bufb         0  (        0 /        0 )  0.00
+      simple_buf         0  (        0 /        0 )  0.00
+             dup         0  (        0 /        0 )  0.00
+       crit_dnsz         0  (        0 /        0 )  0.00
+       crit_upsz         0  (        0 /        0 )  0.00
+       crit_slew         0  (        0 /        0 )  0.00
+
+
+           Trick     Calls     Accepts   Attempts    Time(secs) 
+-----------------------------------------------------------
+          plc_st         0  (        0 /        0 )  0.00
+        plc_star         0  (        0 /        0 )  0.00
+        drc_bufs         0  (        0 /        0 )  0.00
+        drc_fopt         0  (        0 /        0 )  0.00
+        drc_bufb         0  (        0 /        0 )  0.00
+      simple_buf         0  (        0 /        0 )  0.00
+             dup         0  (        0 /        0 )  0.00
+       crit_dnsz         0  (        0 /        0 )  0.00
+       crit_upsz         0  (        0 /        0 )  0.00
+
+
+           Trick     Calls     Accepts   Attempts    Time(secs) 
+-----------------------------------------------------------
+          plc_st         0  (        0 /        0 )  0.00
+        plc_star         0  (        0 /        0 )  0.00
+        drc_bufs         0  (        0 /        0 )  0.00
+        drc_fopt         0  (        0 /        0 )  0.00
+        drc_bufb         0  (        0 /        0 )  0.00
+             dup         0  (        0 /        0 )  0.00
+       crit_dnsz         0  (        0 /        0 )  0.00
+       crit_upsz         0  (        0 /        0 )  0.00
+
+ init_tns                   2624     -469     -3702         0
+            Worst cost_group: clk, WNS: -469.5
+            Path: b[1] --> cout_reg[5]/D
+ incr_tns                   2627     -469     -3678         0
+            Worst cost_group: clk, WNS: -469.5
+            Path: b[1] --> cout_reg[5]/D
+
+           Trick     Calls     Accepts   Attempts    Time(secs) 
+-----------------------------------------------------------
+            fopt        14  (        0 /        0 )  0.00
+    plc_bal_star         0  (        0 /        0 )  0.00
+     drc_buftimb         0  (        0 /        0 )  0.00
+     drc_buftims         0  (        0 /        0 )  0.00
+        crit_msz        14  (        4 /        6 )  0.04
+       crit_upsz        10  (        1 /        2 )  0.01
+   plc_laf_lo_st         9  (        0 /        0 )  0.00
+       plc_lo_st         9  (        0 /        0 )  0.00
+       crit_swap         9  (        0 /        1 )  0.01
+       mux2_swap         9  (        0 /        0 )  0.01
+       crit_dnsz        11  (        0 /        2 )  0.01
+       load_swap         9  (        0 /        1 )  0.01
+            fopt         9  (        0 /        0 )  0.01
+        setup_dn         9  (        0 /        0 )  0.00
+       load_isol         9  (        0 /        0 )  0.03
+       load_isol         9  (        0 /        0 )  0.00
+        move_for         9  (        0 /        1 )  0.01
+        move_for         9  (        0 /        0 )  0.01
+          rem_bi         9  (        0 /        0 )  0.00
+         offload         9  (        0 /        0 )  0.00
+          rem_bi         9  (        0 /        0 )  0.00
+         offload         9  (        0 /        0 )  0.00
+       merge_bit        10  (        0 /        1 )  0.00
+     merge_idrvr         9  (        0 /        0 )  0.00
+     merge_iload         9  (        0 /        0 )  0.00
+    merge_idload         9  (        0 /        0 )  0.00
+      merge_drvr         9  (        0 /        0 )  0.00
+      merge_load         9  (        0 /        0 )  0.00
+           phase         9  (        0 /        0 )  0.00
+          decomp         9  (        0 /        0 )  0.01
+        p_decomp         9  (        0 /        0 )  0.00
+        levelize         9  (        0 /        0 )  0.00
+        mb_split         9  (        0 /        0 )  0.00
+             dup         9  (        0 /        0 )  0.00
+      mux_retime         9  (        0 /        1 )  0.01
+       crr_local         9  (        0 /        1 )  0.12
+         buf2inv         9  (        0 /        0 )  0.00
+
+ init_area                  2627     -469     -3678         0
+            Worst cost_group: clk, WNS: -469.5
+            Path: b[1] --> cout_reg[5]/D
+ undup                      2620     -469     -3678         0
+            Worst cost_group: clk, WNS: -469.5
+            Path: b[1] --> cout_reg[5]/D
+ io_phase                   2617     -469     -3678         0
+            Worst cost_group: clk, WNS: -469.5
+            Path: b[1] --> cout_reg[5]/D
+ area_down                  2615     -469     -3678         0
+            Worst cost_group: clk, WNS: -469.5
+            Path: b[1] --> cout_reg[5]/D
+
+           Trick     Calls     Accepts   Attempts    Time(secs) 
+-----------------------------------------------------------
+           undup        38  (        2 /        4 )  0.17
+         rem_buf         0  (        0 /        0 )  0.00
+         rem_inv         0  (        0 /        0 )  0.00
+        merge_bi        18  (        0 /       10 )  0.05
+      rem_inv_qb         0  (        0 /        0 )  0.00
+        io_phase        40  (        3 /        4 )  0.09
+       gate_comp        96  (        0 /        2 )  0.28
+       gcomp_mog         0  (        0 /        0 )  0.01
+       glob_area        12  (        0 /       12 )  0.06
+       area_down        58  (        1 /       10 )  0.22
+      size_n_buf         0  (        0 /        0 )  0.00
+  gate_deco_area         0  (        0 /        0 )  0.00
+
+ 
+Incremental optimization status
+===============================
+                                   Group   
+                                  Tot Wrst     Total DRC Total
+                           Total  Weighted      Neg       Max 
+Operation                   Area   Slacks      Slack      Cap 
+ init_delay                 2615     -469     -3678         0
+            Worst cost_group: clk, WNS: -469.5
+            Path: b[1] --> cout_reg[5]/D
+
+           Trick     Calls     Accepts   Attempts    Time(secs) 
+-----------------------------------------------------------
+        crit_msz         9  (        0 /        0 )  0.02
+       crit_upsz         9  (        0 /        0 )  0.01
+       crit_slew         9  (        0 /        0 )  0.01
+        setup_dn         9  (        0 /        0 )  0.00
+    plc_bal_star         0  (        0 /        0 )  0.00
+     drc_buftimb         0  (        0 /        0 )  0.00
+          plc_st         9  (        0 /        0 )  0.00
+    plc_st_fence         9  (        0 /        0 )  0.00
+        plc_star         9  (        0 /        0 )  0.00
+      plc_laf_st         9  (        0 /        0 )  0.00
+ plc_laf_st_fence         9  (        0 /        0 )  0.00
+     drc_buftims         0  (        0 /        0 )  0.00
+   plc_laf_lo_st         9  (        0 /        0 )  0.00
+       plc_lo_st         9  (        0 /        0 )  0.00
+            fopt         9  (        0 /        0 )  0.00
+       crit_swap         9  (        0 /        0 )  0.01
+       mux2_swap         9  (        0 /        0 )  0.00
+       crit_dnsz        40  (        0 /        0 )  0.06
+       load_swap         9  (        0 /        0 )  0.03
+            fopt         9  (        0 /        1 )  0.03
+        setup_dn         9  (        0 /        0 )  0.00
+       load_isol         9  (        0 /        0 )  0.03
+       load_isol         9  (        0 /        0 )  0.00
+        move_for         9  (        0 /        0 )  0.00
+        move_for         9  (        0 /        0 )  0.00
+          rem_bi         9  (        0 /        0 )  0.00
+         offload         9  (        0 /        0 )  0.00
+          rem_bi         9  (        0 /        0 )  0.00
+         offload         9  (        0 /        0 )  0.00
+           phase         9  (        0 /        0 )  0.00
+        in_phase         9  (        0 /        0 )  0.00
+       merge_bit        10  (        0 /        0 )  0.00
+     merge_idrvr         9  (        0 /        0 )  0.00
+     merge_iload         9  (        0 /        0 )  0.00
+    merge_idload         9  (        0 /        0 )  0.00
+      merge_drvr         9  (        0 /        0 )  0.00
+      merge_load         9  (        0 /        0 )  0.00
+          decomp         9  (        0 /        0 )  0.03
+        p_decomp         9  (        0 /        0 )  0.03
+        levelize         9  (        0 /        0 )  0.00
+        mb_split         9  (        0 /        0 )  0.00
+             dup         9  (        0 /        0 )  0.01
+      mux_retime         9  (        0 /        0 )  0.00
+         buf2inv         9  (        0 /        0 )  0.00
+             exp         0  (        0 /        0 )  0.00
+       gate_deco        10  (        0 /        0 )  0.17
+       gcomp_tim         8  (        0 /        0 )  0.03
+  inv_pair_2_buf         9  (        0 /        0 )  0.00
+
+ init_drc                   2615     -469     -3678         0
+            Worst cost_group: clk, WNS: -469.5
+            Path: b[1] --> cout_reg[5]/D
+
+           Trick     Calls     Accepts   Attempts    Time(secs) 
+-----------------------------------------------------------
+          plc_st         0  (        0 /        0 )  0.00
+        plc_star         0  (        0 /        0 )  0.00
+        drc_bufs         0  (        0 /        0 )  0.00
+        drc_fopt         0  (        0 /        0 )  0.00
+        drc_bufb         0  (        0 /        0 )  0.00
+      simple_buf         0  (        0 /        0 )  0.00
+             dup         0  (        0 /        0 )  0.00
+       crit_dnsz         0  (        0 /        0 )  0.00
+       crit_upsz         0  (        0 /        0 )  0.00
+       crit_slew         0  (        0 /        0 )  0.00
+
+
+           Trick     Calls     Accepts   Attempts    Time(secs) 
+-----------------------------------------------------------
+          plc_st         0  (        0 /        0 )  0.00
+        plc_star         0  (        0 /        0 )  0.00
+        drc_bufs         0  (        0 /        0 )  0.00
+        drc_fopt         0  (        0 /        0 )  0.00
+        drc_bufb         0  (        0 /        0 )  0.00
+      simple_buf         0  (        0 /        0 )  0.00
+             dup         0  (        0 /        0 )  0.00
+       crit_dnsz         0  (        0 /        0 )  0.00
+       crit_upsz         0  (        0 /        0 )  0.00
+
+
+           Trick     Calls     Accepts   Attempts    Time(secs) 
+-----------------------------------------------------------
+          plc_st         0  (        0 /        0 )  0.00
+        plc_star         0  (        0 /        0 )  0.00
+        drc_bufs         0  (        0 /        0 )  0.00
+        drc_fopt         0  (        0 /        0 )  0.00
+        drc_bufb         0  (        0 /        0 )  0.00
+             dup         0  (        0 /        0 )  0.00
+       crit_dnsz         0  (        0 /        0 )  0.00
+       crit_upsz         0  (        0 /        0 )  0.00
+
+==================================
+Stage : incr_opt 
+==================================
+  =================
+   Message Summary
+  =================
+---------------------------------------------------------------------------
+|   Id   |  Sev  |Count|                   Message Text                   |
+---------------------------------------------------------------------------
+|CFM-1   |Info   |    1|Wrote dofile.                                     |
+|CFM-5   |Info   |    1|Wrote formal verification information.            |
+|PA-7    |Info   |    4|Resetting power analysis results.                 |
+|        |       |     |All computed switching activities are removed.    |
+|SYNTH-5 |Info   |    1|Done mapping.                                     |
+|SYNTH-7 |Info   |    1|Incrementally optimizing.                         |
+|SYNTH-33|Warning|    1|The selected flow setting will be removed in a    |
+|        |       |     | future release.                                  |
+|        |       |     |Contact Cadence support to understand current     |
+|        |       |     | flows.                                           |
+---------------------------------------------------------------------------
+Info    : Done incrementally optimizing. [SYNTH-8]
+        : Done incrementally optimizing 'bit_alu'.
+      flow.cputime  flow.realtime  timing.setup.tns  timing.setup.wns  snapshot
+UM:*                                                                   syn_opt
+@file(run_alu.tcl) 9: write_hdl > alu_netlist.v
+@file(run_alu.tcl) 10: write_sdc > alu_tool.sdc
+Finished SDC export (command execution time mm:ss (real) = 00:01).
+#@ End verbose source ./run_alu.tcl
+WARNING: This version of the tool is 777 days old.
+GTD-INFO: Parsing file top.mtarpt...

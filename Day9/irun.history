@@ -1,0 +1,4 @@
+s1(10Jun2026:10:53:37):  irun memory.v memory_tb.v -access +rwc -gui 
+s2(10Jun2026:11:00:09):  irun memory.v memory_tb.v -access +rwc -gui coverage all 
+s3(10Jun2026:11:00:32):  irun memory.v memory_tb.v -access +rwc -gui 
+s4(10Jun2026:11:08:39):  irun memory.v memory_tb.v -access +rwc -gui -coverage all 

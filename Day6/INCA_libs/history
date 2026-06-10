@@ -1,0 +1,12 @@
+//
+// File created by:  irun
+// Do not modify this file
+
+s1::(06Jun2026:09:57:48):( irun 8b_counter.v 8b_counter_tb.v -access +rwc -gui )
+s2::(06Jun2026:11:49:54):( irun 8b_counter.v 8b_counter_tb.v -access +rwc -gui -coverage all )
+s3::(06Jun2026:12:00:37):( irun 8b_counter.v 8b_counter_tb.v -access +rwc -gui -coverage all )
+s4::(06Jun2026:12:02:39):( irun 8b_counter.v 8b_counter_tb.v -access +rwc -gui -coverage all )
+s5::(06Jun2026:13:53:41):( irun 8b_counter.v 8b_counter_tb.v -access +rwc -gui -coverage all )
+s6::(06Jun2026:13:58:57):( irun 8b_counter.v 8b_counter_tb.v -access +rwc -gui -coverage all )
+s7::(06Jun2026:14:00:58):( irun 8b_counter.v 8b_counter_tb.v -access +rwc -gui -coverage all )
+s8::(06Jun2026:14:02:50):( irun 8b_counter.v 8b_counter_tb.v -access +rwc -gui -coverage all )

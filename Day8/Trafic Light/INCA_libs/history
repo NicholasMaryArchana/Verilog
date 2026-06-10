@@ -1,0 +1,7 @@
+//
+// File created by:  irun
+// Do not modify this file
+
+s1::(09Jun2026:14:10:01):( irun trafic.v trafic_tb.v -access +rwc -gui )
+s2::(09Jun2026:14:24:30):( irun trafic_netlist.v trafic_tb.v /home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v -access +rwc -gui )
+s3::(09Jun2026:14:25:42):( irun trafic_netlist.v trafic_tb.v /home/install/FOUNDRY/digital/90nm/dig/vlog/slow.v -access +rwc -gui )

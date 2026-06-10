@@ -1,0 +1,56 @@
+irun(64): 15.20-s086: (c) Copyright 1995-2020 Cadence Design Systems, Inc.
+TOOL:	irun(64)	15.20-s086: Started on Jun 03, 2026 at 16:21:02 IST
+irun
+	jk_flipflop.v
+	jk_flipflop_tb.v
+	-access +rwc
+	-gui
+file: jk_flipflop_tb.v
+	module worklib.jk_flipflop_tb:v
+		errors: 0, warnings: 0
+		Caching library 'worklib' ....... Done
+	Elaborating the design hierarchy:
+	Top level design units:
+		jk_flipflop_tb
+	Building instance overlay tables: .................... Done
+	Generating native compiled code:
+		worklib.jk_flipflop:v <0x21de80bc>
+			streams:   2, words:   768
+		worklib.jk_flipflop_tb:v <0x65c133fe>
+			streams:  11, words:  9890
+	Building instance specific data structures.
+	Loading native compiled code:     .................... Done
+	Design hierarchy summary:
+		             Instances  Unique
+		Modules:             2       2
+		Registers:           5       5
+		Scalar wires:        5       -
+		Always blocks:       2       2
+		Initial blocks:      4       4
+		Pseudo assignments:  4       4
+	Writing initial simulation snapshot: worklib.jk_flipflop_tb:v
+
+-------------------------------------
+Relinquished control to SimVision...
+ncsim> 
+ncsim> source /home/install/INCISIVE152/tools/inca/files/ncsimrc
+ncsim> database -open waves -into waves.shm -default
+Created default SHM database waves
+ncsim> probe -create -shm jk_flipflop_tb.clk jk_flipflop_tb.j jk_flipflop_tb.jk_ff jk_flipflop_tb.k jk_flipflop_tb.rst
+Created probe 1
+ncsim> run
+                   0rst=x,j=x,k=x,output=x
+                  10rst=1,j=1,k=0,output=0
+                  20rst=1,j=0,k=1,output=0
+                  30rst=0,j=0,k=0,output=0
+                  40rst=0,j=0,k=1,output=0
+                  50rst=0,j=1,k=0,output=1
+                  60rst=0,j=1,k=1,output=0
+                  70rst=0,j=1,k=1,output=1
+                  80rst=0,j=1,k=1,output=0
+                  90rst=0,j=1,k=1,output=1
+Simulation complete via $finish(1) at time 100 NS + 0
+./jk_flipflop_tb.v:22 #100 $finish;
+ncsim> ^C
+ncsim> exit
+TOOL:	irun(64)	15.20-s086: Exiting on Jun 03, 2026 at 16:21:30 IST  (total: 00:00:28)
